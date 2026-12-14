@@ -28,6 +28,10 @@ Quedan fuera, por ahora, cursos cortos, talleres, bootcamps, capacitaciones info
 
 Sin JavaScript, todas las tarjetas siguen siendo visibles y navegables; búsqueda y filtros se ocultan y se explica el motivo. El aviso también permanece si el script no llega a inicializarse.
 
+### Herramientas de accesibilidad
+
+El sitio carga [Sienna Accessibility Widget](https://github.com/bennyluk/Sienna-Accessibility-Widget) de forma asíncrona desde jsDelivr, fijado en la versión `2.2.333` y con verificación de integridad. Ofrece ajustes de lectura y contraste, ayudas visuales y controles para detener animaciones. Si el CDN no está disponible, el catálogo sigue siendo navegable; el widget complementa, pero no reemplaza, la accesibilidad estructural del sitio ni garantiza por sí solo el cumplimiento de WCAG.
+
 ## Modelo de datos
 
 La información vive en JSON versionado y se valida en cada build con Zod y un script de integridad.
@@ -67,6 +71,7 @@ Una carrera vigente no implica inscripciones abiertas. Los registros pendientes 
 | Astro 7 | Generación estática, rutas y content collections |
 | CSS propio | Sistema de diseño con tokens y estilos por componente |
 | JavaScript | Búsqueda, filtros, diálogo, scroll y estado de URL |
+| Sienna Accessibility Widget 2.2.333 | Herramientas opcionales de accesibilidad, servidas desde jsDelivr |
 | JSON + Zod | Datos y validación en build |
 | Astro Fonts (local) | Bricolage Grotesque e Instrument Sans autohospedadas |
 | Vercel | Despliegue estático |
@@ -128,6 +133,7 @@ El formulario público de correcciones y la guía de contribución están en pre
 
 - Código: [MIT](LICENSE).
 - Datos del catálogo: [CC BY 4.0](DATA-LICENSE.md), con atribución a Carreras Tech Misiones y enlace a este sitio.
+- Widget externo Sienna Accessibility Widget 2.2.333: [MIT](https://github.com/bennyluk/Sienna-Accessibility-Widget/blob/master/LICENSE); se carga desde jsDelivr y no se incluye en el repositorio.
 - Nombres y marcas institucionales pertenecen a sus titulares. El sitio no usa logos institucionales ni fotografías de stock.
 - Tipografías bajo SIL Open Font License.
 
