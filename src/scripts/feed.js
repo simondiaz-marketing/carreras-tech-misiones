@@ -190,6 +190,12 @@ function initFeed() {
   const updateControls = (visible) => {
     const selected = totalSelected();
     const searching = Boolean(state.query.trim());
+    document.querySelectorAll('[data-feed-filter]').forEach((button) => {
+      const active = state.filters
+        .get(button.dataset.feedFilter)
+        ?.has(button.dataset.feedFilterValue);
+      button.setAttribute('aria-pressed', String(Boolean(active)));
+    });
     if (cover) cover.hidden = selected > 0 || searching;
     if (filterBadge) {
       filterBadge.textContent = String(selected);
@@ -349,6 +355,25 @@ function initFeed() {
 
   document.querySelectorAll('[data-feed-clear]').forEach((button) => {
     button.addEventListener('click', clearAll);
+  });
+
+  cards.forEach((card) => {
+    card.querySelectorAll('[data-feed-filter]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const selected = state.filters.get(button.dataset.feedFilter);
+        const value = button.dataset.feedFilterValue;
+        if (!selected || !value) return;
+
+        selected.clear();
+        selected.add(value);
+        state.query = '';
+        if (search) search.value = '';
+        syncFormFromState();
+        ready = true;
+        applyFilters({ scroll: true });
+        updateUrl();
+      });
+    });
   });
 
   // -------------------------------------------------------------------------

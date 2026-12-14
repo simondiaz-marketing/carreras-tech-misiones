@@ -36,11 +36,29 @@ const counter = String(item.index).padStart(2, '0');
     </div>
 
     <header class="feed-card__header">
-      <p class="feed-card__kicker">
-        <span>{item.areaLabel}</span>
+      <div class="feed-card__kicker">
+        <button
+          class="feed-card__category"
+          type="button"
+          data-feed-filter="area"
+          data-feed-filter-value={item.area}
+          aria-label={`Filtrar por área: ${item.areaLabel}`}
+          aria-pressed="false"
+        >
+          {item.areaLabel}
+        </button>
         <span class="feed-card__sep" aria-hidden="true"></span>
-        <span>{item.formationLabel}</span>
-      </p>
+        <button
+          class="feed-card__category"
+          type="button"
+          data-feed-filter="formation"
+          data-feed-filter-value={item.formationType}
+          aria-label={`Filtrar por tipo de formación: ${item.formationLabel}`}
+          aria-pressed="false"
+        >
+          {item.formationLabel}
+        </button>
+      </div>
       <p class="feed-card__counter" aria-hidden="true">
         <span data-feed-position>{counter}</span>
         <span class="feed-card__counter-total">/ {item.total}</span>
@@ -184,6 +202,25 @@ const counter = String(item.index).padStart(2, '0');
     line-height: 1.4;
     text-transform: uppercase;
     color: var(--area-accent);
+  }
+
+  .feed-card__category {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: left;
+    text-transform: inherit;
+    cursor: pointer;
+  }
+
+  .feed-card__category:hover,
+  .feed-card__category[aria-pressed='true'] {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
   }
 
   .feed-card__sep {

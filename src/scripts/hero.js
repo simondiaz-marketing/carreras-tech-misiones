@@ -25,32 +25,3 @@ if (textElement) {
     }, 500);
   }
 }
-
-const visual = document.querySelector('[data-hero-visual]');
-const supportsPointerParallax = window.matchMedia('(hover: hover) and (pointer: fine)');
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-if (visual && supportsPointerParallax.matches && !prefersReducedMotion.matches) {
-  let frame = 0;
-  let pointerX = 0;
-  let pointerY = 0;
-
-  window.addEventListener('pointermove', (event) => {
-    pointerX = event.clientX / window.innerWidth - 0.5;
-    pointerY = event.clientY / window.innerHeight - 0.5;
-
-    if (frame) return;
-    frame = window.requestAnimationFrame(() => {
-      frame = 0;
-      visual.style.setProperty('--parallax-x', `${pointerX * 18}px`);
-      visual.style.setProperty('--parallax-y', `${pointerY * 14}px`);
-      visual.style.setProperty('--parallax-rotate', `${pointerX * 3}deg`);
-    });
-  });
-
-  window.addEventListener('pointerleave', () => {
-    visual.style.setProperty('--parallax-x', '0px');
-    visual.style.setProperty('--parallax-y', '0px');
-    visual.style.setProperty('--parallax-rotate', '0deg');
-  });
-}
