@@ -95,7 +95,7 @@ const structuredData = {
       <ContourPattern seed="carreras-tech-misiones" color="#1a4a3b" rings={12} />
     </div>
     <div class="container feed-cover__inner">
-      <div class="feed-cover__main">
+      <div class="feed-cover__main" data-reveal>
         <p class="kicker">
           Catálogo independiente
           <span class="kicker__divider" aria-hidden="true"></span>
@@ -116,7 +116,7 @@ const structuredData = {
         </div>
       </div>
 
-      <aside class="feed-cover__aside" aria-label="Resumen del catálogo">
+      <aside class="feed-cover__aside" aria-label="Resumen del catálogo" data-reveal style="--reveal-delay:90ms">
         <dl class="feed-cover__stats">
           <div>
             <dt>Carreras publicadas</dt>
@@ -135,8 +135,8 @@ const structuredData = {
             <dd>{stats.locationCount}</dd>
           </div>
         </dl>
-        <a class="feed-cover__review" href="/en-revision/">
-          <span>{stats.pendingCount} registros fuera del feed</span>
+        <a class="feed-cover__review" href="/metodologia/">
+          <span>Cómo se verifica cada dato</span>
           <span aria-hidden="true">→</span>
         </a>
         <p class="feed-cover__stamp">
@@ -156,18 +156,16 @@ const structuredData = {
   </div>
 
   <div class="feed-empty" data-feed-empty hidden>
-    <div class="container feed-empty__inner">
+    <div class="container feed-empty__inner" data-reveal>
       <p class="kicker">Sin coincidencias</p>
       <h2 class="feed-empty__title">No encontramos carreras con esos criterios.</h2>
       <p class="lede">
         Probá con otra palabra, revisá la ortografía o quitá algunos filtros.
-        También podés consultar los registros que quedaron fuera del feed.
       </p>
       <div class="feed-cover__actions">
         <button class="btn btn--primary" type="button" data-feed-clear>
           Limpiar búsqueda y filtros
         </button>
-        <a class="btn btn--outline" href="/en-revision/">Ver registros en revisión</a>
       </div>
     </div>
   </div>

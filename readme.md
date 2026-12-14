@@ -24,7 +24,7 @@ Quedan fuera, por ahora, cursos cortos, talleres, bootcamps, capacitaciones info
 - Filtros por área, tipo de formación, gestión, modalidad, sede, inscripción y verificación.
 - Estado compartible en la URL (`?q=`, `area=`, `sede=`, `#c-…`).
 - Fichas estáticas e indexables por carrera e institución.
-- Página de registros en revisión y metodología pública.
+- Página de metodología pública y fichas estáticas.
 
 Sin JavaScript, todas las tarjetas siguen siendo visibles y navegables.
 
@@ -58,7 +58,7 @@ Se usan tres ejes independientes:
 | Oferta | `vigente`, `discontinuada` |
 | Inscripción | `abierta`, `anunciada`, `sin-convocatoria`, `sin-datos` |
 
-Una carrera vigente no implica inscripciones abiertas. Los registros pendientes o discontinuados quedan fuera del feed principal, se publican en `/en-revision/` y llevan `noindex`.
+Una carrera vigente no implica inscripciones abiertas. Los registros pendientes o discontinuados quedan fuera del feed principal y llevan `noindex`.
 
 ## Tecnologías
 

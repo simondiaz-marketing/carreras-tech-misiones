@@ -30,7 +30,7 @@ const counter = String(item.index).padStart(2, '0');
   style={`--area-accent:${theme.accent};--area-soft:${theme.soft};--progress:${progress}%`}
   aria-labelledby={`carrera-${item.id}`}
 >
-  <div class="feed-card__inner">
+  <div class="feed-card__inner" data-reveal>
     <div class="feed-card__pattern" aria-hidden="true">
       <ContourPattern seed={item.id} color={theme.accent} />
     </div>
@@ -142,6 +142,10 @@ const counter = String(item.index).padStart(2, '0');
         transparent 62%
       ),
       linear-gradient(165deg, #143f31 0%, #0b2a22 52%, #071e18 100%);
+    transition:
+      opacity 620ms cubic-bezier(0.22, 1, 0.36, 1),
+      translate 520ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 520ms ease;
   }
 
   .feed-card__pattern {
@@ -154,6 +158,7 @@ const counter = String(item.index).padStart(2, '0');
     opacity: 0.5;
     mask-image: radial-gradient(circle at 50% 50%, #000 35%, transparent 72%);
     pointer-events: none;
+    transition: opacity 520ms ease;
   }
 
   .feed-card__pattern :global(svg) {
@@ -332,7 +337,14 @@ const counter = String(item.index).padStart(2, '0');
     opacity: 0.78;
   }
 
+  :global(.has-reveal) .feed-card:not([data-active='true']) .feed-card__inner.is-revealed {
+    opacity: 0.62;
+    translate: 0 1.25rem;
+  }
+
   .feed-card[data-active='true'] .feed-card__inner {
+    opacity: 1;
+    translate: 0 -0.35rem;
     box-shadow: inset 0 0 0 1px rgba(246, 240, 226, 0.14);
   }
 

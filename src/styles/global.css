@@ -153,6 +153,41 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
+   Aparición al desplazarse
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .has-reveal [data-reveal] {
+    --reveal-distance: 18px;
+    opacity: 0;
+    transform: translate3d(0, var(--reveal-distance), 0);
+    transition:
+      opacity 620ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 620ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .has-reveal [data-reveal='fade'] {
+    transform: none;
+  }
+
+  .has-reveal [data-reveal='scale'] {
+    transform: translate3d(0, 10px, 0) scale(0.985);
+  }
+
+  .has-reveal [data-reveal].is-revealed {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 480px) {
+  .has-reveal [data-reveal] {
+    --reveal-distance: 12px;
+  }
+}
+
+/* --------------------------------------------------------------------------
    Estructuras
    -------------------------------------------------------------------------- */
 
@@ -369,6 +404,64 @@ ol {
   font-size: var(--text-sm);
   line-height: 1.65;
   color: var(--cream-2);
+}
+
+.site-footer__author {
+  display: grid;
+  gap: 0.15rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line-cream);
+}
+
+.site-footer__author-label {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--cream-2);
+  opacity: 0.8;
+}
+
+.site-footer__author-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.5vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--cream);
+}
+
+.site-footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.45rem;
+}
+
+.site-footer__social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.05rem;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--line-cream);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  color: var(--cream-2);
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.site-footer__social a:hover {
+  border-color: var(--line-cream-strong);
+  background: rgba(246, 240, 226, 0.07);
+  color: var(--cream);
+}
+
+.site-footer__social a span {
+  color: var(--ochre);
 }
 
 .site-footer__columns {

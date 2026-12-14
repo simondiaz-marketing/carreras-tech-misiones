@@ -30,11 +30,30 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://carreras-te
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      if (
+        'IntersectionObserver' in window &&
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ) {
+        document.documentElement.classList.add('has-reveal');
+      }
+
+      // Si el módulo de animación no llega a ejecutarse, mostramos todo el
+      // contenido en lugar de dejarlo oculto. No es un temporizador de UI:
+      // solo actúa cuando ningún elemento pudo revelarse.
+      window.addEventListener('DOMContentLoaded', () => {
+        window.setTimeout(() => {
+          if (document.querySelector('[data-reveal].is-revealed')) return;
+          document.documentElement.classList.remove('has-reveal');
+        }, 1500);
+      });
+    </script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <meta name="generator" content={Astro.generator} />
+    <meta name="author" content="Simón Diaz" />
     <meta name="theme-color" content="#0b2a22" />
     <meta name="color-scheme" content="light" />
 
@@ -63,6 +82,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://carreras-te
       <slot />
     </main>
     <SiteFooter />
+    <script>
+      import '../scripts/reveal.js';
+    </script>
     <slot name="scripts" />
   </body>
 </html>

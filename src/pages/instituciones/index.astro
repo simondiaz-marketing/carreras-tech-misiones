@@ -16,7 +16,7 @@ const publicCareerTotal = institutions.reduce(
   description="Directorio de universidades e institutos superiores que dictan carreras de tecnología e informática en Misiones, con sus sedes y oferta registrada."
 >
   <div class="container institutions-page">
-    <header class="page-hero">
+    <header class="page-hero" data-reveal>
       <p class="kicker">
         Directorio
         <span class="kicker__divider" aria-hidden="true"></span>
@@ -51,7 +51,7 @@ const publicCareerTotal = institutions.reduce(
 
       <ol class="institution-list">
         {institutions.map((institution, index) => (
-          <li>
+          <li data-reveal style={`--reveal-delay:${Math.min(index, 6) * 30}ms`}>
             <a class="institution-row" href={institution.url}>
               <span class="institution-row__index" aria-hidden="true">
                 {String(index + 1).padStart(2, '0')}
@@ -79,7 +79,7 @@ const publicCareerTotal = institutions.reduce(
       </ol>
     </section>
 
-    <aside class="institutions-note">
+    <aside class="institutions-note" data-reveal>
       <p>
         <strong>¿Falta una institución?</strong> El catálogo prioriza carreras de
         nivel superior. Cursos cortos, bootcamps y capacitaciones informales quedan

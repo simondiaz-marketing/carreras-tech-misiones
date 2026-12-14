@@ -5,7 +5,6 @@ import {
   INSTITUTION_TYPES,
   MANAGEMENTS,
 } from '../../lib/constants.js';
-import { verificationBadgeClass } from '../../lib/theme.js';
 import { getCatalog } from '../../lib/catalog.js';
 
 export async function getStaticPaths() {
@@ -19,7 +18,6 @@ export async function getStaticPaths() {
 const { institution } = Astro.props;
 
 const publicCareers = institution.careers.filter((career) => career.isPublic);
-const hiddenCareers = institution.careers.filter((career) => !career.isPublic);
 
 const description = `${institution.name}: ${institution.publicCareerCount} carreras de tecnología registradas en ${institution.locationsData
   .map((location) => location.name)
@@ -54,7 +52,7 @@ const structuredData = {
       </ol>
     </nav>
 
-    <header class="institution-hero">
+    <header class="institution-hero" data-reveal>
       <div class="institution-hero__main">
         <p class="kicker">
           {INSTITUTION_TYPES[institution.type]}
@@ -115,7 +113,7 @@ const structuredData = {
     </header>
 
     {institution.units.length > 0 && (
-      <section class="institution-section" aria-labelledby="unidades-title">
+      <section class="institution-section" aria-labelledby="unidades-title" data-reveal>
         <div class="institution-section__heading">
           <h2 id="unidades-title">Unidades académicas</h2>
         </div>
@@ -140,7 +138,7 @@ const structuredData = {
       </section>
     )}
 
-    <section class="institution-section" id="carreras" aria-labelledby="carreras-title">
+    <section class="institution-section" id="carreras" aria-labelledby="carreras-title" data-reveal="fade">
       <div class="institution-section__heading">
         <h2 id="carreras-title">Carreras registradas</h2>
         <p>
@@ -178,36 +176,7 @@ const structuredData = {
       )}
     </section>
 
-    {hiddenCareers.length > 0 && (
-      <section class="institution-section" aria-labelledby="revision-title">
-        <div class="institution-section__heading">
-          <h2 id="revision-title">Fuera del feed</h2>
-          <p>Registros pendientes o discontinuados, publicados solo por transparencia.</p>
-        </div>
-        <ul class="career-list career-list--muted">
-          {hiddenCareers.map((career) => (
-            <li>
-              <a class="career-row" href={career.url}>
-                <span class="career-row__body">
-                  <span class="career-row__name">{career.name}</span>
-                  <span class="career-row__meta">
-                    {career.locationLabel}
-                    <span aria-hidden="true">·</span>
-                    {career.durationLabel}
-                  </span>
-                </span>
-                <span class:list={['badge', verificationBadgeClass(career.verificationStatus)]}>
-                  <span class="badge__dot" aria-hidden="true"></span>
-                  {career.isDiscontinued ? 'Discontinuada' : career.verificationLabel}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )}
-
-    <section class="institution-section" aria-labelledby="fuentes-institucion-title">
+    <section class="institution-section" aria-labelledby="fuentes-institucion-title" data-reveal>
       <SourceList
         sources={institution.sources}
         verifiedAt={institution.verifiedAt}

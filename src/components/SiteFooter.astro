@@ -7,7 +7,7 @@ const { stats } = catalog;
 ---
 
 <footer class="site-footer">
-  <div class="container site-footer__inner">
+  <div class="container site-footer__inner" data-reveal="fade">
     <div class="site-footer__brand">
       <a class="wordmark" href="/" aria-label="Carreras Tech Misiones, inicio">
         <LogoMark class="wordmark__mark" />
@@ -21,6 +21,32 @@ const { stats } = catalog;
         afines en Misiones. Sin publicidad ni inscripciones: solo información y
         enlaces a las fuentes.
       </p>
+      <div class="site-footer__author">
+        <p class="site-footer__author-label">Proyecto y desarrollo</p>
+        <p class="site-footer__author-name">Simón Diaz</p>
+        <ul class="site-footer__social" aria-label="Redes de Simón Diaz">
+          <li>
+            <a
+              href="https://www.instagram.com/simondiaz.marketing/"
+              target="_blank"
+              rel="me noopener noreferrer"
+              aria-label="Instagram de Simón Diaz (se abre en una pestaña nueva)"
+            >
+              Instagram <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/@simondiaz.marketingdigital"
+              target="_blank"
+              rel="me noopener noreferrer"
+              aria-label="YouTube de Simón Diaz (se abre en una pestaña nueva)"
+            >
+              YouTube <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
       <p class="site-footer__claim">
         Última revisión del catálogo: <strong>{stats.lastVerifiedLabel}</strong>.
       </p>
@@ -32,7 +58,6 @@ const { stats } = catalog;
         <ul class="site-footer__list">
           <li><a href="/">Feed de carreras</a></li>
           <li><a href="/instituciones/">Instituciones</a></li>
-          <li><a href="/en-revision/">En revisión ({stats.pendingCount})</a></li>
         </ul>
       </div>
       <div>

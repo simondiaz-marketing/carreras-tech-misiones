@@ -113,7 +113,7 @@ const related = careers
     </nav>
 
     {!career.isPublic && (
-      <aside class="notice notice--warning" role="note">
+      <aside class="notice notice--warning" role="note" data-reveal>
         <p>
           <strong>
             {career.isDiscontinued ? 'Oferta discontinuada.' : 'Registro pendiente de verificación.'}
@@ -121,13 +121,13 @@ const related = careers
           {career.isDiscontinued
             ? ' La información disponible indica que esta oferta no tiene convocatoria reciente.'
             : ' Los datos todavía no pudieron confirmarse con una fuente oficial actualizada.'}
-          {' '}Este registro no forma parte del feed principal y se publica solo por transparencia.
+          {' '}Este registro se conserva solo con fines de transparencia y no forma
+          parte del feed principal.
         </p>
-        <a class="notice__link" href="/en-revision/">Ver criterios de revisión →</a>
       </aside>
     )}
 
-    <header class="career-hero">
+    <header class="career-hero" data-reveal>
       <div class="career-hero__main">
         <p class="kicker">
           <span class="career-hero__area-dot" aria-hidden="true"></span>
@@ -226,7 +226,7 @@ const related = careers
       </aside>
     </header>
 
-    <section class="career-section" id="ofertas" aria-labelledby="ofertas-title">
+    <section class="career-section" id="ofertas" aria-labelledby="ofertas-title" data-reveal="fade">
       <div class="career-section__heading">
         <h2 id="ofertas-title">Sedes y oferta</h2>
         <p>
@@ -290,7 +290,7 @@ const related = careers
     {(career.intermediateTitles.length > 0 ||
       career.admissionRequirements ||
       career.notes) && (
-      <section class="career-section" aria-labelledby="detalles-title">
+      <section class="career-section" aria-labelledby="detalles-title" data-reveal>
         <div class="career-section__heading">
           <h2 id="detalles-title">Detalles del registro</h2>
         </div>
@@ -329,7 +329,7 @@ const related = careers
       </section>
     )}
 
-    <section class="career-section" aria-labelledby="fuentes-title">
+    <section class="career-section" aria-labelledby="fuentes-title" data-reveal>
       <SourceList
         sources={career.sources}
         verifiedAt={career.verifiedAt}
@@ -339,7 +339,7 @@ const related = careers
     </section>
 
     {related.length > 0 && (
-      <section class="career-section career-section--related" aria-labelledby="relacionadas-title">
+      <section class="career-section career-section--related" aria-labelledby="relacionadas-title" data-reveal>
         <div class="career-section__heading">
           <h2 id="relacionadas-title">También en {career.areaLabel.toLowerCase()}</h2>
         </div>
