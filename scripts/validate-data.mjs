@@ -64,7 +64,11 @@ const isHttpUrl = (value) => {
   }
 };
 
-const isIsoDate = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
+const isIsoDate = (value) => {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+};
 
 const enums = {
   level: new Set(levelIds),
@@ -162,6 +166,18 @@ for (const { file, data: career } of careers) {
       (!Number.isInteger(offering.admissionYear) || offering.admissionYear < 2020 || offering.admissionYear > 2100)
     ) {
       fail(`${offeringContext}: año de inscripción inválido`);
+    }
+    for (const field of ['admissionOpensAt', 'admissionClosesAt']) {
+      if (offering[field] != null && !isIsoDate(offering[field])) {
+        fail(`${offeringContext}: ${field} inválida "${offering[field]}"`);
+      }
+    }
+    if (
+      isIsoDate(offering.admissionOpensAt) &&
+      isIsoDate(offering.admissionClosesAt) &&
+      offering.admissionOpensAt > offering.admissionClosesAt
+    ) {
+      fail(`${offeringContext}: la fecha de apertura es posterior al cierre`);
     }
     if (!isIsoDate(offering.verifiedAt)) fail(`${offeringContext}: verifiedAt inválido`);
     checkSources(offering.sources, offeringContext, { required: false });

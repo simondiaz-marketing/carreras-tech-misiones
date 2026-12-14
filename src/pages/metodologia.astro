@@ -14,7 +14,7 @@ const { stats } = await getCatalog();
       <p class="kicker">
         Metodología
         <span class="kicker__divider" aria-hidden="true"></span>
-        Actualizado el {stats.lastVerifiedLabel}
+        Última ficha actualizada: {stats.latestCareerVerifiedLabel}
       </p>
       <h1 class="page-hero__title">Cómo se construye este catálogo.</h1>
       <p class="lede">
@@ -201,6 +201,15 @@ const { stats } = await getCatalog();
             Este sitio es estático: no consulta las fuentes en tiempo real ni
             recibe datos de las instituciones. Antes de inscribirte, verificá
             siempre la información en el sitio oficial enlazado en la ficha.
+          </p>
+          <p>
+            Las fechas de apertura y cierre de inscripción solo se cargan cuando
+            las publica una fuente oficial. Si se registra un cierre, el estado
+            deja de mostrarse como abierto después de esa fecha en la siguiente
+            publicación. Si una convocatoria abierta o anunciada no tiene fecha
+            de cierre y su revisión supera los 30 días, se muestra como “Sin
+            datos” hasta volver a verificarla. Estos cambios se aplican al
+            generar y publicar el sitio; no ocurren en tiempo real.
           </p>
           <dl class="method-stats">
             <div>

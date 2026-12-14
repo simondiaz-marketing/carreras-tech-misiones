@@ -254,7 +254,11 @@ const related = careers
                   class:list={['badge', admissionBadgeClass(offering.admissionStatus)]}
                 >
                   <span class="badge__dot" aria-hidden="true"></span>
-                  {formatAdmission(offering.admissionStatus, offering.admissionYear)}
+                  {formatAdmission(
+                    offering.admissionStatus,
+                    offering.admissionYear,
+                    offering.admissionClosesAt,
+                  )}
                 </span>
               )}
             </div>

@@ -16,6 +16,11 @@ import {
   formatDuration,
   normalizeForSearch,
 } from './format.js';
+import {
+  buildOfferingSearchText,
+  resolveAdmissionStatus,
+  todayInArgentina,
+} from './catalog-utils.js';
 
 const SEARCH_SYNONYMS = {
   'datos-ia': 'ia inteligencia artificial ciencia de datos datos machine learning',
@@ -52,6 +57,7 @@ const uniqueBy = (items, key) => {
 };
 
 const buildCatalog = async () => {
+  const today = todayInArgentina();
   const [careerEntries, institutionEntries, locationEntries] = await Promise.all([
     getCollection('careers'),
     getCollection('institutions'),
@@ -72,13 +78,27 @@ const buildCatalog = async () => {
     const offerings = data.offerings.map((offering) => {
       const location = locationMap.get(offering.location);
       if (!location) throw new Error(`Localidad inexistente: ${offering.location} (${entry.id})`);
+      const admissionStatus = resolveAdmissionStatus(
+        {
+          status: offering.admissionStatus,
+          opensAt: offering.admissionOpensAt,
+          closesAt: offering.admissionClosesAt,
+          verifiedAt: offering.verifiedAt,
+        },
+        today,
+      );
       return {
         ...offering,
+        admissionStatus,
         locationData: location,
         locationName: location.name,
         locationDepartment: location.department,
         modalityLabel: MODALITIES[offering.modality],
-        admissionLabel: formatAdmission(offering.admissionStatus, offering.admissionYear),
+        admissionLabel: formatAdmission(
+          admissionStatus,
+          offering.admissionYear,
+          offering.admissionClosesAt,
+        ),
         offerStatusLabel: OFFER_STATUSES[offering.offerStatus],
         campusLabel: offering.campus ?? 'No informada',
         verifiedDateLabel: formatDate(offering.verifiedAt),
@@ -114,7 +134,6 @@ const buildCatalog = async () => {
         institution.name,
         institution.shortName,
         unit?.name,
-        ...locations.map((location) => location.name),
         AREAS[data.area],
         FORMATION_TYPES[data.formationType],
         LEVELS[data.level],
@@ -196,18 +215,7 @@ const buildCatalog = async () => {
           career.offerings.length > 1
             ? `/carreras/${career.id}/#oferta-${offering.id}`
             : `/carreras/${career.id}/`,
-        searchText: normalizeForSearch(
-          [
-            career.searchText,
-            offering.locationName,
-            offering.locationDepartment,
-            offering.modalityLabel,
-            offering.admissionLabel,
-            offering.admissionYear,
-          ]
-            .filter(Boolean)
-            .join(' '),
-        ),
+        searchText: buildOfferingSearchText(career.searchText, offering),
         areaOrder: areaIds.indexOf(career.area),
       });
     }
@@ -321,7 +329,7 @@ const buildCatalog = async () => {
     ),
   };
 
-  const lastVerifiedAt = careers
+  const latestCareerVerifiedAt = careers
     .map((career) => career.verifiedAt)
     .sort()
     .at(-1);
@@ -336,8 +344,8 @@ const buildCatalog = async () => {
     areaCount: new Set(orderedFeed.map((item) => item.area)).size,
     openAdmissionCount: orderedFeed.filter((item) => item.offering.admissionStatus === 'abierta').length,
     pendingCount: pendingCareers.length,
-    lastVerifiedAt,
-    lastVerifiedLabel: formatDate(lastVerifiedAt),
+    latestCareerVerifiedAt,
+    latestCareerVerifiedLabel: formatDate(latestCareerVerifiedAt),
   };
 
   return {

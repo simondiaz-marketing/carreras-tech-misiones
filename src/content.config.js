@@ -56,6 +56,8 @@ const offeringSchema = z.object({
   offerStatus: z.enum(offerStatusIds),
   admissionStatus: z.enum(admissionStatusIds),
   admissionYear: z.number().int().min(2020).max(2100).nullable(),
+  admissionOpensAt: isoDate.nullable().optional(),
+  admissionClosesAt: isoDate.nullable().optional(),
   durationMonths: z.number().int().positive().nullable(),
   sources: z.array(sourceSchema).default([]),
   verifiedAt: isoDate,

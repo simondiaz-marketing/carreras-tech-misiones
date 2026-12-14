@@ -19,14 +19,14 @@ Quedan fuera, por ahora, cursos cortos, talleres, bootcamps, capacitaciones info
 
 ## Cómo se explora
 
-- Feed vertical con scroll-snap nativo, sin carruseles ni dependencias de animación.
+- Feed vertical con scroll-snap nativo; Motion se usa para transiciones sutiles, sin carruseles.
 - Búsqueda por carrera, institución, área o localidad.
 - Filtros por área, tipo de formación, gestión, modalidad, sede, inscripción y verificación.
 - Estado compartible en la URL (`?q=`, `area=`, `sede=`, `#c-…`).
 - Fichas estáticas e indexables por carrera e institución.
 - Página de metodología pública y fichas estáticas.
 
-Sin JavaScript, todas las tarjetas siguen siendo visibles y navegables.
+Sin JavaScript, todas las tarjetas siguen siendo visibles y navegables; búsqueda y filtros se ocultan y se explica el motivo. El aviso también permanece si el script no llega a inicializarse.
 
 ## Modelo de datos
 
@@ -81,6 +81,7 @@ Requiere Node.js 22 o superior.
 npm install
 npm run dev       # servidor local
 npm run validate  # integridad de los datos
+npm test          # búsqueda por oferta y vigencia de inscripciones
 npm run build     # valida y genera dist/
 npm run preview   # sirve la build
 ```
@@ -108,6 +109,8 @@ scripts/
 El relevamiento inicial se realizó el 14 de diciembre de 2026 a partir de `carreras.md` e `instituciones.md`. Cada ficha conserva sus fuentes, su alcance y la fecha de revisión.
 
 Las instituciones pueden modificar planes, modalidades o fechas de inscripción después de esa fecha. Antes de inscribirse, hay que verificar siempre la información en el sitio oficial enlazado.
+
+Las fechas de apertura y cierre se registran por oferta solo cuando están confirmadas por una fuente oficial. En cada build, un cierre vencido pasa a “Sin convocatoria”; una inscripción abierta o anunciada sin fecha de cierre pasa a “Sin datos” si no se revisó en más de 30 días. Como el sitio es estático, el cambio se publica con el siguiente build y despliegue; conviene revisar y publicar el catálogo al menos cada 30 días.
 
 Los criterios completos, la jerarquía de fuentes y los límites del relevamiento están en `/metodologia/`.
 

@@ -12,6 +12,7 @@
     "start": "astro dev",
     "migrate": "node scripts/migrate-markdown.mjs",
     "validate": "node scripts/validate-data.mjs",
+    "test": "node --test",
     "build": "node scripts/validate-data.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro"

@@ -33,7 +33,7 @@ const structuredData = {
 
   <div class="feed-toolbar">
     <div class="container feed-toolbar__inner">
-      <div class="search">
+      <div class="search" data-feed-enhancement hidden>
         <svg class="search__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
           <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7" />
           <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
@@ -62,7 +62,7 @@ const structuredData = {
         </button>
       </div>
 
-      <button class="filter-button" type="button" data-filter-open aria-label="Filtros">
+      <button class="filter-button" type="button" data-filter-open aria-label="Filtros" data-feed-enhancement hidden>
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
           <path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
         </svg>
@@ -75,6 +75,7 @@ const structuredData = {
         type="button"
         aria-label="Limpiar búsqueda y filtros"
         data-feed-reset
+        data-feed-enhancement
         hidden
       >
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
@@ -87,67 +88,92 @@ const structuredData = {
         <span data-feed-visible>{stats.offeringCount}</span> ofertas
       </p>
       <p class="sr-only" role="status" data-feed-status></p>
+      <p class="feed-toolbar__noscript" data-feed-fallback>
+        La búsqueda y los filtros requieren JavaScript; podés recorrer todas las fichas debajo.
+      </p>
     </div>
   </div>
 
   <section class="feed-cover" data-feed-cover aria-labelledby="feed-title">
-    <div class="feed-cover__pattern" aria-hidden="true">
-      <ContourPattern seed="carreras-tech-misiones" color="#1a4a3b" rings={12} />
+    <div class="hero__art" aria-hidden="true">
+      <div class="hero__art-grid"></div>
+      <div class="hero__art-glow"></div>
+      <ContourPattern seed="misiones-tech-hero" color="#9dc4a9" rings={14} />
+      <div class="hero__visual" data-hero-visual>
+        <img
+          class="hero__isotipo"
+          src="/images/brand/isotipo.png"
+          alt=""
+          decoding="async"
+          fetchpriority="high"
+        />
+        <span class="hero__visual-node hero__visual-node--one"></span>
+        <span class="hero__visual-node hero__visual-node--two"></span>
+      </div>
+      <span class="hero__art-label">RED TERRITORIAL · {stats.locationCount} LOCALIDADES</span>
     </div>
-    <div class="container feed-cover__inner">
-      <div class="feed-cover__main" data-reveal>
-        <p class="kicker">
-          Catálogo independiente
-          <span class="kicker__divider" aria-hidden="true"></span>
-          Misiones, Argentina
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">
+          <span>CATÁLOGO INDEPENDIENTE</span>
+          <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+          <span>MISIONES, ARGENTINA</span>
         </p>
-        <h1 class="feed-cover__title" id="feed-title">
-          La oferta tech de Misiones, carrera por carrera.
+
+        <h1 class="hero__title" id="feed-title">
+          Tu futuro en tecnología
+          <span>empieza por explorar.</span>
         </h1>
-        <p class="lede feed-cover__lede">
-          Universidades e institutos superiores, públicos y privados. Duración,
-          modalidad, sede e inscripción, con enlaces a la fuente de cada dato.
+
+        <p
+          class="hero__intro"
+          aria-label="Explorá carreras, sedes y modalidades para descubrir qué podés estudiar en Misiones."
+        >
+          <span data-hero-typewriter aria-hidden="true">
+            Explorá carreras, sedes y modalidades para descubrir qué podés estudiar en Misiones.
+          </span>
+          <span class="hero__cursor" aria-hidden="true"></span>
         </p>
-        <div class="feed-cover__actions">
-          <a class="btn btn--primary" href="#feed">
-            Empezar a explorar <span aria-hidden="true">↓</span>
+
+        <div class="hero__actions">
+          <a class="hero__pill hero__pill--light" href="#feed">
+            Explorar las carreras <span aria-hidden="true">↓</span>
           </a>
-          <a class="btn btn--outline" href="/metodologia/">Cómo verificamos</a>
+          <a class="hero__pill" href="/instituciones/">
+            Ver instituciones <span aria-hidden="true">↗</span>
+          </a>
+          <a class="hero__pill" href="/metodologia/">
+            Cómo verificamos <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
 
-      <aside class="feed-cover__aside" aria-label="Resumen del catálogo" data-reveal style="--reveal-delay:90ms">
-        <dl class="feed-cover__stats">
+      <aside class="hero__summary" aria-label="El catálogo en cifras">
+        <p class="hero__summary-kicker">Una provincia. Muchas posibilidades.</p>
+        <dl class="hero__stats">
           <div>
-            <dt>Carreras publicadas</dt>
+            <dt>Carreras</dt>
             <dd>{stats.publishedCareerCount}</dd>
           </div>
           <div>
-            <dt>Ofertas activas</dt>
+            <dt>Ofertas</dt>
             <dd>{stats.offeringCount}</dd>
-          </div>
-          <div>
-            <dt>Instituciones</dt>
-            <dd>{stats.totalInstitutionCount}</dd>
           </div>
           <div>
             <dt>Localidades</dt>
             <dd>{stats.locationCount}</dd>
           </div>
         </dl>
-        <a class="feed-cover__review" href="/metodologia/">
-          <span>Cómo se verifica cada dato</span>
-          <span aria-hidden="true">→</span>
-        </a>
-        <p class="feed-cover__stamp">
-          Última revisión: {stats.lastVerifiedLabel}
+        <p class="hero__stamp">
+          Última ficha actualizada: {stats.latestCareerVerifiedLabel}
         </p>
       </aside>
 
-      <p class="feed-cover__hint" data-feed-hint>
-        Deslizá para recorrer el feed
-        <span class="feed-cover__hint-arrow" aria-hidden="true">↓</span>
-      </p>
+      <a class="hero__scroll" href="#feed">
+        <span>Recorrer el catálogo</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
     </div>
   </section>
 
@@ -162,7 +188,7 @@ const structuredData = {
       <p class="lede">
         Probá con otra palabra, revisá la ortografía o quitá algunos filtros.
       </p>
-      <div class="feed-cover__actions">
+      <div class="feed-empty__actions">
         <button class="btn btn--primary" type="button" data-feed-clear>
           Limpiar búsqueda y filtros
         </button>
@@ -174,6 +200,7 @@ const structuredData = {
 
   <script>
     import '../scripts/feed.js';
+    import '../scripts/hero.js';
   </script>
 </BaseLayout>
 
@@ -318,145 +345,346 @@ const structuredData = {
     white-space: nowrap;
   }
 
-  /* Portada ---------------------------------------------------------------- */
+  .feed-toolbar__noscript {
+    flex: 1;
+    font-size: var(--text-xs);
+    color: var(--ink-3);
+  }
+
+  /* Hero ------------------------------------------------------------------- */
 
   .feed-cover {
     position: relative;
+    isolation: isolate;
     display: flex;
     min-height: calc(100svh - var(--chrome-height));
     scroll-snap-align: start;
     scroll-margin-top: var(--chrome-height);
     overflow: hidden;
-    border-bottom: 1px solid var(--line);
+    background:
+      radial-gradient(ellipse at 82% 45%, rgba(42, 97, 80, 0.46), transparent 44%),
+      linear-gradient(135deg, var(--forest-900), var(--forest-950) 72%);
+    color: var(--cream);
   }
 
-  .feed-cover__pattern {
+  .hero__art {
     position: absolute;
-    top: -14%;
-    right: -26%;
-    width: min(88vw, 46rem);
-    opacity: 0.16;
+    z-index: -1;
+    inset: 0;
+    overflow: hidden;
     pointer-events: none;
   }
 
-  .feed-cover__pattern :global(svg) {
-    width: 100%;
-    height: auto;
+  .hero__art-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(169, 192, 166, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(169, 192, 166, 0.07) 1px, transparent 1px);
+    background-size: 4.5rem 4.5rem;
+    mask-image: linear-gradient(90deg, transparent 12%, #000 72%);
+    opacity: 0.55;
   }
 
-  .feed-cover__inner {
+  .hero__art-glow {
+    position: absolute;
+    top: 4%;
+    right: -12%;
+    width: min(78vw, 67rem);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(169, 192, 166, 0.2), transparent 68%);
+    filter: blur(12px);
+  }
+
+  .hero__art :global(svg) {
+    position: absolute;
+    top: 50%;
+    right: -9%;
+    width: min(66vw, 54rem);
+    height: auto;
+    opacity: 0.28;
+    transform: translateY(-50%) rotate(-12deg);
+  }
+
+  .hero__visual {
+    position: absolute;
+    top: 49%;
+    right: clamp(2rem, 8vw, 9rem);
+    display: grid;
+    place-items: center;
+    width: min(39vw, 32rem);
+    aspect-ratio: 1;
+    border: 1px solid rgba(169, 192, 166, 0.28);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(169, 192, 166, 0.12), rgba(7, 30, 24, 0.08) 66%);
+    box-shadow: 0 0 5rem rgba(42, 97, 80, 0.18);
+    transform:
+      translate3d(var(--parallax-x, 0px), var(--parallax-y, 0px), 0)
+      translateY(-50%)
+      rotate(var(--parallax-rotate, 0deg));
+    transition: transform 180ms ease-out;
+    will-change: transform;
+  }
+
+  .hero__visual::before,
+  .hero__visual::after {
+    position: absolute;
+    inset: 8%;
+    border: 1px solid rgba(169, 192, 166, 0.18);
+    border-radius: 50%;
+    content: "";
+  }
+
+  .hero__visual::after {
+    inset: 18%;
+    border-style: dashed;
+    opacity: 0.65;
+  }
+
+  .hero__isotipo {
+    position: relative;
+    z-index: 1;
+    width: 82%;
+    height: auto;
+    filter: drop-shadow(0 0 1.6rem rgba(120, 213, 171, 0.22));
+  }
+
+  .hero__visual-node {
+    position: absolute;
+    z-index: 2;
+    width: 0.55rem;
+    height: 0.55rem;
+    border: 1px solid var(--forest-950);
+    border-radius: 50%;
+    background: var(--sage);
+    box-shadow: 0 0 1rem rgba(169, 192, 166, 0.8);
+  }
+
+  .hero__visual-node--one {
+    top: 16%;
+    right: 24%;
+  }
+
+  .hero__visual-node--two {
+    bottom: 23%;
+    left: 13%;
+    width: 0.4rem;
+    height: 0.4rem;
+    background: var(--ochre);
+  }
+
+  .hero__art-label {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 2rem;
+    color: var(--cream-2);
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    opacity: 0.6;
+  }
+
+  .hero__inner {
     position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: clamp(1.8rem, 5svh, 3.5rem);
-    padding-block: clamp(2rem, 6svh, 4rem);
+    justify-content: flex-end;
+    gap: clamp(2rem, 6svh, 3.5rem);
+    padding-block: 3.5rem 5.5rem;
   }
 
-  .feed-cover__main {
-    display: grid;
-    gap: clamp(1rem, 2.5svh, 1.6rem);
-    max-width: 60rem;
+  .hero__content {
+    max-width: 58rem;
   }
 
-  .feed-cover__title {
-    max-width: 18ch;
-    font-size: clamp(2.5rem, 3.4vw + 1.3rem, 4.4rem);
+  .hero__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: clamp(1.2rem, 3svh, 2rem);
+    color: var(--sage);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+  }
+
+  .hero__eyebrow-dot {
+    width: 0.3rem;
+    height: 0.3rem;
+    flex: none;
+    border-radius: 50%;
+    background: var(--ochre);
+  }
+
+  .hero__title {
+    max-width: 12ch;
+    font-size: clamp(2.85rem, 7.2vw, 6.7rem);
     font-weight: 600;
-    letter-spacing: -0.042em;
-    line-height: 0.96;
+    letter-spacing: -0.065em;
+    line-height: 0.94;
+    text-wrap: balance;
   }
 
-  .feed-cover__lede {
-    max-width: 44ch;
+  .hero__title span {
+    display: block;
+    color: var(--sage);
   }
 
-  .feed-cover__actions {
+  .hero__intro {
+    max-width: 40rem;
+    min-height: 3.6em;
+    margin-top: clamp(1.25rem, 3svh, 2rem);
+    color: var(--cream-2);
+    font-size: clamp(1rem, 1.5vw, 1.28rem);
+    line-height: 1.5;
+  }
+
+  .hero__cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.05em;
+    margin-left: 0.16rem;
+    background: var(--ochre);
+    vertical-align: -0.14em;
+    animation: hero-cursor-blink 1s step-end infinite;
+  }
+
+  .hero__cursor[hidden] {
+    display: none;
+  }
+
+  .hero__actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6rem;
-    margin-top: 0.35rem;
+    gap: 0.45rem;
+    margin-top: 1.3rem;
+    opacity: 0;
+    transform: translateY(8px);
+    animation: hero-actions-in 420ms ease 400ms forwards;
   }
 
-  .feed-cover__aside {
-    display: grid;
-    gap: 0.9rem;
-    max-width: 32rem;
-    padding-top: 1.2rem;
-    border-top: 1px solid var(--line-strong);
-  }
-
-  .feed-cover__stats {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.9rem 1.5rem;
-  }
-
-  .feed-cover__stats dt {
-    font-size: 0.66rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-  }
-
-  .feed-cover__stats dd {
-    font-family: var(--font-display);
-    font-size: clamp(1.6rem, 2.5vw, 2.1rem);
-    font-weight: 600;
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-  }
-
-  .feed-cover__review {
+  .hero__pill {
     display: inline-flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.6rem 0.8rem;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-sm);
-    background: var(--paper-raised);
+    justify-content: center;
+    gap: 0.65rem;
+    min-height: 2.65rem;
+    padding: 0.55rem 1.05rem;
+    border: 1px solid var(--line-cream-strong);
+    border-radius: var(--radius-pill);
+    color: var(--cream);
     font-size: var(--text-sm);
     font-weight: 500;
     text-decoration: none;
-    color: var(--ink-2);
-    transition: border-color 140ms ease;
+    white-space: nowrap;
+    transition:
+      color 180ms ease,
+      background-color 180ms ease,
+      border-color 180ms ease,
+      transform 180ms ease;
   }
 
-  .feed-cover__review:hover {
-    border-color: var(--ink-2);
+  .hero__pill:hover {
+    border-color: var(--cream);
+    background: var(--cream);
+    color: var(--forest-950);
+    transform: translateY(-2px);
   }
 
-  .feed-cover__stamp {
+  .hero__pill--light {
+    border-color: var(--cream);
+    background: var(--cream);
+    color: var(--forest-950);
+  }
+
+  .hero__pill--light:hover {
+    border-color: var(--sage);
+    background: var(--sage);
+  }
+
+  .hero__summary {
+    display: grid;
+    gap: 1rem;
+    max-width: 28rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line-cream);
+  }
+
+  .hero__summary-kicker {
+    color: var(--cream-2);
     font-size: var(--text-xs);
-    color: var(--ink-3);
   }
 
-  .feed-cover__hint {
-    display: flex;
-    align-items: center;
-    gap: 0.55rem;
-    margin-top: auto;
-    font-size: var(--text-xs);
+  .hero__stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .hero__stats dt {
+    color: var(--cream-2);
+    font-size: 0.65rem;
     font-weight: 600;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--ink-3);
   }
 
-  .feed-cover__hint-arrow {
-    display: inline-block;
-    animation: hint-bob 1.8s ease-in-out infinite;
+  .hero__stats dd {
+    margin-top: 0.15rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 2.5vw, 2.3rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
   }
 
-  @keyframes hint-bob {
-    0%,
-    100% {
+  .hero__stamp {
+    color: var(--cream-2);
+    font-size: 0.7rem;
+    opacity: 0.75;
+  }
+
+  .hero__scroll {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: var(--cream-2);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .hero__scroll-line {
+    width: 2.5rem;
+    height: 1px;
+    background: var(--sage);
+    transform-origin: left;
+    animation: hero-scroll-line 1.8s ease-in-out infinite;
+  }
+
+  @keyframes hero-cursor-blink {
+    50% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes hero-actions-in {
+    to {
+      opacity: 1;
       transform: translateY(0);
     }
+  }
+
+  @keyframes hero-scroll-line {
     50% {
-      transform: translateY(4px);
+      transform: scaleX(0.55);
+      opacity: 0.55;
     }
   }
 
@@ -479,33 +707,65 @@ const structuredData = {
     max-width: 38rem;
   }
 
+  .feed-empty__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
   .feed-empty__title {
     font-size: var(--text-3xl);
   }
 
   @media (min-width: 860px) {
-    .feed-cover__inner {
+    .hero__inner {
       display: grid;
-      grid-template-columns: minmax(0, 1.55fr) minmax(17rem, 0.8fr);
-      align-items: end;
-      gap: clamp(2rem, 5vw, 5rem);
+      grid-template-columns: minmax(0, 1.45fr) minmax(16rem, 0.55fr);
+      align-items: center;
+      gap: clamp(2.5rem, 6vw, 7rem);
+      padding-block: 4rem 5rem;
     }
 
-    .feed-cover__main {
-      align-self: center;
+    .hero__summary {
+      align-self: end;
+      margin-bottom: 2.5rem;
     }
 
-    .feed-cover__aside {
-      padding-top: 0;
-      padding-bottom: 2.6rem;
-      border-top: 0;
+    .hero__art :global(svg) {
+      right: -15%;
     }
 
-    .feed-cover__hint {
-      position: absolute;
+    .hero__visual {
+      right: 4%;
+    }
+  }
+
+  @media (max-width: 859px) {
+    .hero__inner {
+      padding-bottom: 5.25rem;
+    }
+
+    .hero__art :global(svg) {
+      top: 18%;
+      right: -30%;
+      width: min(100vw, 43rem);
+      transform: rotate(-12deg);
+    }
+
+    .hero__visual {
+      top: 24%;
+      right: -13%;
+      width: min(76vw, 25rem);
+      opacity: 0.62;
+    }
+
+    .hero__summary {
+      max-width: 24rem;
+    }
+
+    .hero__scroll {
+      right: auto;
       left: var(--gutter);
-      bottom: 1.5rem;
-      margin: 0;
     }
   }
 
@@ -522,14 +782,62 @@ const structuredData = {
       display: none;
     }
 
-    .feed-cover__stats {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+    .hero__eyebrow {
+      flex-wrap: wrap;
+      font-size: 0.58rem;
+      letter-spacing: 0.12em;
+    }
+
+    .hero__title {
+      font-size: clamp(2.7rem, 13vw, 4.5rem);
+    }
+
+    .hero__intro {
+      min-height: 4.5em;
+      font-size: 1rem;
+    }
+
+    .hero__pill {
+      min-height: 2.45rem;
+      padding-inline: 0.85rem;
+      font-size: 0.8rem;
+    }
+
+    .hero__art-label {
+      display: none;
     }
   }
 
   @media (max-width: 380px) {
-    .feed-cover__actions .btn {
+    .hero__actions {
+      gap: 0.35rem;
+    }
+
+    .hero__pill {
+      padding-inline: 0.7rem;
+      font-size: 0.74rem;
+    }
+
+    .feed-empty__actions .btn {
       flex: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero__actions {
+      opacity: 1;
+      transform: none;
+      animation: none;
+    }
+
+    .hero__cursor,
+    .hero__scroll-line {
+      animation: none;
+    }
+
+    .hero__visual {
+      transition: none;
+      will-change: auto;
     }
   }
 </style>

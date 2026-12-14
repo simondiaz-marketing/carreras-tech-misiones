@@ -43,8 +43,9 @@ export const formatShortDate = (isoDate) => {
   return `${day}/${month}/${year}`;
 };
 
-export const formatAdmission = (status, year) => {
+export const formatAdmission = (status, year, closesAt = null) => {
   const label = ADMISSION_STATUSES[status] ?? 'Sin datos de inscripción';
+  if (status === 'abierta' && closesAt) return `Inscripción abierta hasta ${formatDate(closesAt)}`;
   if (status === 'anunciada' && year) return `Convocatoria ${year}`;
   if (status === 'abierta' && year) return `Inscripción abierta ${year}`;
   return label;

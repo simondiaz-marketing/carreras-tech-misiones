@@ -1,6 +1,4 @@
 ---
-import LogoMark from './LogoMark.astro';
-
 const path = Astro.url.pathname;
 const links = [
   { href: '/', label: 'Explorar' },
@@ -14,7 +12,12 @@ const isActive = (href) => (href === '/' ? path === '/' : path.startsWith(href))
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="wordmark" href="/" aria-label="Carreras Tech Misiones, inicio">
-      <LogoMark class="wordmark__mark" />
+      <img
+        class="wordmark__mark"
+        src="/images/brand/isotipo.png"
+        alt=""
+        decoding="async"
+      />
       <span class="wordmark__text">
         <span class="wordmark__name">Carreras Tech</span>
         <span class="wordmark__place">Misiones</span>
@@ -81,6 +84,13 @@ const isActive = (href) => (href === '/' ? path === '/' : path.startsWith(href))
     align-items: center;
     gap: 0.4rem;
     min-width: 0;
+  }
+
+  .wordmark__mark {
+    border-radius: 50%;
+    background: var(--forest-900);
+    object-fit: contain;
+    padding: 0.18rem;
   }
 
   .site-menu {

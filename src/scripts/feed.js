@@ -201,7 +201,7 @@ function initFeed() {
         selected > 0 ? `Filtros, ${selected} activos` : 'Filtros',
       );
     }
-    if (resetButton) resetButton.hidden = selected === 0 && !state.query.trim();
+    if (resetButton) resetButton.hidden = !ready || (selected === 0 && !state.query.trim());
     if (searchClear) searchClear.hidden = !state.query.trim();
     if (visibleCount) visibleCount.textContent = String(visible.length);
     if (status) {
@@ -424,4 +424,10 @@ function initFeed() {
   }
 
   ready = true;
+  updateControls(getVisible());
+  document.querySelectorAll('[data-feed-enhancement]').forEach((element) => {
+    element.hidden = false;
+  });
+  const fallback = document.querySelector('[data-feed-fallback]');
+  if (fallback) fallback.hidden = true;
 }
