@@ -389,6 +389,35 @@ const counter = String(item.index).padStart(2, '0');
     opacity: 0.72;
   }
 
+  @media (max-width: 719px) {
+    .feed-card__header {
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .feed-card__kicker {
+      flex: 1;
+      min-width: 0;
+      gap: 0.25rem 0.4rem;
+    }
+
+    .feed-card__category {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      max-width: 100%;
+      line-height: 1.35;
+    }
+
+    .feed-card__sep {
+      flex: none;
+    }
+
+    .feed-card__counter {
+      padding-top: 0.35rem;
+    }
+  }
+
   @media (min-width: 720px) {
     .feed-card {
       display: flex;

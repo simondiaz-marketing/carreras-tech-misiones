@@ -558,10 +558,24 @@ const structuredData = {
 
     .filter-button {
       padding-inline: 0.7rem;
+      min-height: 2.75rem;
     }
 
     .feed-toolbar__count {
       display: none;
+    }
+
+    .search__input,
+    .filter-reset {
+      min-height: 2.75rem;
+    }
+
+    .filter-reset {
+      width: 2.75rem;
+    }
+
+    .hero__inner {
+      padding-bottom: calc(2rem + env(safe-area-inset-bottom));
     }
 
     .hero__intro {
@@ -594,7 +608,7 @@ const structuredData = {
     }
 
     .hero__pill {
-      min-height: 2.45rem;
+      min-height: 2.75rem;
       padding-inline: 0.85rem;
       font-size: 0.8rem;
     }

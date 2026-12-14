@@ -442,7 +442,7 @@ ol {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  min-height: 2.05rem;
+  min-height: 2.75rem;
   padding: 0.28rem 0.7rem;
   border: 1px solid var(--line-cream);
   border-radius: var(--radius-pill);
@@ -805,6 +805,16 @@ ol {
 
   .site-footer__columns {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .site-footer__columns > div:last-child {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 759px) {
+  .site-footer__columns > div:last-child {
+    grid-column: 1 / -1;
   }
 }
 
