@@ -87,5 +87,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://carreras-te
       import '../scripts/reveal.js';
     </script>
     <slot name="scripts" />
+    <script
+      is:inline
+      src="https://cdn.jsdelivr.net/npm/sienna-accessibility@2.2.333/dist/sienna-accessibility.umd.js"
+      integrity="sha256-EmHEEc7RigG6LWbVmJCpuCvP0EXsUL15MDwJ64y8qt4="
+      crossorigin="anonymous"
+      async
+    ></script>
   </body>
 </html>
