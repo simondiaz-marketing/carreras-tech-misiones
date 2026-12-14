@@ -10,6 +10,7 @@
  */
 
 import { normalizeForSearch } from '../lib/format.js';
+import { animate } from 'motion/mini';
 
 const GROUPS = [
   { key: 'area', param: 'area' },
@@ -46,6 +47,7 @@ function initFeed() {
   const previewButtons = document.querySelectorAll('[data-filter-preview]');
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const cardAnimations = new Map();
   const state = {
     query: '',
     filters: new Map(GROUPS.map(({ key }) => [key, new Set()])),
@@ -56,6 +58,46 @@ function initFeed() {
 
   const chromeOffset = () =>
     (header?.offsetHeight ?? 0) + (toolbar?.offsetHeight ?? 0);
+
+  const stopCardAnimation = (inner) => {
+    const animation = cardAnimations.get(inner);
+    if (!animation) return;
+    animation.stop();
+    cardAnimations.delete(inner);
+    inner.style.removeProperty('opacity');
+    inner.style.removeProperty('transform');
+  };
+
+  const animateCardTransition = (card, direction) => {
+    const inner = card.querySelector('.feed-card__inner');
+    if (!inner || reducedMotion.matches) return;
+
+    stopCardAnimation(inner);
+    const animation = animate(
+      inner,
+      {
+        opacity: [0.62, 1],
+        y: [direction * 24, 0],
+      },
+      {
+        duration: 0.52,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    );
+
+    cardAnimations.set(inner, animation);
+    animation.then(() => {
+      if (cardAnimations.get(inner) !== animation) return;
+      cardAnimations.delete(inner);
+      inner.style.removeProperty('opacity');
+      inner.style.removeProperty('transform');
+    });
+  };
+
+  reducedMotion.addEventListener('change', (event) => {
+    if (!event.matches) return;
+    for (const inner of cardAnimations.keys()) stopCardAnimation(inner);
+  });
 
   const normalize = (value) => normalizeForSearch(value ?? '');
 
@@ -129,9 +171,19 @@ function initFeed() {
 
   const setCurrent = (card, { syncUrl = true } = {}) => {
     if (!card || card.hidden) return;
-    if (currentCard && currentCard !== card) currentCard.removeAttribute('data-active');
+    const previousCard = currentCard;
+    if (previousCard && previousCard !== card) {
+      const previousInner = previousCard.querySelector('.feed-card__inner');
+      if (previousInner) stopCardAnimation(previousInner);
+      previousCard.removeAttribute('data-active');
+    }
+
     currentCard = card;
     card.setAttribute('data-active', 'true');
+    if (previousCard && previousCard !== card) {
+      animateCardTransition(card, cards.indexOf(card) > cards.indexOf(previousCard) ? 1 : -1);
+    }
+
     if (syncUrl) updateUrl();
   };
 
