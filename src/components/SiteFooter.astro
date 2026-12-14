@@ -1,0 +1,61 @@
+---
+import { getCatalog } from '../lib/catalog.js';
+import LogoMark from './LogoMark.astro';
+
+const catalog = await getCatalog();
+const { stats } = catalog;
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="wordmark" href="/" aria-label="Carreras Tech Misiones, inicio">
+        <LogoMark class="wordmark__mark" />
+        <span class="wordmark__text">
+          <span class="wordmark__name">Carreras Tech</span>
+          <span class="wordmark__place">Misiones</span>
+        </span>
+      </a>
+      <p class="site-footer__claim">
+        Catálogo independiente de carreras de tecnología, informática y disciplinas
+        afines en Misiones. Sin publicidad ni inscripciones: solo información y
+        enlaces a las fuentes.
+      </p>
+      <p class="site-footer__claim">
+        Última revisión del catálogo: <strong>{stats.lastVerifiedLabel}</strong>.
+      </p>
+    </div>
+
+    <div class="site-footer__columns">
+      <div>
+        <h2 class="site-footer__heading">Explorar</h2>
+        <ul class="site-footer__list">
+          <li><a href="/">Feed de carreras</a></li>
+          <li><a href="/instituciones/">Instituciones</a></li>
+          <li><a href="/en-revision/">En revisión ({stats.pendingCount})</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="site-footer__heading">Proyecto</h2>
+        <ul class="site-footer__list">
+          <li><a href="/metodologia/">Metodología y fuentes</a></li>
+          <li><a href="/metodologia/#licencia">Licencias</a></li>
+          <li><a href="/metodologia/#correcciones">Correcciones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="site-footer__heading">El catálogo</h2>
+        <ul class="site-footer__list">
+          <li>{stats.publishedCareerCount} carreras publicadas</li>
+          <li>{stats.offeringCount} ofertas activas</li>
+          <li>{stats.totalInstitutionCount} instituciones</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="container site-footer__legal">
+    <span>Proyecto independiente. No representa a las instituciones mencionadas.</span>
+    <span>Código MIT · Datos CC BY 4.0</span>
+  </div>
+</footer>

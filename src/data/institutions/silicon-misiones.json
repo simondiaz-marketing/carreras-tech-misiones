@@ -1,0 +1,21 @@
+{
+  "name": "Silicon Misiones",
+  "shortName": "Silicon Misiones",
+  "type": "organismo",
+  "management": "publica",
+  "website": "https://siliconmisiones.gob.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://siliconmisiones.gob.ar/",
+      "label": "Silicon Misiones",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": "Propuesta desarrollada con convenio universitario.",
+  "verifiedAt": "2026-12-14"
+}

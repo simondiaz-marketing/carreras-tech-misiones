@@ -1,0 +1,48 @@
+{
+  "institution": "unam",
+  "unit": "fio",
+  "name": "Ingeniería Electrónica",
+  "title": "Ingeniero/a Electrónico/a",
+  "level": "universitario",
+  "formationType": "ingenieria",
+  "area": "electronica",
+  "tags": [],
+  "durationMonths": 60,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://fio.unam.edu.ar/index.php?option=com_content&view=article&id=101&catid=87&Itemid=571",
+  "sources": [
+    {
+      "url": "https://fio.unam.edu.ar/index.php?option=com_content&view=article&id=101&catid=87&Itemid=571",
+      "label": "FIO UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Acreditación CONEAU",
+  "offerings": [
+    {
+      "id": "unam-fio-ingenieria-electronica-obera",
+      "location": "obera",
+      "campus": "Juan Manuel de Rosas 325",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://fio.unam.edu.ar/index.php?option=com_content&view=article&id=101&catid=87&Itemid=571",
+          "label": "FIO UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

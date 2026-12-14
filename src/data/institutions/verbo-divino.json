@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Verbo Divino",
+  "shortName": "Verbo Divino",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://fundacionvillacabellomisiones.com.ar/portales/verbo.html",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://fundacionvillacabellomisiones.com.ar/portales/verbo.html",
+      "label": "Fundación Villa Cabello",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

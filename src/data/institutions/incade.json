@@ -1,0 +1,21 @@
+{
+  "name": "INCADE",
+  "shortName": "INCADE",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://incade.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://incade.edu.ar/",
+      "label": "INCADE",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Instituto Superior Espíritu Santo",
+  "shortName": "ISES",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://itesposadas.edu.ar/",
+  "locations": [
+    "apostoles",
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://itesposadas.edu.ar/",
+      "label": "ISES",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

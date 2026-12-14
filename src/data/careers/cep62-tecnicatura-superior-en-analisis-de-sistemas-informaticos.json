@@ -1,0 +1,48 @@
+{
+  "institution": "cep62",
+  "unit": null,
+  "name": "Tecnicatura Superior en Análisis de Sistemas Informáticos",
+  "title": "Técnico/a Superior en Análisis de Sistemas Informáticos",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/cep-n-62/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Incorporación/actualización 2027",
+  "offerings": [
+    {
+      "id": "cep62-tecnicatura-superior-en-analisis-de-sistemas-informaticos-santo-pipo",
+      "location": "santo-pipo",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://des-mis.infd.edu.ar/sitio/cep-n-62/",
+          "label": "DES Misiones",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Oferta 2027)",
+      "notes": null
+    }
+  ]
+}

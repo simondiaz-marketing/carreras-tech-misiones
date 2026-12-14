@@ -1,0 +1,48 @@
+{
+  "institution": "ipsaj",
+  "unit": null,
+  "name": "Tecnicatura Superior en Electrónica Automotriz",
+  "title": "Técnico/a Superior en Electrónica Automotriz",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "electronica",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://ipsaj.edu.ar/",
+  "sources": [
+    {
+      "url": "https://ipsaj.edu.ar/",
+      "label": "IPSAJ",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Enfoque en electrónica aplicada",
+  "offerings": [
+    {
+      "id": "ipsaj-tecnicatura-superior-en-electronica-automotriz-posadas",
+      "location": "posadas",
+      "campus": "Av. Santa Catalina e Ituzaingó",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ipsaj.edu.ar/",
+          "label": "IPSAJ",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

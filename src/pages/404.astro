@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContourPattern from '../components/ContourPattern.astro';
+---
+
+<BaseLayout
+  title="Página no encontrada"
+  description="La página que buscás no existe o cambió de dirección. Volvé al feed de carreras de tecnología de Misiones."
+  noindex
+  bodyClass="page-404"
+>
+  <section class="not-found" aria-labelledby="not-found-title">
+    <div class="not-found__pattern" aria-hidden="true">
+      <ContourPattern seed="404-carreras-tech" color="#8fd3c0" rings={11} />
+    </div>
+    <div class="container not-found__inner">
+      <p class="kicker not-found__kicker">Error 404</p>
+      <p class="not-found__code" aria-hidden="true">404</p>
+      <h1 class="not-found__title" id="not-found-title">Esta página no existe.</h1>
+      <p class="not-found__text">
+        Puede que el enlace esté mal escrito o que la ficha haya cambiado de
+        dirección. El catálogo sigue disponible.
+      </p>
+      <div class="not-found__actions">
+        <a class="btn btn--cream" href="/">Volver al feed</a>
+        <a class="btn btn--on-dark" href="/instituciones/">Ver instituciones</a>
+        <a class="btn btn--ghost not-found__ghost" href="/metodologia/">Metodología</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  :global(body.page-404) {
+    background: var(--forest-950);
+  }
+
+  :global(body.page-404) .site-header {
+    background: rgba(7, 30, 24, 0.86);
+    border-bottom-color: var(--line-cream);
+  }
+
+  :global(body.page-404) .wordmark__name {
+    color: var(--cream);
+  }
+
+  :global(body.page-404) .wordmark__place {
+    color: var(--cream-2);
+  }
+
+  :global(body.page-404) .site-nav__link {
+    color: var(--cream-2);
+  }
+
+  :global(body.page-404) .site-nav__link:hover {
+    background: rgba(246, 240, 226, 0.08);
+    color: var(--cream);
+  }
+
+  :global(body.page-404) .site-nav__link[aria-current='page'] {
+    background: var(--cream);
+    color: var(--forest-950);
+  }
+
+  :global(body.page-404) .site-menu__toggle {
+    border-color: var(--line-cream);
+    color: var(--cream);
+  }
+
+  .not-found {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: calc(100svh - var(--header-height));
+    overflow: hidden;
+    background:
+      radial-gradient(90% 70% at 80% 15%, rgba(143, 211, 192, 0.12), transparent 60%),
+      var(--forest-950);
+    color: var(--cream);
+  }
+
+  .not-found__pattern {
+    position: absolute;
+    right: -18%;
+    bottom: -30%;
+    width: min(120vw, 55rem);
+    opacity: 0.45;
+    pointer-events: none;
+  }
+
+  .not-found__pattern :global(svg) {
+    width: 100%;
+    height: auto;
+  }
+
+  .not-found__inner {
+    position: relative;
+    display: grid;
+    gap: 0.9rem;
+    padding-block: clamp(3rem, 8vw, 6rem);
+  }
+
+  .not-found__kicker {
+    color: var(--ochre);
+  }
+
+  .not-found__code {
+    font-family: var(--font-display);
+    font-size: clamp(6rem, 24vw, 15rem);
+    font-weight: 600;
+    letter-spacing: -0.06em;
+    line-height: 0.8;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(246, 240, 226, 0.28);
+    user-select: none;
+  }
+
+  .not-found__title {
+    max-width: 18ch;
+    font-size: var(--text-3xl);
+  }
+
+  .not-found__text {
+    max-width: 46ch;
+    font-size: var(--text-lg);
+    color: var(--cream-2);
+  }
+
+  .not-found__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.75rem;
+  }
+
+  .not-found__ghost {
+    color: var(--cream-2);
+  }
+
+  .not-found__ghost:hover {
+    background: rgba(246, 240, 226, 0.08);
+    color: var(--cream);
+  }
+
+  :global(body.page-404) .site-footer {
+    margin-top: 0;
+  }
+</style>

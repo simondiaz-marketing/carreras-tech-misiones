@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Lisandro de la Torre",
+  "shortName": "ISLT",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://institutodelatorre.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://institutodelatorre.edu.ar/",
+      "label": "ISLT",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

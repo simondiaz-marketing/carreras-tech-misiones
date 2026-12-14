@@ -1,0 +1,48 @@
+{
+  "institution": "silicon-misiones",
+  "unit": null,
+  "name": "Tecnicatura Universitaria en Mecatrónica",
+  "title": "Tecnicatura Universitaria en Mecatrónica",
+  "level": "universitario",
+  "formationType": "tecnicatura-universitaria",
+  "area": "mecatronica",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://siliconmisiones.gob.ar/tum/",
+      "label": "Silicon Misiones",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Cohorte 2023-2025 finalizada; sin convocatoria 2027 confirmada",
+  "offerings": [
+    {
+      "id": "silicon-misiones-tecnicatura-universitaria-en-mecatronica-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "discontinuada",
+      "admissionStatus": "sin-convocatoria",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://siliconmisiones.gob.ar/tum/",
+          "label": "Silicon Misiones",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Cohorte 2023-2025 finalizada; sin convocatoria 2027 confirmada",
+      "notes": null
+    }
+  ]
+}

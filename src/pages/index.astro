@@ -1,0 +1,537 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CareerCard from '../components/CareerCard.astro';
+import ContourPattern from '../components/ContourPattern.astro';
+import FilterDialog from '../components/FilterDialog.astro';
+import { getCatalog } from '../lib/catalog.js';
+
+const { feedItems, filters, stats } = await getCatalog();
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Carreras Tech Misiones',
+  url: Astro.site?.toString(),
+  inLanguage: 'es-AR',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${Astro.site?.toString() ?? 'https://carreras-tech-misiones.vercel.app/'}?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+---
+
+<BaseLayout
+  bodyClass="page-feed"
+  description="Explorá en formato vertical todas las carreras de tecnología e informática de Misiones: universidades e institutos, duración, modalidad, sede e inscripción, con enlaces a la fuente oficial."
+>
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(structuredData)}
+  />
+
+  <div class="feed-toolbar">
+    <div class="container feed-toolbar__inner">
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7" />
+          <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+        </svg>
+        <label class="sr-only" for="feed-search">Buscar por carrera, institución, área o localidad</label>
+        <input
+          class="input search__input"
+          id="feed-search"
+          type="search"
+          name="q"
+          placeholder="Carrera, institución o ciudad"
+          autocomplete="off"
+          spellcheck="false"
+          data-feed-search
+        />
+        <button
+          class="search__clear"
+          type="button"
+          aria-label="Borrar búsqueda"
+          data-search-clear
+          hidden
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <button class="filter-button" type="button" data-filter-open aria-label="Filtros">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+          <path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+        </svg>
+        <span class="filter-button__label">Filtros</span>
+        <span class="filter-button__badge" data-filter-badge hidden>0</span>
+      </button>
+
+      <button
+        class="filter-reset"
+        type="button"
+        aria-label="Limpiar búsqueda y filtros"
+        data-feed-reset
+        hidden
+      >
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+          <path d="M5 8a8 8 0 1 1-1 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M4 3v5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <p class="feed-toolbar__count" aria-hidden="true">
+        <span data-feed-visible>{stats.offeringCount}</span> ofertas
+      </p>
+      <p class="sr-only" role="status" data-feed-status></p>
+    </div>
+  </div>
+
+  <section class="feed-cover" data-feed-cover aria-labelledby="feed-title">
+    <div class="feed-cover__pattern" aria-hidden="true">
+      <ContourPattern seed="carreras-tech-misiones" color="#1a4a3b" rings={12} />
+    </div>
+    <div class="container feed-cover__inner">
+      <div class="feed-cover__main">
+        <p class="kicker">
+          Catálogo independiente
+          <span class="kicker__divider" aria-hidden="true"></span>
+          Misiones, Argentina
+        </p>
+        <h1 class="feed-cover__title" id="feed-title">
+          La oferta tech de Misiones, carrera por carrera.
+        </h1>
+        <p class="lede feed-cover__lede">
+          Universidades e institutos superiores, públicos y privados. Duración,
+          modalidad, sede e inscripción, con enlaces a la fuente de cada dato.
+        </p>
+        <div class="feed-cover__actions">
+          <a class="btn btn--primary" href="#feed">
+            Empezar a explorar <span aria-hidden="true">↓</span>
+          </a>
+          <a class="btn btn--outline" href="/metodologia/">Cómo verificamos</a>
+        </div>
+      </div>
+
+      <aside class="feed-cover__aside" aria-label="Resumen del catálogo">
+        <dl class="feed-cover__stats">
+          <div>
+            <dt>Carreras publicadas</dt>
+            <dd>{stats.publishedCareerCount}</dd>
+          </div>
+          <div>
+            <dt>Ofertas activas</dt>
+            <dd>{stats.offeringCount}</dd>
+          </div>
+          <div>
+            <dt>Instituciones</dt>
+            <dd>{stats.totalInstitutionCount}</dd>
+          </div>
+          <div>
+            <dt>Localidades</dt>
+            <dd>{stats.locationCount}</dd>
+          </div>
+        </dl>
+        <a class="feed-cover__review" href="/en-revision/">
+          <span>{stats.pendingCount} registros fuera del feed</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <p class="feed-cover__stamp">
+          Última revisión: {stats.lastVerifiedLabel}
+        </p>
+      </aside>
+
+      <p class="feed-cover__hint" data-feed-hint>
+        Deslizá para recorrer el feed
+        <span class="feed-cover__hint-arrow" aria-hidden="true">↓</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="feed" id="feed" data-feed>
+    {feedItems.map((item) => <CareerCard item={item} />)}
+  </div>
+
+  <div class="feed-empty" data-feed-empty hidden>
+    <div class="container feed-empty__inner">
+      <p class="kicker">Sin coincidencias</p>
+      <h2 class="feed-empty__title">No encontramos carreras con esos criterios.</h2>
+      <p class="lede">
+        Probá con otra palabra, revisá la ortografía o quitá algunos filtros.
+        También podés consultar los registros que quedaron fuera del feed.
+      </p>
+      <div class="feed-cover__actions">
+        <button class="btn btn--primary" type="button" data-feed-clear>
+          Limpiar búsqueda y filtros
+        </button>
+        <a class="btn btn--outline" href="/en-revision/">Ver registros en revisión</a>
+      </div>
+    </div>
+  </div>
+
+  <FilterDialog filters={filters} total={stats.offeringCount} />
+
+  <script>
+    import '../scripts/feed.js';
+  </script>
+</BaseLayout>
+
+<style>
+  :global(html:has(body.page-feed)) {
+    scroll-snap-type: y proximity;
+  }
+
+  :global(body.page-feed) {
+    --chrome-height: calc(var(--header-height) + var(--toolbar-height));
+  }
+
+  /* Barra de búsqueda y filtros ------------------------------------------- */
+
+  .feed-toolbar {
+    position: sticky;
+    top: var(--header-height);
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    min-height: var(--toolbar-height);
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(14px) saturate(1.05);
+  }
+
+  .feed-toolbar__inner {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .search {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .search__icon {
+    position: absolute;
+    top: 50%;
+    left: 0.9rem;
+    width: 1.05rem;
+    height: 1.05rem;
+    color: var(--ink-3);
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  .search__input {
+    min-height: 2.55rem;
+    padding: 0.45rem 2.4rem 0.45rem 2.55rem;
+    border-radius: var(--radius-pill);
+    background: var(--paper-raised);
+    font-size: var(--text-sm);
+  }
+
+  .search__input::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  .search__clear {
+    position: absolute;
+    top: 50%;
+    right: 0.45rem;
+    display: grid;
+    place-items: center;
+    width: 1.8rem;
+    height: 1.8rem;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink-3);
+    transform: translateY(-50%);
+  }
+
+  .search__clear:hover {
+    background: var(--paper-deep);
+    color: var(--ink);
+  }
+
+  .filter-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    min-height: 2.55rem;
+    padding: 0.4rem 0.9rem;
+    flex: none;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-pill);
+    background: var(--paper-raised);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ink);
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+
+  .filter-button:hover {
+    border-color: var(--ink);
+  }
+
+  .filter-button__badge {
+    display: grid;
+    place-items: center;
+    min-width: 1.25rem;
+    height: 1.25rem;
+    padding-inline: 0.25rem;
+    border-radius: var(--radius-pill);
+    background: var(--clay);
+    color: #fff7ef;
+    font-size: 0.66rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .filter-reset {
+    display: grid;
+    place-items: center;
+    width: 2.55rem;
+    height: 2.55rem;
+    flex: none;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink-2);
+  }
+
+  .filter-reset:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+
+  .feed-toolbar__count {
+    flex: none;
+    margin-left: auto;
+    padding-left: 0.4rem;
+    font-size: var(--text-xs);
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-3);
+    white-space: nowrap;
+  }
+
+  /* Portada ---------------------------------------------------------------- */
+
+  .feed-cover {
+    position: relative;
+    display: flex;
+    min-height: calc(100svh - var(--chrome-height));
+    scroll-snap-align: start;
+    scroll-margin-top: var(--chrome-height);
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .feed-cover__pattern {
+    position: absolute;
+    top: -14%;
+    right: -26%;
+    width: min(88vw, 46rem);
+    opacity: 0.16;
+    pointer-events: none;
+  }
+
+  .feed-cover__pattern :global(svg) {
+    width: 100%;
+    height: auto;
+  }
+
+  .feed-cover__inner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(1.8rem, 5svh, 3.5rem);
+    padding-block: clamp(2rem, 6svh, 4rem);
+  }
+
+  .feed-cover__main {
+    display: grid;
+    gap: clamp(1rem, 2.5svh, 1.6rem);
+    max-width: 60rem;
+  }
+
+  .feed-cover__title {
+    max-width: 18ch;
+    font-size: clamp(2.5rem, 3.4vw + 1.3rem, 4.4rem);
+    font-weight: 600;
+    letter-spacing: -0.042em;
+    line-height: 0.96;
+  }
+
+  .feed-cover__lede {
+    max-width: 44ch;
+  }
+
+  .feed-cover__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.35rem;
+  }
+
+  .feed-cover__aside {
+    display: grid;
+    gap: 0.9rem;
+    max-width: 32rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--line-strong);
+  }
+
+  .feed-cover__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem 1.5rem;
+  }
+
+  .feed-cover__stats dt {
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .feed-cover__stats dd {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+
+  .feed-cover__review {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--paper-raised);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--ink-2);
+    transition: border-color 140ms ease;
+  }
+
+  .feed-cover__review:hover {
+    border-color: var(--ink-2);
+  }
+
+  .feed-cover__stamp {
+    font-size: var(--text-xs);
+    color: var(--ink-3);
+  }
+
+  .feed-cover__hint {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: auto;
+    font-size: var(--text-xs);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .feed-cover__hint-arrow {
+    display: inline-block;
+    animation: hint-bob 1.8s ease-in-out infinite;
+  }
+
+  @keyframes hint-bob {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(4px);
+    }
+  }
+
+  /* Feed ------------------------------------------------------------------- */
+
+  .feed {
+    display: block;
+  }
+
+  .feed-empty {
+    display: grid;
+    place-items: center;
+    min-height: calc(100svh - var(--chrome-height));
+    padding-block: 3rem;
+  }
+
+  .feed-empty__inner {
+    display: grid;
+    gap: 1rem;
+    max-width: 38rem;
+  }
+
+  .feed-empty__title {
+    font-size: var(--text-3xl);
+  }
+
+  @media (min-width: 860px) {
+    .feed-cover__inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(17rem, 0.8fr);
+      align-items: end;
+      gap: clamp(2rem, 5vw, 5rem);
+    }
+
+    .feed-cover__main {
+      align-self: center;
+    }
+
+    .feed-cover__aside {
+      padding-top: 0;
+      padding-bottom: 2.6rem;
+      border-top: 0;
+    }
+
+    .feed-cover__hint {
+      position: absolute;
+      left: var(--gutter);
+      bottom: 1.5rem;
+      margin: 0;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .filter-button__label {
+      display: none;
+    }
+
+    .filter-button {
+      padding-inline: 0.7rem;
+    }
+
+    .feed-toolbar__count {
+      display: none;
+    }
+
+    .feed-cover__stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 380px) {
+    .feed-cover__actions .btn {
+      flex: 1;
+    }
+  }
+</style>

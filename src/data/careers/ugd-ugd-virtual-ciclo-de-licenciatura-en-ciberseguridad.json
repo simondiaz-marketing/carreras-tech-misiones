@@ -1,0 +1,48 @@
+{
+  "institution": "ugd",
+  "unit": "ugd-virtual",
+  "name": "Ciclo de Licenciatura en Ciberseguridad",
+  "title": "Licenciado/a en Ciberseguridad",
+  "level": "universitario",
+  "formationType": "ciclo-complementacion",
+  "area": "ciberseguridad",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": "Requiere formación previa en informática",
+  "curriculumUrl": "https://virtual.ugd.edu.ar/ar/courses/ciclo-lic-ciberseguridad",
+  "sources": [
+    {
+      "url": "https://virtual.ugd.edu.ar/ar/courses/ciclo-lic-ciberseguridad",
+      "label": "UGD Virtual",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Requiere formación previa en informática",
+  "offerings": [
+    {
+      "id": "ugd-ugd-virtual-ciclo-de-licenciatura-en-ciberseguridad-posadas",
+      "location": "posadas",
+      "campus": "Salta esq. Colón",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://virtual.ugd.edu.ar/ar/courses/ciclo-lic-ciberseguridad",
+          "label": "UGD Virtual",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

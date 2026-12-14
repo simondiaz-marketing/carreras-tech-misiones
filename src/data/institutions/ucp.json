@@ -1,0 +1,21 @@
+{
+  "name": "Universidad de la Cuenca del Plata",
+  "shortName": "UCP",
+  "type": "universidad",
+  "management": "privada",
+  "website": "https://www.ucp.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.ucp.edu.ar/",
+      "label": "UCP",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

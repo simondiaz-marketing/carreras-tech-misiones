@@ -1,0 +1,21 @@
+{
+  "name": "EPET Nº 7",
+  "shortName": "EPET Nº 7",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": null,
+  "locations": [
+    "jardin-america"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

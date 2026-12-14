@@ -1,0 +1,48 @@
+{
+  "institution": "epet5",
+  "unit": null,
+  "name": "Tecnicatura Superior en Automatización y Robótica",
+  "title": "Técnico/a Superior en Automatización y Robótica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Sistema CGE Misiones",
+  "offerings": [
+    {
+      "id": "epet5-tecnicatura-superior-en-automatizacion-y-robotica-apostoles",
+      "location": "apostoles",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

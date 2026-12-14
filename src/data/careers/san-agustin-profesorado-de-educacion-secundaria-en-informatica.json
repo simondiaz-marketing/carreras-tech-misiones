@@ -1,0 +1,48 @@
+{
+  "institution": "san-agustin",
+  "unit": null,
+  "name": "Profesorado de Educación Secundaria en Informática",
+  "title": "Profesorado de Educación Secundaria en Informática",
+  "level": "superior-no-universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://apostoles.gob.ar/ofunim/",
+      "label": "OFUNIM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "pendiente",
+  "notes": "Contradicción: figura en SPEPM pero no en la oferta 2026 de OFUNIM Apóstoles",
+  "offerings": [
+    {
+      "id": "san-agustin-profesorado-de-educacion-secundaria-en-informatica-apostoles",
+      "location": "apostoles",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://apostoles.gob.ar/ofunim/",
+          "label": "OFUNIM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Contradicción: figura en SPEPM pero no en la oferta 2026 de OFUNIM Apóstoles",
+      "notes": null
+    }
+  ]
+}

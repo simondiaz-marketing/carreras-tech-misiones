@@ -1,0 +1,68 @@
+---
+import { Font } from 'astro:assets';
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+  bodyClass?: string;
+  type?: 'website' | 'article';
+}
+
+const {
+  title,
+  description = 'Catálogo independiente de carreras de tecnología e informática en Misiones: universidades, institutos superiores, sedes, duración, modalidad y estado de inscripción.',
+  noindex = false,
+  bodyClass = '',
+  type = 'website',
+} = Astro.props;
+
+const siteName = 'Carreras Tech Misiones';
+const fullTitle = title ? `${title} · ${siteName}` : `${siteName} — Carreras de tecnología en Misiones`;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://carreras-tech-misiones.vercel.app');
+---
+
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#0b2a22" />
+    <meta name="color-scheme" content="light" />
+
+    <meta property="og:type" content={type} />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <Font cssVariable="--font-display" preload />
+    <Font cssVariable="--font-body" />
+
+    <slot name="head" />
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <SiteHeader />
+    <main class="main" id="contenido">
+      <slot />
+    </main>
+    <SiteFooter />
+    <slot name="scripts" />
+  </body>
+</html>

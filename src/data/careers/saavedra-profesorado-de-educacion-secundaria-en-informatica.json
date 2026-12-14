@@ -1,0 +1,69 @@
+{
+  "institution": "saavedra",
+  "unit": null,
+  "name": "Profesorado de Educación Secundaria en Informática",
+  "title": "Profesor/a de Educación Secundaria en Informática",
+  "level": "superior-no-universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://ariasdesaavedra.edu.ar/carreras/profesorados/profesorado-en-informatica/",
+  "sources": [
+    {
+      "url": "https://ariasdesaavedra.edu.ar/carreras/profesorados/profesorado-en-informatica/",
+      "label": "Instituto Saavedra",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Confirmar apertura 2027 en sedes del interior",
+  "offerings": [
+    {
+      "id": "saavedra-profesorado-de-educacion-secundaria-en-informatica-posadas",
+      "location": "posadas",
+      "campus": "Félix de Azara y Belgrano (Posadas)",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ariasdesaavedra.edu.ar/carreras/profesorados/profesorado-en-informatica/",
+          "label": "Instituto Saavedra",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    },
+    {
+      "id": "saavedra-profesorado-de-educacion-secundaria-en-informatica-obera",
+      "location": "obera",
+      "campus": "Sarmiento 1055 (Oberá)",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ariasdesaavedra.edu.ar/carreras/profesorados/profesorado-en-informatica/",
+          "label": "Instituto Saavedra",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

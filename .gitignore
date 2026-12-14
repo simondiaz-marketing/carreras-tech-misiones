@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+.astro/
+
+# Vercel
+.vercel/
+
+# Entorno
+.env
+.env.*
+!.env.example
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

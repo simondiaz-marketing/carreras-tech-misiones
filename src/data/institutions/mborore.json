@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Combate de Mbororé",
+  "shortName": "Combate de Mbororé",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://www.combatemborore.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.combatemborore.edu.ar/",
+      "label": "Combate de Mbororé",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

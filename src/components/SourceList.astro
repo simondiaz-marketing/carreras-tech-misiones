@@ -1,0 +1,131 @@
+---
+import { SOURCE_SCOPES, SOURCE_TYPES } from '../lib/constants.js';
+import { formatDate } from '../lib/format.js';
+
+interface Props {
+  sources: any[];
+  verifiedAt?: string;
+  title?: string;
+  intro?: string;
+}
+
+const {
+  sources,
+  verifiedAt,
+  title = 'Fuentes',
+  intro = 'Cada dato del registro remite a una fuente consultable.',
+} = Astro.props;
+
+const host = (url) => {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url;
+  }
+};
+---
+
+<section class="source-list">
+  <div class="source-list__heading">
+    <h2 class="source-list__title">{title}</h2>
+    <p class="source-list__intro">{intro}</p>
+  </div>
+
+  <ul class="source-list__items">
+    {sources.map((source) => (
+      <li class="source">
+        <a class="source__link" href={source.url} target="_blank" rel="noopener noreferrer">
+          <span class="source__label">{source.label}</span>
+          <span class="source__host">{host(source.url)}</span>
+          <span class="source__arrow" aria-hidden="true">↗</span>
+          <span class="sr-only">(se abre en una pestaña nueva)</span>
+        </a>
+        <p class="source__meta">
+          {SOURCE_TYPES[source.type] ?? source.type}
+          <span aria-hidden="true">·</span>
+          Alcance: {SOURCE_SCOPES[source.scope] ?? source.scope}
+        </p>
+      </li>
+    ))}
+  </ul>
+
+  {verifiedAt && (
+    <p class="source-list__date">Revisión del registro: {formatDate(verifiedAt)}.</p>
+  )}
+</section>
+
+<style>
+  .source-list {
+    display: grid;
+    gap: 1.1rem;
+  }
+
+  .source-list__heading {
+    display: grid;
+    gap: 0.35rem;
+  }
+
+  .source-list__title {
+    font-size: var(--text-2xl);
+  }
+
+  .source-list__intro {
+    max-width: 56ch;
+    font-size: var(--text-sm);
+    color: var(--ink-3);
+  }
+
+  .source-list__items {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .source {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.2rem 1rem;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--paper-raised);
+  }
+
+  .source__link {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.45rem;
+    min-width: 0;
+    color: var(--ink);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-decoration-color: rgba(20, 35, 29, 0.3);
+  }
+
+  .source__link:hover {
+    color: var(--forest-700);
+  }
+
+  .source__host {
+    font-weight: 400;
+    color: var(--ink-3);
+    overflow-wrap: anywhere;
+  }
+
+  .source__arrow {
+    color: var(--clay);
+    font-size: 0.8em;
+  }
+
+  .source__meta {
+    font-size: var(--text-xs);
+    color: var(--ink-3);
+  }
+
+  .source-list__date {
+    font-size: var(--text-xs);
+    color: var(--ink-3);
+  }
+</style>

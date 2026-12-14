@@ -1,0 +1,62 @@
+[
+  {
+    "id": "apostoles",
+    "name": "Apóstoles",
+    "department": "Apóstoles",
+    "province": "Misiones"
+  },
+  {
+    "id": "aristobulo-del-valle",
+    "name": "Aristóbulo del Valle",
+    "department": "Cainguás",
+    "province": "Misiones"
+  },
+  {
+    "id": "garupa",
+    "name": "Garupá",
+    "department": "Capital",
+    "province": "Misiones"
+  },
+  {
+    "id": "jardin-america",
+    "name": "Jardín América",
+    "department": "San Ignacio",
+    "province": "Misiones"
+  },
+  {
+    "id": "obera",
+    "name": "Oberá",
+    "department": "Oberá",
+    "province": "Misiones"
+  },
+  {
+    "id": "posadas",
+    "name": "Posadas",
+    "department": "Capital",
+    "province": "Misiones"
+  },
+  {
+    "id": "puerto-esperanza",
+    "name": "Puerto Esperanza",
+    "department": "Iguazú",
+    "province": "Misiones"
+  },
+  {
+    "id": "puerto-piray",
+    "name": "Puerto Piray",
+    "department": "Montecarlo",
+    "province": "Misiones"
+  },
+  {
+    "id": "santo-pipo",
+    "name": "Santo Pipó",
+    "department": "San Ignacio",
+    "province": "Misiones"
+  },
+  {
+    "id": "wanda",
+    "name": "Wanda",
+    "department": "Iguazú",
+    "province": "Misiones"
+  }
+]

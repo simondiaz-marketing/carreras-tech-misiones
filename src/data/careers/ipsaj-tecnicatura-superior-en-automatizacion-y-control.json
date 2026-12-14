@@ -1,0 +1,48 @@
+{
+  "institution": "ipsaj",
+  "unit": null,
+  "name": "Tecnicatura Superior en Automatización y Control",
+  "title": "Técnico/a Superior en Automatización y Control",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://ipsaj.edu.ar/",
+  "sources": [
+    {
+      "url": "https://ipsaj.edu.ar/",
+      "label": "IPSAJ",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Ciclo básico 1,5 años + superior 1,5 años",
+  "offerings": [
+    {
+      "id": "ipsaj-tecnicatura-superior-en-automatizacion-y-control-posadas",
+      "location": "posadas",
+      "campus": "Av. Santa Catalina e Ituzaingó",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ipsaj.edu.ar/",
+          "label": "IPSAJ",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

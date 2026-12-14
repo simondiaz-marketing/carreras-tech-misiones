@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior de Informática",
+  "shortName": "ISI Puerto Piray",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": null,
+  "locations": [
+    "puerto-piray"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://catalogo-inet.educacion.gob.ar/instituciones/1511/54?departamento=0&localidad=0",
+      "label": "Catálogo INET",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "notes": "CUE 540088500.",
+  "verifiedAt": "2026-12-14"
+}

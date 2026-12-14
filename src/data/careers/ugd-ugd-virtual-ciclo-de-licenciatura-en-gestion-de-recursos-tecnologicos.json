@@ -1,0 +1,48 @@
+{
+  "institution": "ugd",
+  "unit": "ugd-virtual",
+  "name": "Ciclo de Licenciatura en Gestión de Recursos Tecnológicos",
+  "title": "Licenciado/a en Gestión de Recursos Tecnológicos",
+  "level": "universitario",
+  "formationType": "ciclo-complementacion",
+  "area": "gestion-tecnologia",
+  "tags": [],
+  "durationMonths": 24,
+  "intermediateTitles": [],
+  "admissionRequirements": "Requiere título técnico/analista previo",
+  "curriculumUrl": "https://virtual.ugd.edu.ar/ar/courses/recursos",
+  "sources": [
+    {
+      "url": "https://virtual.ugd.edu.ar/ar/courses/recursos",
+      "label": "UGD Virtual",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Requiere título técnico/analista previo",
+  "offerings": [
+    {
+      "id": "ugd-ugd-virtual-ciclo-de-licenciatura-en-gestion-de-recursos-tecnologicos-posadas",
+      "location": "posadas",
+      "campus": "Salta esq. Colón",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://virtual.ugd.edu.ar/ar/courses/recursos",
+          "label": "UGD Virtual",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

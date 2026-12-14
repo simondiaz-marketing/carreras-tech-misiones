@@ -1,0 +1,48 @@
+{
+  "institution": "ipesmi",
+  "unit": null,
+  "name": "Tecnicatura Superior en Analista de Sistemas",
+  "title": "Técnico/a Superior en Analista de Sistemas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://ipesmi.edu.ar/carreras/tecnicatura/tecnico-superior-en-analista-de-sistemas/",
+  "sources": [
+    {
+      "url": "https://ipesmi.edu.ar/carreras/tecnicatura/tecnico-superior-en-analista-de-sistemas/",
+      "label": "IPESMI",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Verificar habilitación por sede en interior Denominación oficial a verificar.",
+  "offerings": [
+    {
+      "id": "ipesmi-tecnicatura-superior-en-analista-de-sistemas-posadas",
+      "location": "posadas",
+      "campus": "Salta 1968",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ipesmi.edu.ar/carreras/tecnicatura/tecnico-superior-en-analista-de-sistemas/",
+          "label": "IPESMI",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Ingresos 2027)",
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Universidad Nacional de Misiones",
+  "shortName": "UNaM",
+  "type": "universidad",
+  "management": "publica",
+  "website": "https://www.unam.edu.ar/",
+  "locations": [
+    "apostoles",
+    "obera"
+  ],
+  "units": [
+    {
+      "id": "fio",
+      "name": "Facultad de Ingeniería",
+      "website": "https://www.fio.unam.edu.ar/"
+    },
+    {
+      "id": "fceqyn",
+      "name": "Facultad de Ciencias Exactas, Químicas y Naturales",
+      "website": "https://www.fceqyn.unam.edu.ar/"
+    },
+    {
+      "id": "fayd",
+      "name": "Facultad de Arte y Diseño",
+      "website": "https://www.fayd.unam.edu.ar/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.fio.unam.edu.ar/",
+      "label": "FIO UNaM",
+      "type": "oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://www.fceqyn.unam.edu.ar/",
+      "label": "FCEQyN UNaM",
+      "type": "oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://www.fayd.unam.edu.ar/",
+      "label": "FAyD UNaM",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

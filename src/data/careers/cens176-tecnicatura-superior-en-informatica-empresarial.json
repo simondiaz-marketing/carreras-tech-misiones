@@ -1,0 +1,48 @@
+{
+  "institution": "cens176",
+  "unit": null,
+  "name": "Tecnicatura Superior en Informática Empresarial",
+  "title": "Técnico/a Superior en Informática Empresarial",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Sistema CGE Misiones",
+  "offerings": [
+    {
+      "id": "cens176-tecnicatura-superior-en-informatica-empresarial-posadas",
+      "location": "posadas",
+      "campus": "Gómez Portiño 5170",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

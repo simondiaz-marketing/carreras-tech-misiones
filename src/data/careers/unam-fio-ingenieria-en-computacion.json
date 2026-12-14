@@ -1,0 +1,48 @@
+{
+  "institution": "unam",
+  "unit": "fio",
+  "name": "Ingeniería en Computación",
+  "title": "Ingeniero/a en Computación",
+  "level": "universitario",
+  "formationType": "ingenieria",
+  "area": "ingenieria-informatica",
+  "tags": [],
+  "durationMonths": 60,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://www.fio.unam.edu.ar/index.php?option=com_content&view=article&id=436&Itemid=615",
+  "sources": [
+    {
+      "url": "https://www.fio.unam.edu.ar/index.php?option=com_content&view=article&id=436&Itemid=615",
+      "label": "FIO UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Dictamen CONEAU IF-2018-26687397-APN-CONEAUME",
+  "offerings": [
+    {
+      "id": "unam-fio-ingenieria-en-computacion-obera",
+      "location": "obera",
+      "campus": "Juan Manuel de Rosas 325",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.fio.unam.edu.ar/index.php?option=com_content&view=article&id=436&Itemid=615",
+          "label": "FIO UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

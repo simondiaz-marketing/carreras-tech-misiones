@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Antonio Ruiz de Montoya",
+  "shortName": "ISARM",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://www.isparm.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.isparm.edu.ar/",
+      "label": "ISARM",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

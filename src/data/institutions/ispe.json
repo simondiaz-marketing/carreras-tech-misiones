@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Puerto Esperanza",
+  "shortName": "IS Puerto Esperanza",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": null,
+  "locations": [
+    "puerto-esperanza"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

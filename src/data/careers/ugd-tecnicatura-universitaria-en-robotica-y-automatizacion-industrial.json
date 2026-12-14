@@ -1,0 +1,48 @@
+{
+  "institution": "ugd",
+  "unit": null,
+  "name": "Tecnicatura Universitaria en Robótica y Automatización Industrial",
+  "title": "Tecnicatura Universitaria en Robótica y Automatización Industrial",
+  "level": "universitario",
+  "formationType": "tecnicatura-universitaria",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://ugd.edu.ar/es/noticia/1045-se-realizo-el-lanzamiento-de-la-tecnicatura-universitaria-en-robotica-y-automatizacion-industrial",
+      "label": "UGD Noticias",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Posiblemente discontinuada (lanzada en 2020; ausente del catálogo 2026/2027)",
+  "offerings": [
+    {
+      "id": "ugd-tecnicatura-universitaria-en-robotica-y-automatizacion-industrial-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "discontinuada",
+      "admissionStatus": "sin-convocatoria",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ugd.edu.ar/es/noticia/1045-se-realizo-el-lanzamiento-de-la-tecnicatura-universitaria-en-robotica-y-automatizacion-industrial",
+          "label": "UGD Noticias",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Posiblemente discontinuada (lanzada en 2020; ausente del catálogo 2026/2027)",
+      "notes": null
+    }
+  ]
+}

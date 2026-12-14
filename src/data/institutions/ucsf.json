@@ -1,0 +1,21 @@
+{
+  "name": "Universidad Católica de Santa Fe",
+  "shortName": "UCSF",
+  "type": "universidad",
+  "management": "privada",
+  "website": "https://www.ucsf.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.ucsf.edu.ar/",
+      "label": "UCSF",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": "Sede Santos Mártires, Posadas.",
+  "verifiedAt": "2026-12-14"
+}

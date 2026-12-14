@@ -1,0 +1,48 @@
+{
+  "institution": "ispm1",
+  "unit": null,
+  "name": "Tecnicatura Superior en Automatización y Robótica",
+  "title": "Técnico/a Superior en Automatización y Robótica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-automatizacion-y-robotica",
+  "sources": [
+    {
+      "url": "https://politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-automatizacion-y-robotica",
+      "label": "ISPM Nº 1",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Validez nacional",
+  "offerings": [
+    {
+      "id": "ispm1-tecnicatura-superior-en-automatizacion-y-robotica-posadas",
+      "location": "posadas",
+      "campus": "Los Cardenales 6992, Bº Itaembé Guazú",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-automatizacion-y-robotica",
+          "label": "ISPM Nº 1",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

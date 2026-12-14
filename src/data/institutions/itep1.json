@@ -1,0 +1,21 @@
+{
+  "name": "ITEP Nº 1",
+  "shortName": "ITEP Nº 1",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": null,
+  "locations": [
+    "aristobulo-del-valle"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

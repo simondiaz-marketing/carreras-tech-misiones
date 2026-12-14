@@ -1,0 +1,487 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SourceList from '../../components/SourceList.astro';
+import {
+  INSTITUTION_TYPES,
+  MANAGEMENTS,
+} from '../../lib/constants.js';
+import { verificationBadgeClass } from '../../lib/theme.js';
+import { getCatalog } from '../../lib/catalog.js';
+
+export async function getStaticPaths() {
+  const { institutions } = await getCatalog();
+  return institutions.map((institution) => ({
+    params: { id: institution.id },
+    props: { institution },
+  }));
+}
+
+const { institution } = Astro.props;
+
+const publicCareers = institution.careers.filter((career) => career.isPublic);
+const hiddenCareers = institution.careers.filter((career) => !career.isPublic);
+
+const description = `${institution.name}: ${institution.publicCareerCount} carreras de tecnología registradas en ${institution.locationsData
+  .map((location) => location.name)
+  .join(', ')}. Sedes, oferta y fuentes.`;
+
+const canonical = new URL(institution.url, Astro.site ?? 'https://carreras-tech-misiones.vercel.app');
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': institution.type === 'universidad' ? 'CollegeOrUniversity' : 'EducationalOrganization',
+  name: institution.name,
+  alternateName: institution.shortName,
+  url: canonical.toString(),
+  sameAs: institution.website ?? undefined,
+  description,
+};
+---
+
+<BaseLayout title={institution.name} description={description} type="article">
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(structuredData)}
+  />
+
+  <div class="container institution-page">
+    <nav class="breadcrumb" aria-label="Miga de pan">
+      <ol>
+        <li><a href="/">Explorar</a></li>
+        <li><a href="/instituciones/">Instituciones</a></li>
+        <li aria-current="page">{institution.shortName}</li>
+      </ol>
+    </nav>
+
+    <header class="institution-hero">
+      <div class="institution-hero__main">
+        <p class="kicker">
+          {INSTITUTION_TYPES[institution.type]}
+          <span class="kicker__divider" aria-hidden="true"></span>
+          {MANAGEMENTS[institution.management]}
+        </p>
+        <h1 class="institution-hero__title">{institution.name}</h1>
+        <p class="institution-hero__meta">
+          {institution.locationsData.map((location) => location.name).join(' · ')}
+          <span aria-hidden="true">·</span>
+          {institution.publicCareerCount}
+          {institution.publicCareerCount === 1 ? ' carrera publicada' : ' carreras publicadas'}
+        </p>
+
+        <div class="institution-hero__actions">
+          {institution.website && (
+            <a
+              class="btn btn--primary"
+              href={institution.website}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Sitio oficial <span aria-hidden="true">↗</span>
+              <span class="sr-only">(se abre en una pestaña nueva)</span>
+            </a>
+          )}
+          <a class="btn btn--outline" href="#carreras">Ver carreras</a>
+        </div>
+
+        {institution.notes && <p class="institution-hero__note">{institution.notes}</p>}
+      </div>
+
+      <aside class="institution-summary" aria-labelledby="institucion-resumen">
+        <h2 class="institution-summary__title" id="institucion-resumen">Datos institucionales</h2>
+        <dl class="institution-summary__facts">
+          <div>
+            <dt>Sigla</dt>
+            <dd>{institution.shortName}</dd>
+          </div>
+          <div>
+            <dt>Tipo</dt>
+            <dd>{INSTITUTION_TYPES[institution.type]}</dd>
+          </div>
+          <div>
+            <dt>Gestión</dt>
+            <dd>{MANAGEMENTS[institution.management]}</dd>
+          </div>
+          <div>
+            <dt>Sedes</dt>
+            <dd>{institution.locationsData.map((location) => location.name).join(', ')}</dd>
+          </div>
+          <div>
+            <dt>Revisión</dt>
+            <dd>{institution.verifiedDateLabel}</dd>
+          </div>
+        </dl>
+      </aside>
+    </header>
+
+    {institution.units.length > 0 && (
+      <section class="institution-section" aria-labelledby="unidades-title">
+        <div class="institution-section__heading">
+          <h2 id="unidades-title">Unidades académicas</h2>
+        </div>
+        <ul class="unit-list">
+          {institution.units.map((unit) => (
+            <li>
+              <span class="unit-list__name">{unit.name}</span>
+              {unit.website && (
+                <a
+                  class="unit-list__link"
+                  href={unit.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Sitio de la unidad <span aria-hidden="true">↗</span>
+                  <span class="sr-only">(se abre en una pestaña nueva)</span>
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section class="institution-section" id="carreras" aria-labelledby="carreras-title">
+      <div class="institution-section__heading">
+        <h2 id="carreras-title">Carreras registradas</h2>
+        <p>
+          {publicCareers.length > 0
+            ? 'Oferta publicada en el feed, ordenada alfabéticamente.'
+            : 'No hay carreras publicadas en el feed para esta institución.'}
+        </p>
+      </div>
+
+      {publicCareers.length > 0 ? (
+        <ul class="career-list">
+          {publicCareers.map((career) => (
+            <li>
+              <a class="career-row" href={career.url}>
+                <span class="career-row__body">
+                  <span class="career-row__name">{career.name}</span>
+                  <span class="career-row__meta">
+                    {career.formationLabel}
+                    <span aria-hidden="true">·</span>
+                    {career.durationLabel}
+                    <span aria-hidden="true">·</span>
+                    {career.locationLabel}
+                  </span>
+                </span>
+                <span class="career-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="institution-empty">
+          Todavía no hay carreras de esta institución con información suficiente
+          para publicar en el feed.
+        </p>
+      )}
+    </section>
+
+    {hiddenCareers.length > 0 && (
+      <section class="institution-section" aria-labelledby="revision-title">
+        <div class="institution-section__heading">
+          <h2 id="revision-title">Fuera del feed</h2>
+          <p>Registros pendientes o discontinuados, publicados solo por transparencia.</p>
+        </div>
+        <ul class="career-list career-list--muted">
+          {hiddenCareers.map((career) => (
+            <li>
+              <a class="career-row" href={career.url}>
+                <span class="career-row__body">
+                  <span class="career-row__name">{career.name}</span>
+                  <span class="career-row__meta">
+                    {career.locationLabel}
+                    <span aria-hidden="true">·</span>
+                    {career.durationLabel}
+                  </span>
+                </span>
+                <span class:list={['badge', verificationBadgeClass(career.verificationStatus)]}>
+                  <span class="badge__dot" aria-hidden="true"></span>
+                  {career.isDiscontinued ? 'Discontinuada' : career.verificationLabel}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section class="institution-section" aria-labelledby="fuentes-institucion-title">
+      <SourceList
+        sources={institution.sources}
+        verifiedAt={institution.verifiedAt}
+        title="Fuentes institucionales"
+        intro="Enlaces usados para identificar la institución, su gestión y sus sedes."
+      />
+    </section>
+
+    <div class="institution-page__back">
+      <a class="btn btn--ghost" href="/instituciones/">← Volver al directorio</a>
+    </div>
+  </div>
+
+  <style>
+    .institution-page {
+      padding-block: 1rem clamp(3rem, 7vw, 5rem);
+    }
+
+    .breadcrumb {
+      margin-block: 0.5rem 1.75rem;
+    }
+
+    .breadcrumb ol {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.3rem 0.55rem;
+      font-size: var(--text-xs);
+      color: var(--ink-3);
+    }
+
+    .breadcrumb li {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .breadcrumb li + li::before {
+      content: '/';
+      opacity: 0.55;
+    }
+
+    .breadcrumb a {
+      color: var(--ink-2);
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .institution-hero {
+      display: grid;
+      gap: 2rem;
+      padding-bottom: clamp(2rem, 5vw, 3.5rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .institution-hero__main {
+      display: grid;
+      align-content: start;
+      gap: 1rem;
+    }
+
+    .institution-hero__title {
+      max-width: 22ch;
+      font-size: var(--text-4xl);
+      letter-spacing: -0.04em;
+      line-height: 0.97;
+    }
+
+    .institution-hero__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.5rem;
+      font-size: var(--text-base);
+      color: var(--ink-3);
+    }
+
+    .institution-hero__meta span {
+      opacity: 0.6;
+    }
+
+    .institution-hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.25rem;
+    }
+
+    .institution-hero__note {
+      max-width: 60ch;
+      font-size: var(--text-sm);
+      color: var(--ink-2);
+    }
+
+    .institution-summary {
+      align-self: start;
+      padding: 1.25rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper-raised);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .institution-summary__title {
+      margin-bottom: 1rem;
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+
+    .institution-summary__facts {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .institution-summary__facts div {
+      display: grid;
+      gap: 0.1rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .institution-summary__facts div:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .institution-summary__facts dt {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+
+    .institution-summary__facts dd {
+      font-size: var(--text-sm);
+      line-height: 1.45;
+    }
+
+    .institution-section {
+      padding-block: clamp(2rem, 5vw, 3rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .institution-section__heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.4rem 2rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .institution-section__heading h2 {
+      font-size: var(--text-2xl);
+    }
+
+    .institution-section__heading p {
+      max-width: 48ch;
+      font-size: var(--text-sm);
+      color: var(--ink-3);
+    }
+
+    .unit-list {
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    .unit-list li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.35rem 1.5rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--line);
+      font-size: var(--text-sm);
+    }
+
+    .unit-list__name {
+      font-weight: 500;
+    }
+
+    .unit-list__link {
+      color: var(--forest-700);
+      font-size: var(--text-xs);
+    }
+
+    .career-list {
+      display: grid;
+      border-top: 1px solid var(--line);
+    }
+
+    .career-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.9rem 0.35rem;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+      transition: background-color 140ms ease, padding-left 160ms ease;
+    }
+
+    .career-row:hover {
+      padding-left: 0.7rem;
+      background: var(--paper-raised);
+    }
+
+    .career-row__body {
+      display: grid;
+      gap: 0.12rem;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .career-row__name {
+      font-family: var(--font-display);
+      font-size: clamp(1.02rem, 1.5vw, 1.2rem);
+      font-weight: 600;
+      letter-spacing: -0.018em;
+      line-height: 1.2;
+    }
+
+    .career-row__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.45rem;
+      font-size: var(--text-xs);
+      color: var(--ink-3);
+    }
+
+    .career-row__meta span {
+      opacity: 0.6;
+    }
+
+    .career-row__arrow {
+      flex: none;
+      color: var(--clay);
+    }
+
+    .career-list--muted .career-row__name {
+      font-size: 1rem;
+      color: var(--ink-2);
+    }
+
+    .institution-empty {
+      padding: 1.5rem;
+      border: 1px dashed var(--line-strong);
+      border-radius: var(--radius);
+      font-size: var(--text-sm);
+      color: var(--ink-3);
+      text-align: center;
+    }
+
+    .institution-page__back {
+      padding-top: 1.75rem;
+    }
+
+    @media (min-width: 860px) {
+      .institution-hero {
+        grid-template-columns: minmax(0, 1.6fr) minmax(17rem, 0.7fr);
+        gap: clamp(2rem, 5vw, 4.5rem);
+        align-items: start;
+      }
+
+      .institution-summary {
+        position: sticky;
+        top: calc(var(--header-height) + 1.25rem);
+      }
+    }
+  </style>
+</BaseLayout>

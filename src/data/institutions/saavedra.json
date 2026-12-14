@@ -1,0 +1,22 @@
+{
+  "name": "Instituto Superior Hernando Arias de Saavedra",
+  "shortName": "Instituto Saavedra",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://ariasdesaavedra.edu.ar/",
+  "locations": [
+    "obera",
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://ariasdesaavedra.edu.ar/",
+      "label": "Instituto Saavedra",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

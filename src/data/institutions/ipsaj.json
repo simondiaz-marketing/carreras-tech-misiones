@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Politécnico San Arnoldo Janssen",
+  "shortName": "IPSAJ",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://ipsaj.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://ipsaj.edu.ar/",
+      "label": "IPSAJ",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

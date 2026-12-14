@@ -1,0 +1,48 @@
+{
+  "institution": "epet3",
+  "unit": null,
+  "name": "Tecnicatura Superior en Mecatrónica",
+  "title": "Técnico/a Superior en Mecatrónica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "mecatronica",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Sistema CGE Misiones",
+  "offerings": [
+    {
+      "id": "epet3-tecnicatura-superior-en-mecatronica-obera",
+      "location": "obera",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

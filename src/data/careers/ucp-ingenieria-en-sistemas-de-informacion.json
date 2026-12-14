@@ -1,0 +1,53 @@
+{
+  "institution": "ucp",
+  "unit": null,
+  "name": "Ingeniería en Sistemas de Información",
+  "title": "Ingeniero/a en Sistemas de Información",
+  "level": "universitario",
+  "formationType": "ingenieria",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 60,
+  "intermediateTitles": [
+    {
+      "name": "Analista Universitario en Sistemas de Información",
+      "durationMonths": 36
+    }
+  ],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://www.ucp.edu.ar/carreras/ingenieria-en-sistemas-de-informacion/",
+  "sources": [
+    {
+      "url": "https://www.ucp.edu.ar/carreras/ingenieria-en-sistemas-de-informacion/",
+      "label": "UCP",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Título intermedio: Analista Universitario en Sistemas de Información",
+  "offerings": [
+    {
+      "id": "ucp-ingenieria-en-sistemas-de-informacion-posadas",
+      "location": "posadas",
+      "campus": "Barrufaldi 2364",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.ucp.edu.ar/carreras/ingenieria-en-sistemas-de-informacion/",
+          "label": "UCP",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

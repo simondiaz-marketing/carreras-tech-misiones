@@ -1,0 +1,48 @@
+{
+  "institution": "islt",
+  "unit": null,
+  "name": "Tecnicatura Superior en Tecnologías de la Información y la Comunicación (TICS)",
+  "title": "Técnico/a Superior en Tecnologías de la Información y la Comunicación",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://institutodelatorre.edu.ar/index.php/tecnicatura-superior-de-tics/",
+      "label": "ISLT",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "SPEPM",
+  "offerings": [
+    {
+      "id": "islt-tecnicatura-superior-en-tecnologias-de-la-informacion-y-la-comunicacion-tics-posadas",
+      "location": "posadas",
+      "campus": "Rivadavia Nº 1869",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://institutodelatorre.edu.ar/index.php/tecnicatura-superior-de-tics/",
+          "label": "ISLT",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

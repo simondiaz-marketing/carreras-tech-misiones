@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior San Agustín",
+  "shortName": "San Agustín",
+  "type": "instituto-superior",
+  "management": "sin-datos",
+  "website": null,
+  "locations": [
+    "apostoles"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://apostoles.gob.ar/ofunim/",
+      "label": "OFUNIM Apóstoles",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

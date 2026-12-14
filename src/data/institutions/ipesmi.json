@@ -1,0 +1,21 @@
+{
+  "name": "IPESMI",
+  "shortName": "IPESMI",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://ipesmi.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://ipesmi.edu.ar/",
+      "label": "IPESMI",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

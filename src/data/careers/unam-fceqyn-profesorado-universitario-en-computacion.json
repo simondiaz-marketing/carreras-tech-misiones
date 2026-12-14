@@ -1,0 +1,48 @@
+{
+  "institution": "unam",
+  "unit": "fceqyn",
+  "name": "Profesorado Universitario en Computación",
+  "title": "Profesor/a Universitario/a en Computación",
+  "level": "universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://www.fceqyn.unam.edu.ar/carreras/profesorado-universitario-en-computacion/",
+  "sources": [
+    {
+      "url": "https://www.fceqyn.unam.edu.ar/carreras/profesorado-universitario-en-computacion/",
+      "label": "FCEQyN UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Se cursa en el Módulo Informática",
+  "offerings": [
+    {
+      "id": "unam-fceqyn-profesorado-universitario-en-computacion-apostoles",
+      "location": "apostoles",
+      "campus": "Carlos Pellegrini 269",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.fceqyn.unam.edu.ar/carreras/profesorado-universitario-en-computacion/",
+          "label": "FCEQyN UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Ingreso 2027)",
+      "notes": null
+    }
+  ]
+}

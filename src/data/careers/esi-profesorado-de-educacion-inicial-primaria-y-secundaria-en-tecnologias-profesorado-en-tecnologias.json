@@ -1,0 +1,48 @@
+{
+  "institution": "esi",
+  "unit": null,
+  "name": "Profesorado de Educación Inicial, Primaria y Secundaria en Tecnologías (Profesorado en Tecnologías)",
+  "title": "Profesor/a en Tecnologías",
+  "level": "superior-no-universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "Sistema CGE Misiones Denominación oficial a verificar.",
+  "offerings": [
+    {
+      "id": "esi-profesorado-de-educacion-inicial-primaria-y-secundaria-en-tecnologias-profesorado-en-tecnologias-posadas",
+      "location": "posadas",
+      "campus": "Av. Costanera s/n (detrás Jardín Botánico)",
+      "modality": "hibrida",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

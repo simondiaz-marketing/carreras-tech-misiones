@@ -1,0 +1,25 @@
+{
+  "name": "carreras-tech-misiones",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Catálogo de carreras de tecnología e informática de Misiones, Argentina.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "migrate": "node scripts/migrate-markdown.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "build": "node scripts/validate-data.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "astro": "^7.5.1"
+  }
+}

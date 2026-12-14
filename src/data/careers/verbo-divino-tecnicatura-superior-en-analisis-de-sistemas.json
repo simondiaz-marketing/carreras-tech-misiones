@@ -1,0 +1,48 @@
+{
+  "institution": "verbo-divino",
+  "unit": null,
+  "name": "Tecnicatura Superior en Análisis de Sistemas",
+  "title": "Técnico/a Superior en Análisis de Sistemas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://fundacionvillacabellomisiones.com.ar/portales/verbo.html",
+      "label": "Fundación Villa Cabello",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Validez nacional",
+  "offerings": [
+    {
+      "id": "verbo-divino-tecnicatura-superior-en-analisis-de-sistemas-posadas",
+      "location": "posadas",
+      "campus": "Villa Cabello, Posadas",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://fundacionvillacabellomisiones.com.ar/portales/verbo.html",
+          "label": "Fundación Villa Cabello",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "institution": "ises",
+  "unit": null,
+  "name": "Profesorado de Educación Secundaria en Informática",
+  "title": "Profesor/a de Educación Secundaria en Informática",
+  "level": "superior-no-universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://itesposadas.edu.ar/que-estudiar-en-posadas-en-2027-conoce-las-carreras-cursos-y-propuestas-academicas-del-ises/",
+      "label": "ISES",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "SPEPM",
+  "offerings": [
+    {
+      "id": "ises-profesorado-de-educacion-secundaria-en-informatica-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itesposadas.edu.ar/que-estudiar-en-posadas-en-2027-conoce-las-carreras-cursos-y-propuestas-academicas-del-ises/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Ingresos 2027)",
+      "notes": null
+    }
+  ]
+}

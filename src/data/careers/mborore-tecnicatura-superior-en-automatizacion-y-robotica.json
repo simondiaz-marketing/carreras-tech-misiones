@@ -1,0 +1,48 @@
+{
+  "institution": "mborore",
+  "unit": null,
+  "name": "Tecnicatura Superior en Automatización y Robótica",
+  "title": "Técnico/a Superior en Automatización y Robótica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://combatemborore.edu.ar/p_roboticaindu.html",
+  "sources": [
+    {
+      "url": "https://combatemborore.edu.ar/p_roboticaindu.html",
+      "label": "Combate de Mbororé",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Res. SPEPM 264/18 - Res. ME 114/19",
+  "offerings": [
+    {
+      "id": "mborore-tecnicatura-superior-en-automatizacion-y-robotica-posadas",
+      "location": "posadas",
+      "campus": "Av. Alem esq. Av. Zapiola",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://combatemborore.edu.ar/p_roboticaindu.html",
+          "label": "Combate de Mbororé",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

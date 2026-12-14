@@ -1,0 +1,48 @@
+{
+  "institution": "isi-puerto-piray",
+  "unit": null,
+  "name": "Tecnicatura Superior en Redes Informáticas",
+  "title": "Técnico/a Superior en Redes Informáticas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "redes",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://catalogo-inet.educacion.gob.ar/instituciones/1511/54?departamento=0&localidad=0",
+      "label": "Catálogo INET",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "parcial",
+  "notes": "CUE 540088500 (act. nov. 2026)",
+  "offerings": [
+    {
+      "id": "isi-puerto-piray-tecnicatura-superior-en-redes-informaticas-puerto-piray",
+      "location": "puerto-piray",
+      "campus": "Juan Manuel de Rosas s/n",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://catalogo-inet.educacion.gob.ar/instituciones/1511/54?departamento=0&localidad=0",
+          "label": "Catálogo INET",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

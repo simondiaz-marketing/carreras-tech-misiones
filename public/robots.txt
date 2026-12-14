@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carreras-tech-misiones.vercel.app/sitemap-index.xml

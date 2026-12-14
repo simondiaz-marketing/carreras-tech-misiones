@@ -1,0 +1,21 @@
+{
+  "name": "IPET 1308",
+  "shortName": "IPET 1308",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": "https://www.ipet1308.com/main/",
+  "locations": [
+    "obera"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.ipet1308.com/main/",
+      "label": "IPET 1308",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

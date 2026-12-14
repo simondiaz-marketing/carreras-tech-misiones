@@ -1,0 +1,21 @@
+{
+  "name": "CEP Nº 62",
+  "shortName": "CEP Nº 62",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": "https://des-mis.infd.edu.ar/sitio/cep-n-62/",
+  "locations": [
+    "santo-pipo"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/cep-n-62/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

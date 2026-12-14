@@ -1,0 +1,275 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCatalog } from '../../lib/catalog.js';
+import { INSTITUTION_TYPES, MANAGEMENTS } from '../../lib/constants.js';
+
+const { institutions, stats } = await getCatalog();
+
+const publicCareerTotal = institutions.reduce(
+  (total, institution) => total + institution.publicCareerCount,
+  0,
+);
+---
+
+<BaseLayout
+  title="Instituciones"
+  description="Directorio de universidades e institutos superiores que dictan carreras de tecnología e informática en Misiones, con sus sedes y oferta registrada."
+>
+  <div class="container institutions-page">
+    <header class="page-hero">
+      <p class="kicker">
+        Directorio
+        <span class="kicker__divider" aria-hidden="true"></span>
+        {stats.totalInstitutionCount} instituciones
+      </p>
+      <h1 class="page-hero__title">Quién dicta qué en Misiones.</h1>
+      <p class="lede">
+        Universidades, institutos superiores y organismos con formación técnica.
+        Cada ficha reúne sus sedes, la oferta registrada y las fuentes consultadas.
+      </p>
+      <dl class="page-hero__stats">
+        <div>
+          <dt>Instituciones</dt>
+          <dd>{stats.totalInstitutionCount}</dd>
+        </div>
+        <div>
+          <dt>Carreras publicadas</dt>
+          <dd>{publicCareerTotal}</dd>
+        </div>
+        <div>
+          <dt>Localidades</dt>
+          <dd>{stats.locationCount}</dd>
+        </div>
+      </dl>
+    </header>
+
+    <section class="institution-section" aria-labelledby="listado-title">
+      <div class="institution-section__heading">
+        <h2 id="listado-title">Todas las instituciones</h2>
+        <p>Ordenadas alfabéticamente. El número indica carreras publicadas en el feed.</p>
+      </div>
+
+      <ol class="institution-list">
+        {institutions.map((institution, index) => (
+          <li>
+            <a class="institution-row" href={institution.url}>
+              <span class="institution-row__index" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <span class="institution-row__body">
+                <span class="institution-row__name">{institution.name}</span>
+                <span class="institution-row__meta">
+                  {INSTITUTION_TYPES[institution.type]}
+                  <span aria-hidden="true">·</span>
+                  {MANAGEMENTS[institution.management]}
+                  <span aria-hidden="true">·</span>
+                  {institution.locationsData.map((location) => location.name).join(', ')}
+                </span>
+              </span>
+              <span class="institution-row__count">
+                {institution.publicCareerCount}
+                <span class="institution-row__count-label">
+                  {institution.publicCareerCount === 1 ? 'carrera' : 'carreras'}
+                </span>
+              </span>
+              <span class="institution-row__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <aside class="institutions-note">
+      <p>
+        <strong>¿Falta una institución?</strong> El catálogo prioriza carreras de
+        nivel superior. Cursos cortos, bootcamps y capacitaciones informales quedan
+        fuera del relevamiento por ahora.
+      </p>
+      <a class="btn btn--outline btn--sm" href="/metodologia/">Ver criterios</a>
+    </aside>
+  </div>
+
+  <style>
+    .institutions-page {
+      padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3rem, 7vw, 5rem);
+    }
+
+    .page-hero {
+      display: grid;
+      gap: 1rem;
+      max-width: 64rem;
+      padding-bottom: clamp(2rem, 5vw, 3.5rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .page-hero__title {
+      max-width: 18ch;
+      font-size: var(--text-4xl);
+      letter-spacing: -0.04em;
+    }
+
+    .page-hero__stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 34rem;
+      margin-top: 0.75rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .page-hero__stats dt {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+
+    .page-hero__stats dd {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .institution-section {
+      padding-block: clamp(2rem, 5vw, 3rem);
+    }
+
+    .institution-section__heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.4rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .institution-section__heading h2 {
+      font-size: var(--text-2xl);
+    }
+
+    .institution-section__heading p {
+      max-width: 42ch;
+      font-size: var(--text-sm);
+      color: var(--ink-3);
+    }
+
+    .institution-list {
+      display: grid;
+      border-top: 1px solid var(--line);
+    }
+
+    .institution-row {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      padding: 1rem 0.35rem;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+      transition: background-color 140ms ease, padding-left 160ms ease;
+    }
+
+    .institution-row:hover {
+      padding-left: 0.7rem;
+      background: var(--paper-raised);
+    }
+
+    .institution-row__index {
+      width: 2rem;
+      flex: none;
+      font-family: var(--font-display);
+      font-size: var(--text-sm);
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-3);
+    }
+
+    .institution-row__body {
+      display: grid;
+      gap: 0.15rem;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .institution-row__name {
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .institution-row__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.45rem;
+      font-size: var(--text-xs);
+      color: var(--ink-3);
+    }
+
+    .institution-row__meta span {
+      opacity: 0.6;
+    }
+
+    .institution-row__count {
+      display: none;
+      flex: none;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .institution-row__count-label {
+      margin-left: 0.2rem;
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      font-weight: 400;
+      color: var(--ink-3);
+    }
+
+    .institution-row__arrow {
+      flex: none;
+      color: var(--clay);
+      font-size: 1.05rem;
+    }
+
+    .institutions-note {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding: 1rem 1.15rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper-raised);
+    }
+
+    .institutions-note p {
+      max-width: 62ch;
+      font-size: var(--text-sm);
+      color: var(--ink-2);
+    }
+
+    @media (min-width: 680px) {
+      .institution-row__count {
+        display: block;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .page-hero__stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .institution-row__index {
+        display: none;
+      }
+    }
+  </style>
+</BaseLayout>

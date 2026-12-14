@@ -1,0 +1,21 @@
+{
+  "name": "ISIV Educación a Distancia",
+  "shortName": "ISIV",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://www.isiv.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.isiv.edu.ar/",
+      "label": "ISIV",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": "Sede Misiones; oferta a distancia.",
+  "verifiedAt": "2026-12-14"
+}

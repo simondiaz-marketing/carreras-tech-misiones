@@ -1,0 +1,48 @@
+{
+  "institution": "ipet1308",
+  "unit": null,
+  "name": "Profesorado de Educación Secundaria en Informática / Analista Programador",
+  "title": "Profesorado de Educación Secundaria en Informática / Analista Programador",
+  "level": "superior-no-universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://www.ipet1308.com/main/",
+      "label": "IPET 1308",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "pendiente",
+  "notes": "Pendiente confirmar vigencia 2027 (sitio web con última actualización visible de 2023)",
+  "offerings": [
+    {
+      "id": "ipet1308-profesorado-de-educacion-secundaria-en-informatica-analista-programador-obera",
+      "location": "obera",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.ipet1308.com/main/",
+          "label": "IPET 1308",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Pendiente confirmar vigencia 2027 (sitio web con última actualización visible de 2023)",
+      "notes": null
+    }
+  ]
+}

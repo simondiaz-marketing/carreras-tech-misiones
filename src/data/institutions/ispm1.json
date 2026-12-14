@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Politécnico Misiones Nº 1",
+  "shortName": "ISPM Nº 1",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": "https://www.politecnicomisiones.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://www.politecnicomisiones.edu.ar/",
+      "label": "ISPM Nº 1",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

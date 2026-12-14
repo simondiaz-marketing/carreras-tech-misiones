@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Técnico Urugua-í",
+  "shortName": "IS Técnico Urugua-í",
+  "type": "instituto-superior",
+  "management": "sin-datos",
+  "website": null,
+  "locations": [
+    "wanda"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://repomecyt.blogspot.com/p/superior_8.html",
+      "label": "Repositorio MECyT",
+      "type": "tercero",
+      "scope": "catalogo"
+    }
+  ],
+  "notes": "Sin sitio web propio activo.",
+  "verifiedAt": "2026-12-14"
+}

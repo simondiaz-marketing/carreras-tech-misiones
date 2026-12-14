@@ -1,0 +1,69 @@
+{
+  "institution": "ises",
+  "unit": null,
+  "name": "Tecnicatura Superior en Seguridad Informática y Ciberseguridad",
+  "title": "Técnico/a Superior en Seguridad Informática y Ciberseguridad",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "ciberseguridad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://itesposadas.edu.ar/el-ises-abrio-las-inscripciones-2027-para-la-tecnicatura-en-seguridad-informatica-y-ciberseguridad-en-posadas-y-apostoles/",
+      "label": "ISES",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": null,
+  "offerings": [
+    {
+      "id": "ises-tecnicatura-superior-en-seguridad-informatica-y-ciberseguridad-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "hibrida",
+      "offerStatus": "vigente",
+      "admissionStatus": "abierta",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itesposadas.edu.ar/el-ises-abrio-las-inscripciones-2027-para-la-tecnicatura-en-seguridad-informatica-y-ciberseguridad-en-posadas-y-apostoles/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inicio marzo 2027)",
+      "notes": "Sede Posadas"
+    },
+    {
+      "id": "ises-tecnicatura-superior-en-seguridad-informatica-y-ciberseguridad-apostoles",
+      "location": "apostoles",
+      "campus": null,
+      "modality": "hibrida",
+      "offerStatus": "vigente",
+      "admissionStatus": "abierta",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itesposadas.edu.ar/el-ises-abrio-las-inscripciones-2027-para-la-tecnicatura-en-seguridad-informatica-y-ciberseguridad-en-posadas-y-apostoles/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inicio marzo 2027)",
+      "notes": "Sede Apóstoles"
+    }
+  ]
+}

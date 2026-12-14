@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Cristo Rey",
+  "shortName": "Cristo Rey",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://cristoreyapostoles.edu.ar/",
+  "locations": [
+    "apostoles"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://cristoreyapostoles.edu.ar/",
+      "label": "Cristo Rey",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

@@ -2,116 +2,139 @@
 
 **Descubrí qué estudiar en tecnología en Misiones.**
 
-Carreras Tech Misiones es un catálogo digital de carreras de educación superior relacionadas con informática, tecnología e innovación, disponibles en la provincia de Misiones, Argentina.
+Carreras Tech Misiones es un catálogo independiente de carreras de educación superior vinculadas con informática, tecnología e innovación en la provincia de Misiones, Argentina. La exploración principal es un feed vertical pensado para el teléfono, con búsqueda, filtros y fichas compartibles.
 
-El proyecto busca reunir en un solo lugar información sobre universidades e institutos superiores, facilitando la exploración y comparación de propuestas académicas mediante una experiencia de navegación moderna, visual e intuitiva.
+El sitio es estático: no gestiona inscripciones, no recibe datos de las instituciones y no consulta las fuentes en tiempo real. Cada registro indica de dónde sale la información, cuándo se revisó y cuánto falta confirmar.
 
-## ¿Qué vas a encontrar?
+## Qué incluye
 
 - **Carreras universitarias:** ingenierías, licenciaturas y títulos de pregrado.
-- **Tecnicaturas superiores:** formación técnica en programación, sistemas, automatización, robótica, inteligencia artificial y otras áreas.
+- **Tecnicaturas superiores:** programación, sistemas, automatización, robótica, ciencia de datos, telecomunicaciones y áreas afines.
 - **Profesorados:** formación docente vinculada con informática y tecnología.
-- **Otras propuestas tecnológicas:** carreras relacionadas con telecomunicaciones, ciberseguridad, ciencia de datos, diseño digital y disciplinas afines.
+- **Otras propuestas:** ciberseguridad, diseño digital, gestión tecnológica y disciplinas relacionadas.
 
 La cobertura contempla instituciones públicas y privadas de toda la provincia, no solamente de Posadas.
 
-## Una experiencia diferente para descubrir carreras
+Quedan fuera, por ahora, cursos cortos, talleres, bootcamps, capacitaciones informales, posgrados y oferta sin vínculo verificable con una institución de Misiones.
 
-La plataforma está pensada para que explorar opciones educativas sea sencillo desde cualquier dispositivo.
+## Cómo se explora
 
-Entre las funcionalidades previstas se encuentran:
+- Feed vertical con scroll-snap nativo, sin carruseles ni dependencias de animación.
+- Búsqueda por carrera, institución, área o localidad.
+- Filtros por área, tipo de formación, gestión, modalidad, sede, inscripción y verificación.
+- Estado compartible en la URL (`?q=`, `area=`, `sede=`, `#c-…`).
+- Fichas estáticas e indexables por carrera e institución.
+- Página de registros en revisión y metodología pública.
 
-- Navegación mediante un feed vertical inspirado en las experiencias de TikTok.
-- Búsqueda de carreras e instituciones.
-- Filtros por localidad, tipo de formación, gestión y modalidad.
-- Fichas individuales con información académica.
-- Acceso a fuentes oficiales para consultar y verificar los datos.
-- Enlaces a las instituciones educativas.
+Sin JavaScript, todas las tarjetas siguen siendo visibles y navegables.
 
-## Alcance del catálogo
+## Modelo de datos
 
-Se incluyen propuestas de educación superior con orientación tecnológica e informática:
+La información vive en JSON versionado y se valida en cada build con Zod y un script de integridad.
 
-- Universidades e institutos universitarios.
-- Institutos superiores de gestión pública.
-- Institutos superiores de gestión privada.
-- Carreras presenciales, a distancia y semipresenciales con oferta vinculada a Misiones.
+```text
+src/data/
+├─ careers/       # una carrera por archivo, con sus ofertas anidadas
+├─ institutions/  # una institución por archivo
+└─ locations.json # localidades y departamentos
+```
 
-No se incluyen cursos cortos, bootcamps ni propuestas de formación profesional inicial.
+Cuatro conceptos se mantienen separados:
 
-## Criterios de información
+- **Institución:** universidad, instituto u organismo responsable.
+- **Unidad académica:** facultad o sede interna, cuando corresponde.
+- **Carrera:** plan de estudios y título.
+- **Oferta:** combinación de carrera, sede, modalidad y estado de inscripción.
 
-La confiabilidad de los datos es una prioridad del proyecto.
+Una carrera dictada en dos localidades es una sola ficha con dos ofertas. Dos instituciones con una carrera del mismo nombre son registros separados.
 
-Cada carrera debe contar, en la medida de lo posible, con información verificable sobre:
+### Estados
 
-- Nombre oficial de la carrera.
-- Institución y unidad académica.
-- Sede o localidad.
-- Tipo de título.
-- Duración.
-- Modalidad.
-- Estado de la oferta académica.
-- Enlace a la fuente oficial.
+Se usan tres ejes independientes:
 
-Se distingue entre una carrera académicamente vigente y una convocatoria de inscripción abierta. La existencia de una carrera no implica necesariamente que tenga inscripciones disponibles en el momento de la consulta.
+| Eje | Valores |
+|---|---|
+| Verificación | `verificado`, `parcial`, `pendiente` |
+| Oferta | `vigente`, `discontinuada` |
+| Inscripción | `abierta`, `anunciada`, `sin-convocatoria`, `sin-datos` |
 
-Los datos que no puedan confirmarse se identificarán como pendientes de verificación o no informados.
+Una carrera vigente no implica inscripciones abiertas. Los registros pendientes o discontinuados quedan fuera del feed principal, se publican en `/en-revision/` y llevan `noindex`.
 
 ## Tecnologías
 
-El proyecto contempla una arquitectura web moderna, ligera y preparada para evolucionar.
-
-| Tecnología | Utilización |
+| Tecnología | Uso |
 |---|---|
-| Astro | Estructura y generación del sitio web |
-| React | Componentes interactivos cuando sean necesarios |
-| CSS / Tailwind CSS | Diseño y estilos |
-| JavaScript | Búsqueda, filtros e interacciones |
-| JSON | Organización de carreras e instituciones |
-| Git | Control de versiones |
-| GitHub | Repositorio y colaboración |
-| Vercel | Despliegue y publicación |
+| Astro 7 | Generación estática, rutas y content collections |
+| CSS propio | Sistema de diseño con tokens y estilos por componente |
+| JavaScript | Búsqueda, filtros, diálogo, scroll y estado de URL |
+| JSON + Zod | Datos y validación en build |
+| Astro Fonts (local) | Bricolage Grotesque e Instrument Sans autohospedadas |
+| Vercel | Despliegue estático |
 
-La arquitectura inicial prioriza una solución estática, sin necesidad de una base de datos o backend propio.
+No se usa React, Tailwind ni base de datos en esta etapa. Se pueden incorporar más adelante para favoritos, comparación o mapa.
 
-## Estado del proyecto
+## Desarrollo
 
-**En desarrollo.**
+Requiere Node.js 22 o superior.
 
-El proyecto se encuentra en una etapa inicial de organización de datos, definición de la experiencia de usuario y construcción de la plataforma.
+```bash
+npm install
+npm run dev       # servidor local
+npm run validate  # integridad de los datos
+npm run build     # valida y genera dist/
+npm run preview   # sirve la build
+```
 
-Las funcionalidades y tecnologías pueden evolucionar durante su desarrollo.
+`npm run build` ejecuta la validación antes de Astro: si una referencia, un estado o una fecha no cumplen el esquema, el sitio no se genera.
+
+### Estructura
+
+```text
+src/
+├─ components/    # tarjeta del feed, filtros, fuentes, navegación
+├─ data/          # catálogo en JSON
+├─ layouts/       # shell, SEO y fuentes
+├─ lib/           # constantes, join de datos, formato, tema
+├─ pages/         # feed, carreras, instituciones, metodología
+├─ scripts/       # comportamiento del feed
+└─ styles/        # tokens y primitivas globales
+scripts/
+├─ migrate-markdown.mjs  # relevamiento inicial → JSON
+└─ validate-data.mjs     # control de integridad
+```
+
+## Fuentes y revisión
+
+El relevamiento inicial se realizó el 14 de diciembre de 2026 a partir de `carreras.md` e `instituciones.md`. Cada ficha conserva sus fuentes, su alcance y la fecha de revisión.
+
+Las instituciones pueden modificar planes, modalidades o fechas de inscripción después de esa fecha. Antes de inscribirse, hay que verificar siempre la información en el sitio oficial enlazado.
+
+Los criterios completos, la jerarquía de fuentes y los límites del relevamiento están en `/metodologia/`.
+
+## Despliegue
+
+El proyecto genera salida estática en `dist/`. En Vercel alcanza con importar el repositorio; el preset de Astro detecta el build. `vercel.json` agrega cabeceras básicas y caché para los assets con hash.
 
 ## Contribuciones
 
-Carreras Tech Misiones busca facilitar el acceso a información educativa y mejorar continuamente la calidad del catálogo.
+Se pueden proponer carreras, instituciones, correcciones, modalidades, fuentes oficiales y mejoras de diseño o accesibilidad. Toda corrección debe incluir una fuente verificable.
 
-Se pueden proponer:
-
-- Nuevas carreras o instituciones.
-- Correcciones de información.
-- Actualizaciones de modalidades y duraciones.
-- Fuentes oficiales.
-- Mejoras de diseño y funcionalidad.
-
-Las contribuciones deben incluir fuentes verificables siempre que sea posible.
-
-Próximamente se incorporará una guía de contribución (`CONTRIBUTING.md`).
-
-## Proyecto independiente
-
-Carreras Tech Misiones es un proyecto independiente, desarrollado con identidad, alcance y objetivos propios.
-
-La iniciativa toma como referencia el interés por facilitar el descubrimiento de carreras tecnológicas, pero no constituye un fork ni una versión oficial de otros directorios existentes.
+El formulario público de correcciones y la guía de contribución están en preparación.
 
 ## Licencia
 
-La licencia del proyecto está pendiente de definición.
+- Código: [MIT](LICENSE).
+- Datos del catálogo: [CC BY 4.0](DATA-LICENSE.md), con atribución a Carreras Tech Misiones y enlace a este sitio.
+- Nombres y marcas institucionales pertenecen a sus titulares. El sitio no usa logos institucionales ni fotografías de stock.
+- Tipografías bajo SIL Open Font License.
+
+## Proyecto independiente
+
+Carreras Tech Misiones no representa a las instituciones mencionadas, no cobra por incluir carreras y no gestiona inscripciones. La inclusión de una carrera no es una recomendación ni una evaluación de calidad.
 
 ---
 
-**Carreras Tech Misiones**  
+**Carreras Tech Misiones**
 Tecnología, educación y oportunidades en un solo lugar.
 
 Argentina · Misiones

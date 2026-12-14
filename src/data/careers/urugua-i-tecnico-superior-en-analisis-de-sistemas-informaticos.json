@@ -1,0 +1,48 @@
+{
+  "institution": "urugua-i",
+  "unit": null,
+  "name": "Técnico Superior en Análisis de Sistemas Informáticos",
+  "title": "Técnico Superior en Análisis de Sistemas Informáticos",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://repomecyt.blogspot.com/p/superior_8.html",
+      "label": "Repo MECyT",
+      "type": "tercero",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "pendiente",
+  "notes": "Pendiente confirmar apertura de cohorte 2027 (sin sitio web propio activo)",
+  "offerings": [
+    {
+      "id": "urugua-i-tecnico-superior-en-analisis-de-sistemas-informaticos-wanda",
+      "location": "wanda",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://repomecyt.blogspot.com/p/superior_8.html",
+          "label": "Repo MECyT",
+          "type": "tercero",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Pendiente confirmar apertura de cohorte 2027 (sin sitio web propio activo)",
+      "notes": null
+    }
+  ]
+}

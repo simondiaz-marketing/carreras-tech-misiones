@@ -1,0 +1,48 @@
+{
+  "institution": "isiv",
+  "unit": null,
+  "name": "Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial",
+  "title": "Técnico/a Superior en Ciencia de Datos e Inteligencia Artificial",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "datos-ia",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://www.isiv.edu.ar/ciencia-de-datos-e-inteligencia-artificial",
+  "sources": [
+    {
+      "url": "https://www.isiv.edu.ar/ciencia-de-datos-e-inteligencia-artificial",
+      "label": "ISIV",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "Reconocimiento SPEPM Misiones",
+  "offerings": [
+    {
+      "id": "isiv-tecnicatura-superior-en-ciencia-de-datos-e-inteligencia-artificial-posadas",
+      "location": "posadas",
+      "campus": "Ayacucho 1903, piso 5º",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.isiv.edu.ar/ciencia-de-datos-e-inteligencia-artificial",
+          "label": "ISIV",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inicio marzo 2027)",
+      "notes": null
+    }
+  ]
+}

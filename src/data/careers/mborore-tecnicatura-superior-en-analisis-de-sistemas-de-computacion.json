@@ -1,0 +1,48 @@
+{
+  "institution": "mborore",
+  "unit": null,
+  "name": "Tecnicatura Superior en Análisis de Sistemas de Computación",
+  "title": "Técnico/a Superior en Análisis de Sistemas de Computación",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://www.combatemborore.edu.ar/tecnicaturas.html",
+  "sources": [
+    {
+      "url": "https://www.combatemborore.edu.ar/tecnicaturas.html",
+      "label": "Combate de Mbororé",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "SPEPM",
+  "offerings": [
+    {
+      "id": "mborore-tecnicatura-superior-en-analisis-de-sistemas-de-computacion-posadas",
+      "location": "posadas",
+      "campus": "Av. Alem esq. Av. Zapiola",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.combatemborore.edu.ar/tecnicaturas.html",
+          "label": "Combate de Mbororé",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

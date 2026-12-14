@@ -1,0 +1,21 @@
+{
+  "name": "Centro Educativo Integral San Jorge",
+  "shortName": "CEI San Jorge",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": null,
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://catalogo-inet.educacion.gob.ar/instituciones/1511/54?departamento=0&localidad=0",
+      "label": "Catálogo INET",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}

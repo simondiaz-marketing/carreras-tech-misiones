@@ -1,0 +1,48 @@
+{
+  "institution": "incade",
+  "unit": null,
+  "name": "Tecnicatura Superior en Programación e Innovación Tecnológica",
+  "title": "Técnico/a Superior en Programación e Innovación Tecnológica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "programacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://incade.edu.ar/programacion/",
+  "sources": [
+    {
+      "url": "https://incade.edu.ar/programacion/",
+      "label": "INCADE",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-14",
+  "verificationStatus": "verificado",
+  "notes": "40 asignaturas en 6 semestres",
+  "offerings": [
+    {
+      "id": "incade-tecnicatura-superior-en-programacion-e-innovacion-tecnologica-posadas",
+      "location": "posadas",
+      "campus": "Félix de Azara 2005 / San Lorenzo 1432",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://incade.edu.ar/programacion/",
+          "label": "INCADE",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-14",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

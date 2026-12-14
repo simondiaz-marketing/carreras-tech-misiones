@@ -1,0 +1,33 @@
+{
+  "name": "Universidad Gastón Dachary",
+  "shortName": "UGD",
+  "type": "universidad",
+  "management": "privada",
+  "website": "https://ugd.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [
+    {
+      "id": "ugd-virtual",
+      "name": "UGD Virtual",
+      "website": "https://virtual.ugd.edu.ar/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ugd.edu.ar/",
+      "label": "UGD",
+      "type": "oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://virtual.ugd.edu.ar/",
+      "label": "UGD Virtual",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-14"
+}
