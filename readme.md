@@ -6,6 +6,24 @@ Carreras Tech Misiones es un catálogo independiente de carreras de educación s
 
 El sitio es estático: no gestiona inscripciones, no recibe datos de las instituciones y no consulta las fuentes en tiempo real. Cada registro indica de dónde sale la información, cuándo se revisó y cuánto falta confirmar.
 
+## Vistas del sitio
+
+![Página principal de Carreras Tech Misiones, con buscador, navegación y hero](docs/images/inicio.webp)
+
+*Página principal: buscador por carrera, institución o ciudad y acceso al feed. El botón flotante azul de abajo a la izquierda es la implementación visible del widget de accesibilidad Sienna (ver «Herramientas de accesibilidad»).*
+
+![Panel de filtros por área de conocimiento y tipo de formación](docs/images/filtros.webp)
+
+*Filtros del feed por área, tipo de formación, gestión, modalidad, sede, inscripción y verificación.*
+
+![Página de instituciones con el título «Quién dicta qué en Misiones»](docs/images/instituciones.webp)
+
+*Directorio de instituciones, con sus sedes, la oferta registrada y las fuentes consultadas.*
+
+![Página de metodología con el título «Cómo se construye este catálogo»](docs/images/metodologia.webp)
+
+*Metodología: alcance, modelo, estados, fuentes, revisión y correcciones del catálogo.*
+
 ## Qué incluye
 
 - **Carreras universitarias:** ingenierías, licenciaturas y títulos de pregrado.
@@ -30,7 +48,7 @@ Sin JavaScript, todas las tarjetas siguen siendo visibles y navegables; búsqued
 
 ### Herramientas de accesibilidad
 
-El sitio carga [Sienna Accessibility Widget](https://github.com/bennyluk/Sienna-Accessibility-Widget) de forma asíncrona desde jsDelivr, fijado en la versión `2.2.333` y con verificación de integridad. Ofrece ajustes de lectura y contraste, ayudas visuales y controles para detener animaciones. Si el CDN no está disponible, el catálogo sigue siendo navegable; el widget complementa, pero no reemplaza, la accesibilidad estructural del sitio ni garantiza por sí solo el cumplimiento de WCAG.
+El sitio carga [Sienna Accessibility Widget](https://github.com/bennyluk/Sienna-Accessibility-Widget) de forma asíncrona desde jsDelivr, fijado en la versión `2.2.333` y con verificación de integridad. Es el botón flotante azul que se ve en la captura de la página principal, en la esquina inferior izquierda. Ofrece ajustes de lectura y contraste, ayudas visuales y controles para detener animaciones. Si el CDN no está disponible, el catálogo sigue siendo navegable; el widget complementa, pero no reemplaza, la accesibilidad estructural del sitio ni garantiza por sí solo el cumplimiento de WCAG.
 
 ## Modelo de datos
 
