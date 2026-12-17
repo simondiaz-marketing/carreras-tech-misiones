@@ -19,3 +19,10 @@ Thumbs.db
 *.log
 .vscode/
 .idea/
+
+# Gestor local (solo desarrollo, no subir a remoto)
+gestor-local.bat
+gestor-celular.bat
+scripts/admin-server.mjs
+scripts/admin-lib.mjs
+scripts/admin-app/
