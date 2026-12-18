@@ -5,27 +5,13 @@
  * No agregar valores nuevos sin actualizar los datos y la documentación.
  */
 
+import categories from '../data/categories.json' with { type: 'json' };
+
 export const PROVINCE = 'Misiones';
 
-export const AREAS = {
-  informatica: 'Informática',
-  programacion: 'Programación',
-  sistemas: 'Sistemas de información',
-  'ingenieria-informatica': 'Ingeniería informática',
-  'datos-ia': 'Ciencia de datos e IA',
-  ciberseguridad: 'Ciberseguridad',
-  telecomunicaciones: 'Telecomunicaciones',
-  'robotica-automatizacion': 'Robótica y automatización',
-  electronica: 'Electrónica',
-  electromecanica: 'Electromecánica',
-  mecatronica: 'Mecatrónica',
-  redes: 'Redes',
-  'diseno-digital': 'Diseño digital',
-  'tecnologia-educativa': 'Tecnología educativa',
-  'gestion-tecnologia': 'Gestión tecnológica',
-  'marketing-y-publicidad': 'Marketing y Publicidad',
-  otro: 'Otra área tecnológica',
-};
+/** Áreas de conocimiento (categorías) del catálogo, en el orden de `categories.json`. */
+export const CATEGORIES = categories;
+export const AREAS = Object.fromEntries(categories.map((category) => [category.id, category.name]));
 
 export const FORMATION_TYPES = {
   'tecnicatura-superior': 'Tecnicatura superior',
@@ -94,7 +80,7 @@ export const SOURCE_SCOPES = {
   catalogo: 'Catálogo',
 };
 
-export const areaIds = Object.keys(AREAS);
+export const areaIds = categories.map((category) => category.id);
 export const formationTypeIds = Object.keys(FORMATION_TYPES);
 export const levelIds = Object.keys(LEVELS);
 export const modalityIds = Object.keys(MODALITIES);

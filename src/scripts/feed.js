@@ -20,6 +20,8 @@ const GROUPS = [
   { key: 'location', param: 'sede' },
   { key: 'admission', param: 'inscripcion' },
   { key: 'verification', param: 'verificacion' },
+  { key: 'level', param: 'nivel' },
+  { key: 'duration', param: 'duracion' },
 ];
 
 const feed = document.querySelector('[data-feed]');
@@ -348,7 +350,7 @@ function initFeed() {
     ready = true;
     applyFilters({ scroll: false });
     window.scrollTo({ top: 0, behavior: 'auto' });
-    updateUrl();
+    window.history.replaceState(null, '', window.location.pathname);
   };
 
   resetButton?.addEventListener('click', clearAll);

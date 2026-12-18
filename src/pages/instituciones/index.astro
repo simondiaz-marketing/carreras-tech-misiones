@@ -9,6 +9,19 @@ const publicCareerTotal = institutions.reduce(
   (total, institution) => total + institution.publicCareerCount,
   0,
 );
+
+const withOffer = institutions.filter((institution) => institution.publicCareerCount > 0);
+const withoutOffer = institutions.filter((institution) => institution.publicCareerCount === 0);
+
+const locationOptions = [
+  ...new Map(
+    institutions.flatMap((institution) =>
+      institution.locationsData.map((location) => [location.id, location.name]),
+    ),
+  ).entries(),
+]
+  .map(([id, name]) => ({ id, name }))
+  .sort((a, b) => a.name.localeCompare(b.name, 'es'));
 ---
 
 <BaseLayout
@@ -45,13 +58,53 @@ const publicCareerTotal = institutions.reduce(
 
     <section class="institution-section" aria-labelledby="listado-title">
       <div class="institution-section__heading">
-        <h2 id="listado-title">Todas las instituciones</h2>
+        <h2 id="listado-title">Instituciones con oferta publicada</h2>
         <p>Ordenadas alfabéticamente. El número indica carreras publicadas en el feed.</p>
       </div>
 
+      <form class="institution-filters" data-inst-filters onsubmit="return false">
+        <label class="institution-filters__search">
+          <span class="sr-only">Buscar institución</span>
+          <input
+            type="search"
+            data-inst-search
+            placeholder="Buscar institución…"
+            autocomplete="off"
+          />
+        </label>
+        <label>
+          <span class="sr-only">Filtrar por localidad</span>
+          <select data-inst-location>
+            <option value="">Todas las localidades</option>
+            {locationOptions.map((location) => (
+              <option value={location.id}>{location.name}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          <span class="sr-only">Filtrar por gestión</span>
+          <select data-inst-management>
+            <option value="">Todas las gestiones</option>
+            {Object.entries(MANAGEMENTS).map(([value, label]) => (
+              <option value={value}>{label}</option>
+            ))}
+          </select>
+        </label>
+        <p class="institution-filters__count" data-inst-count aria-live="polite">
+          {withOffer.length} instituciones con oferta
+        </p>
+      </form>
+
       <ol class="institution-list">
-        {institutions.map((institution, index) => (
-          <li data-reveal style={`--reveal-delay:${Math.min(index, 6) * 30}ms`}>
+        {withOffer.map((institution, index) => (
+          <li
+            data-reveal
+            data-inst-row
+            data-search={`${institution.name} ${institution.shortName}`.toLowerCase()}
+            data-location={institution.locations.join(' ')}
+            data-management={institution.management}
+            style={`--reveal-delay:${Math.min(index, 6) * 30}ms`}
+          >
             <a class="institution-row" href={institution.url}>
               <span class="institution-row__index" aria-hidden="true">
                 {String(index + 1).padStart(2, '0')}
@@ -79,6 +132,44 @@ const publicCareerTotal = institutions.reduce(
       </ol>
     </section>
 
+    {withoutOffer.length > 0 && (
+      <section class="institution-section" aria-labelledby="sin-oferta-title">
+        <div class="institution-section__heading">
+          <h2 id="sin-oferta-title">Sin oferta vigente en el feed</h2>
+          <p>
+            Instituciones relevadas sin carreras publicadas actualmente, conservadas
+            por transparencia. Sus fichas indican el motivo o el estado de revisión.
+          </p>
+        </div>
+        <ol class="institution-list">
+          {withoutOffer.map((institution, index) => (
+            <li>
+              <a class="institution-row" href={institution.url}>
+                <span class="institution-row__index" aria-hidden="true">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <span class="institution-row__body">
+                  <span class="institution-row__name">{institution.name}</span>
+                  <span class="institution-row__meta">
+                    {INSTITUTION_TYPES[institution.type]}
+                    <span aria-hidden="true">·</span>
+                    {MANAGEMENTS[institution.management]}
+                    <span aria-hidden="true">·</span>
+                    {institution.locationsData.map((location) => location.name).join(', ')}
+                  </span>
+                </span>
+                <span class="institution-row__count">
+                  0
+                  <span class="institution-row__count-label">carreras</span>
+                </span>
+                <span class="institution-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
     <aside class="institutions-note" data-reveal>
       <p>
         <strong>¿Falta una institución?</strong> El catálogo prioriza carreras de
@@ -88,6 +179,45 @@ const publicCareerTotal = institutions.reduce(
       <a class="btn btn--outline btn--sm" href="/metodologia/">Ver criterios</a>
     </aside>
   </div>
+
+  <script>
+    const normalizeText = (value) =>
+      (value ?? '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
+
+    const rows = Array.from(document.querySelectorAll('[data-inst-row]'));
+    const searchInput = document.querySelector('[data-inst-search]');
+    const locationSelect = document.querySelector('[data-inst-location]');
+    const managementSelect = document.querySelector('[data-inst-management]');
+    const countLabel = document.querySelector('[data-inst-count]');
+
+    const applyInstitutionFilters = () => {
+      const query = normalizeText(searchInput?.value).trim();
+      const location = locationSelect?.value ?? '';
+      const management = managementSelect?.value ?? '';
+      let visible = 0;
+
+      for (const row of rows) {
+        const matchesQuery = !query || normalizeText(row.dataset.search).includes(query);
+        const matchesLocation =
+          !location || (row.dataset.location ?? '').split(' ').includes(location);
+        const matchesManagement = !management || row.dataset.management === management;
+        const show = matchesQuery && matchesLocation && matchesManagement;
+        row.hidden = !show;
+        if (show) visible += 1;
+      }
+
+      if (countLabel) {
+        countLabel.textContent = `${visible} de ${rows.length} instituciones con oferta`;
+      }
+    };
+
+    searchInput?.addEventListener('input', applyInstitutionFilters);
+    locationSelect?.addEventListener('change', applyInstitutionFilters);
+    managementSelect?.addEventListener('change', applyInstitutionFilters);
+  </script>
 
   <style>
     .institutions-page {
@@ -254,6 +384,36 @@ const publicCareerTotal = institutions.reduce(
       max-width: 62ch;
       font-size: var(--text-sm);
       color: var(--ink-2);
+    }
+
+    .institution-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .institution-filters__search {
+      flex: 1 1 16rem;
+    }
+
+    .institution-filters input,
+    .institution-filters select {
+      width: 100%;
+      min-height: 2.75rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 0.5rem 0.75rem;
+      background: var(--paper-raised);
+      color: var(--ink);
+      font: inherit;
+      font-size: var(--text-sm);
+    }
+
+    .institution-filters__count {
+      font-size: var(--text-sm);
+      color: var(--ink-3);
     }
 
     @media (min-width: 680px) {

@@ -13,7 +13,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   admissionStatusIds,
-  areaIds,
   formationTypeIds,
   institutionTypeIds,
   levelIds,
@@ -28,6 +27,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CAREERS_DIR = path.join(ROOT, 'src/data/careers');
 const INSTITUTIONS_DIR = path.join(ROOT, 'src/data/institutions');
 const LOCATIONS_FILE = path.join(ROOT, 'src/data/locations.json');
+const CATEGORIES_FILE = path.join(ROOT, 'src/data/categories.json');
 
 const errors = [];
 const warnings = [];
@@ -46,9 +46,13 @@ const listJson = (directory) =>
 const careers = listJson(CAREERS_DIR);
 const institutions = listJson(INSTITUTIONS_DIR);
 const locations = readJson(LOCATIONS_FILE);
+const categories = readJson(CATEGORIES_FILE);
 
 const institutionById = new Map(institutions.map(({ file, data }) => [file.replace(/\.json$/, ''), data]));
 const locationById = new Map(locations.map((location) => [location.id, location]));
+const categoryIds = new Set(
+  (Array.isArray(categories) ? categories : []).map((category) => category?.id),
+);
 const careerIdByFile = new Map(careers.map(({ file }) => [file, file.replace(/\.json$/, '')]));
 
 const offeringIds = new Map();
@@ -73,7 +77,7 @@ const isIsoDate = (value) => {
 const enums = {
   level: new Set(levelIds),
   formationType: new Set(formationTypeIds),
-  area: new Set(areaIds),
+  area: categoryIds,
   modality: new Set(modalityIds),
   offerStatus: new Set(offerStatusIds),
   admissionStatus: new Set(admissionStatusIds),
@@ -210,6 +214,24 @@ for (const location of locations) {
   if (location.province !== 'Misiones') fail(`localidad ${location.id}: provincia inválida`);
 }
 
+if (!Array.isArray(categories) || categories.length === 0) {
+  fail('categorías: el archivo debe ser una lista no vacía');
+} else {
+  const seen = new Set();
+  for (const category of categories) {
+    const id = category?.id;
+    const context = `categoría ${id ?? '(sin id)'}`;
+    if (!id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) fail(`${context}: id inválido`);
+    if (seen.has(id)) fail(`${context}: id repetido`);
+    seen.add(id);
+    if (!category?.name || !String(category.name).trim()) fail(`${context}: nombre vacío`);
+    if (!category?.accent || !/^#[0-9a-fA-F]{6}$/.test(category.accent)) {
+      fail(`${context}: color de acento inválido (usar #rrggbb)`);
+    }
+    if (!category?.soft || !String(category.soft).trim()) fail(`${context}: falta el color suave`);
+  }
+}
+
 const published = careers.filter(
   ({ data }) =>
     data.verificationStatus !== 'pendiente' &&
@@ -241,6 +263,7 @@ console.log(`  En revisión: ${pending.length}`);
 console.log(`  Discontinuadas: ${discontinued.length}`);
 console.log(`  Instituciones: ${institutions.length}`);
 console.log(`  Localidades: ${locations.length}`);
+console.log(`  Categorías: ${Array.isArray(categories) ? categories.length : 0}`);
 console.log(`  Fuentes únicas: ${sourceUrls.size}`);
 
 if (warnings.length > 0) {

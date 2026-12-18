@@ -19,9 +19,9 @@
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
-  "verificationStatus": "verificado",
-  "notes": "Requiere formación previa en informática",
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "Duración no informada en la ficha oficial consultada.",
   "offerings": [
     {
       "id": "ugd-ugd-virtual-ciclo-de-licenciatura-en-ciberseguridad-posadas",
@@ -40,7 +40,7 @@
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Inscripciones 2027)",
       "notes": null
     }

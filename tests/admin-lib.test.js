@@ -48,6 +48,7 @@ const makeStore = () => {
   fs.mkdirSync(path.join(dataDir, 'careers'), { recursive: true });
   fs.mkdirSync(path.join(dataDir, 'institutions'), { recursive: true });
   fs.writeFileSync(path.join(dataDir, 'locations.json'), '[]\n');
+  fs.writeFileSync(path.join(dataDir, 'categories.json'), '[]\n');
   return { root, store: createStore(dataDir) };
 };
 
@@ -104,6 +105,14 @@ test('CRUD con control de referencias y rollback por snapshot', () => {
   try {
     assert.equal(store.create('locations', null, location).id, 'posadas');
     assert.equal(store.create('institutions', 'ide', institution).id, 'ide');
+    assert.equal(
+      store.create('categories', null, {
+        name: 'Programación',
+        accent: '#9cb8f0',
+        soft: 'rgba(156, 184, 240, 0.16)',
+      }).id,
+      'programacion',
+    );
     const created = store.create('careers', null, career);
     assert.equal(created.id, 'ide-sede-central-tecnicatura-superior-en-programacion');
     // La normalización convierte vacíos en null y strings numéricos en enteros.
@@ -119,8 +128,12 @@ test('CRUD con control de referencias y rollback por snapshot', () => {
     assert.equal(store.listCareers()[0].status, 'publica');
     assert.equal(store.listInstitutions()[0].careersCount, 1);
     assert.equal(store.listLocations()[0].offeringsCount, 1);
+    assert.equal(store.listCategories()[0].careersCount, 1);
+    assert.equal(store.listCategories()[0].publishedCount, 1);
 
     // Borrados bloqueados mientras haya referencias.
+    assert.throws(() => store.remove('categories', 'programacion'), /todavía tiene 1 carrera/);
+    assert.throws(() => store.update('categories', 'programacion', { id: 'otro', name: 'Otro' }), /no se puede cambiar/);
     assert.throws(() => store.remove('institutions', 'ide'), /todavía tiene 1 carrera/);
     assert.throws(() => store.remove('locations', 'posadas'), /No se puede borrar la localidad/);
     assert.throws(
@@ -140,6 +153,16 @@ test('CRUD con control de referencias y rollback por snapshot', () => {
     store.remove('institutions', 'ide');
     store.remove('locations', 'posadas');
     assert.equal(store.listLocations().length, 0);
+
+    // La categoría también queda libre al no tener carreras.
+    const renamed = store.update('categories', 'programacion', {
+      name: 'Programación y Software',
+      accent: '#9cb8f0',
+      soft: 'rgba(156, 184, 240, 0.16)',
+    });
+    assert.equal(renamed.data.name, 'Programación y Software');
+    store.remove('categories', 'programacion');
+    assert.equal(store.listCategories().length, 0);
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }

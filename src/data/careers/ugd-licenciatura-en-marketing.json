@@ -15,10 +15,10 @@
     }
   ],
   "admissionRequirements": null,
-  "curriculumUrl": null,
+  "curriculumUrl": "https://virtual.ugd.edu.ar/pdfs/planes/Licenciatura%20en%20Marketing.pdf",
   "sources": [
     {
-      "url": "https://virtual.ugd.edu.ar/pdfs/brochures/Licenciatura%20en%20Marketing.pdf",
+      "url": "https://ugd.edu.ar/oferta-academica/carreras/marketing/",
       "label": "UGD",
       "type": "oficial",
       "scope": "carrera"
@@ -39,7 +39,7 @@
       "durationMonths": null,
       "sources": [
         {
-          "url": "https://virtual.ugd.edu.ar/pdfs/brochures/Licenciatura%20en%20Marketing.pdf",
+          "url": "https://ugd.edu.ar/oferta-academica/carreras/marketing/",
           "label": "UGD",
           "type": "oficial",
           "scope": "carrera"
@@ -60,7 +60,7 @@
       "durationMonths": null,
       "sources": [
         {
-          "url": "https://virtual.ugd.edu.ar/pdfs/brochures/Licenciatura%20en%20Marketing.pdf",
+          "url": "https://virtual.ugd.edu.ar/ar/courses/marketing",
           "label": "UGD",
           "type": "oficial",
           "scope": "carrera"

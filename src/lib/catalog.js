@@ -40,6 +40,22 @@ const SEARCH_SYNONYMS = {
   'marketing-y-publicidad': 'marketing publicidad comercializacion ventas branding comunicacion institucional relaciones publicas periodismo',
 };
 
+const DURATION_LABELS = {
+  'hasta-2': 'Hasta 2 años',
+  3: '3 años',
+  4: '4 años',
+  'mas-4': 'Más de 4 años',
+  'sin-datos': 'Sin datos',
+};
+
+const durationBucket = (months) => {
+  if (months == null) return 'sin-datos';
+  if (months <= 24) return 'hasta-2';
+  if (months <= 36) return '3';
+  if (months <= 48) return '4';
+  return 'mas-4';
+};
+
 let catalogPromise;
 
 export const getCatalog = () => {
@@ -210,6 +226,9 @@ const buildCatalog = async () => {
         admissionLabel: offering.admissionLabel,
         verificationStatus: career.verificationStatus,
         verificationLabel: career.verificationLabel,
+        level: career.level,
+        levelLabel: career.levelLabel,
+        durationBucket: durationBucket(offering.durationMonths ?? career.durationMonths),
         durationLabel: formatDuration(offering.durationMonths ?? career.durationMonths),
         verificationDateLabel: career.verifiedDateLabel,
         url:
@@ -328,6 +347,15 @@ const buildCatalog = async () => {
       VERIFICATION_STATUSES,
       ['verificado', 'parcial', 'pendiente'],
     ),
+    level: buildOptions(
+      countBy(orderedFeed, (item) => item.level),
+      LEVELS,
+    ),
+    duration: buildOptions(
+      countBy(orderedFeed, (item) => item.durationBucket),
+      DURATION_LABELS,
+      ['hasta-2', '3', '4', 'mas-4', 'sin-datos'],
+    ),
   };
 
   const latestCareerVerifiedAt = careers
@@ -341,7 +369,7 @@ const buildCatalog = async () => {
     offeringCount: orderedFeed.length,
     institutionCount: new Set(orderedFeed.map((item) => item.career.institutionId)).size,
     totalInstitutionCount: institutionViews.length,
-    locationCount: locationViews.length,
+    locationCount: locationViews.filter((location) => location.count > 0).length,
     areaCount: new Set(orderedFeed.map((item) => item.area)).size,
     openAdmissionCount: orderedFeed.filter((item) => item.offering.admissionStatus === 'abierta').length,
     pendingCount: pendingCareers.length,

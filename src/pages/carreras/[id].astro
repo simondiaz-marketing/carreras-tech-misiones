@@ -65,6 +65,20 @@ const description = `${career.name} en ${career.institutionName}, ${career.locat
 
 const canonical = new URL(career.url, Astro.site ?? 'https://carreras-tech-misiones.vercel.app');
 
+const reportIssueUrl = `https://github.com/simondiaz-marketing/carreras-tech-misiones/issues/new?title=${encodeURIComponent(
+  `Error en datos: ${career.name} — ${career.institutionShortName}`,
+)}&body=${encodeURIComponent(
+  [
+    `Ficha: ${canonical.toString()}`,
+    ``,
+    `Carrera: ${career.name}`,
+    `Institución: ${career.institutionName}`,
+    ``,
+    `Qué dato está incorrecto o desactualizado y cuál es la fuente oficial que lo respalda:`,
+    ``,
+  ].join('\n'),
+)}`;
+
 const providerType =
   career.institution.type === 'universidad' ? 'CollegeOrUniversity' : 'EducationalOrganization';
 
@@ -192,6 +206,15 @@ const related = careers
             </a>
           )}
           <a class="btn btn--ghost" href="#ofertas">Ver sedes</a>
+          <a
+            class="btn btn--ghost"
+            href={reportIssueUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Reportar un error <span aria-hidden="true">↗</span>
+            <span class="sr-only">(se abre en una pestaña nueva)</span>
+          </a>
         </div>
       </div>
 
@@ -266,7 +289,22 @@ const related = careers
             <dl class="offering__facts">
               <div>
                 <dt>Dirección</dt>
-                <dd>{offering.campusLabel}</dd>
+                <dd>
+                  {offering.campusLabel}
+                  {offering.campus && (
+                    <>
+                      {' '}
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${offering.campus}, ${offering.locationName}, Misiones`)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Cómo llegar <span aria-hidden="true">↗</span>
+                        <span class="sr-only">(se abre en una pestaña nueva)</span>
+                      </a>
+                    </>
+                  )}
+                </dd>
               </div>
               <div>
                 <dt>Modalidad</dt>

@@ -10,7 +10,8 @@ interface Props {
 const { item } = Astro.props;
 const theme = areaTheme(item.area);
 const primarySource = item.career.primarySource;
-const showOfficialSource = primarySource?.type === 'oficial';
+const sourceButtonLabel =
+  primarySource?.type === 'oficial' ? 'Sitio oficial' : primarySource?.label;
 const progress = (item.index / item.total) * 100;
 const counter = String(item.index).padStart(2, '0');
 ---
@@ -27,6 +28,8 @@ const counter = String(item.index).padStart(2, '0');
   data-location={item.offering.location}
   data-admission={item.admissionStatus}
   data-verification={item.verificationStatus}
+  data-level={item.level}
+  data-duration={item.durationBucket}
   style={`--area-accent:${theme.accent};--area-soft:${theme.soft};--progress:${progress}%`}
   aria-labelledby={`carrera-${item.id}`}
 >
@@ -117,14 +120,15 @@ const counter = String(item.index).padStart(2, '0');
         <a class="btn btn--cream" href={item.url}>
           Ver ficha <span aria-hidden="true">→</span>
         </a>
-        {showOfficialSource && (
+        {primarySource && (
           <a
             class="btn btn--on-dark"
             href={primarySource.url}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={`${sourceButtonLabel} (se abre en una pestaña nueva)`}
           >
-            Sitio oficial <span aria-hidden="true">↗</span>
+            {sourceButtonLabel} <span aria-hidden="true">↗</span>
             <span class="sr-only">(se abre en una pestaña nueva)</span>
           </a>
         )}
@@ -375,8 +379,8 @@ const counter = String(item.index).padStart(2, '0');
   }
 
   :global(.has-reveal) .feed-card:not([data-active='true']) .feed-card__inner.is-revealed {
-    opacity: 0.62;
-    translate: 0 1.25rem;
+    opacity: 0.82;
+    translate: 0 0.5rem;
   }
 
   .feed-card[data-active='true'] .feed-card__inner {
