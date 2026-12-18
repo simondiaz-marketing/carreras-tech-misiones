@@ -26,3 +26,10 @@ gestor-celular.bat
 scripts/admin-server.mjs
 scripts/admin-lib.mjs
 scripts/admin-app/
+
+# Material local/prototipos y documentación fuera del repositorio público
+/opencode.json
+/mainframe-hero/
+/carreras.md
+/instituciones.md
+/docs/investigacion-carreras-tech-misiones-2026-12-17.md
