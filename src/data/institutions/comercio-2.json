@@ -14,6 +14,12 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "institucion"
+    },
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/comercio-n-2/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,

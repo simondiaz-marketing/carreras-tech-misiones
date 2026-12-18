@@ -9,7 +9,7 @@
   "tags": [
     "Afín a Marketing y Publicidad"
   ],
-  "durationMonths": null,
+  "durationMonths": 36,
   "intermediateTitles": [],
   "admissionRequirements": null,
   "curriculumUrl": null,
@@ -19,32 +19,44 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://www.politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-periodismo-digital-y-comunicacion-institucional",
+      "label": "ISPM Nº 1",
+      "type": "oficial",
+      "scope": "carrera"
     }
   ],
   "verifiedAt": "2026-12-18",
-  "verificationStatus": "pendiente",
-  "notes": "Pendiente: solo consta en SIGI-DES; sin ficha en el sitio oficial del instituto que confirme la carrera.",
+  "verificationStatus": "verificado",
+  "notes": "Confirmada en el sitio oficial del ISPM Nº 1 con duración de 3 años y modalidad híbrida.",
   "offerings": [
     {
       "id": "ispm1-tecnicatura-superior-en-periodismo-digital-y-comunicacion-institucional-posadas",
       "location": "posadas",
       "campus": null,
-      "modality": "sin-datos",
+      "modality": "hibrida",
       "offerStatus": "vigente",
       "admissionStatus": "sin-datos",
       "admissionYear": null,
-      "durationMonths": null,
+      "durationMonths": 36,
       "sources": [
         {
           "url": "https://inscripciones.sigi-des.com.ar/",
           "label": "SIGI-DES",
           "type": "catalogo-oficial",
           "scope": "catalogo"
+        },
+        {
+          "url": "https://www.politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-periodismo-digital-y-comunicacion-institucional",
+          "label": "ISPM Nº 1",
+          "type": "oficial",
+          "scope": "carrera"
         }
       ],
       "verifiedAt": "2026-12-18",
-      "statusNote": "Pendiente confirmar apertura de cohorte 2027",
-      "notes": "Pendiente: solo consta en SIGI-DES; sin ficha en el sitio oficial del instituto que confirme la carrera."
+      "statusNote": "Vigente",
+      "notes": "Confirmada en el sitio oficial del ISPM Nº 1."
     }
   ]
 }

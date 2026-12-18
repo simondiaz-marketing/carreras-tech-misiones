@@ -19,11 +19,17 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/comercio-n-2/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
     }
   ],
   "verifiedAt": "2026-12-18",
-  "verificationStatus": "pendiente",
-  "notes": "Pendiente: solo consta en SIGI-DES; sin ficha web propia con datos confirmados.",
+  "verificationStatus": "verificado",
+  "notes": "Confirmada en la ficha institucional oficial de DES Misiones para Comercio Nº 2.",
   "offerings": [
     {
       "id": "comercio-2-tecnicatura-superior-en-diseno-grafico-y-publicitario-jardin-america",
@@ -40,11 +46,17 @@
           "label": "SIGI-DES",
           "type": "catalogo-oficial",
           "scope": "catalogo"
+        },
+        {
+          "url": "https://des-mis.infd.edu.ar/sitio/comercio-n-2/",
+          "label": "DES Misiones",
+          "type": "catalogo-oficial",
+          "scope": "institucion"
         }
       ],
       "verifiedAt": "2026-12-18",
-      "statusNote": "Pendiente confirmar apertura de cohorte 2027",
-      "notes": "Pendiente: solo consta en SIGI-DES; sin ficha web propia con datos confirmados."
+      "statusNote": "Vigente",
+      "notes": "Confirmada en la ficha institucional oficial de DES Misiones."
     }
   ]
 }

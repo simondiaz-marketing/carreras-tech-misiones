@@ -1,5 +1,22 @@
 # Investigación de carreras tech en Misiones — 17/12/2026
 
+## Actualización del estado real — 18/12/2026
+
+Verificación puntual contra fuentes oficiales de las instituciones:
+
+| Institución / carrera | Estado real comprobado | Acción aplicada |
+|---|---|---|
+| ISPM Nº 1 — Tecnicatura Superior en Periodismo Digital y Comunicación Institucional | Confirmada en el sitio oficial del instituto: 3 años, modalidad híbrida y preinscripción disponible. | Publicada y marcada como verificada. |
+| Comercio Nº 2 — Tecnicatura Superior en Diseño Gráfico y Publicitario | Confirmada en la ficha institucional oficial de DES Misiones. | Publicada y marcada como verificada. |
+| Comercio Nº 2 — Comercialización y Marketing | No aparece en la ficha oficial de DES Misiones ni en el listado institucional encontrado. | Sigue pendiente. |
+| Comercio Nº 5 — Comercialización y Marketing | La ficha oficial de DES Misiones solo muestra Despachante de Aduana. | Sigue pendiente. |
+| Colegio Moussy — Comercialización y Marketing | La ficha oficial de DES Misiones solo muestra Bromatología, Economía Social y Gestión Ambiental. | Sigue pendiente. |
+| San Agustín — Profesorado de Educación Secundaria en Informática | No figura en la oferta superior y universitaria 2027 de OFUNIM Apóstoles. | Marcada como discontinuada. |
+| IPET 1308 — Profesorado de Educación Secundaria en Informática | Confirmada en el sitio histórico del instituto, pero muestra inscripción 2023 y no una convocatoria 2027. | Sigue pendiente de vigencia. |
+| Instituto Técnico Urugua-í — Técnico Superior en Análisis de Sistemas Informáticos | No hay ficha institucional oficial activa confirmada en DES Misiones; la fuente existente es un repositorio tercero. | Sigue pendiente. |
+| Silicon Misiones — Tecnicatura Universitaria en Mecatrónica | La página oficial corresponde a 2023 y no anuncia una cohorte actual. | Se mantiene fuera del feed como discontinuada/no confirmada. |
+| UGD — Tecnicatura Universitaria en Robótica y Automatización Industrial | Solo consta un lanzamiento de 2020; no aparece en la oferta 2026/2027 vigente. | Se mantiene fuera del feed como discontinuada/no confirmada. |
+
 Nueva investigación de oferta de educación superior tecnológica en la provincia de Misiones, hecha por fuera del catálogo vigente (58 carreras en 36 instituciones de `main` @ `366f7c7`; 53 publicadas y 55 ofertas en el feed) para detectar carreras **no registradas**.
 
 ## Alcance y método

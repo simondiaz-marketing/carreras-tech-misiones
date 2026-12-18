@@ -19,17 +19,17 @@
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
-  "verificationStatus": "pendiente",
-  "notes": "Contradicción: figura en SPEPM pero no en la oferta 2026 de OFUNIM Apóstoles",
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "No figura en la oferta superior y universitaria 2027 publicada por OFUNIM Apóstoles.",
   "offerings": [
     {
       "id": "san-agustin-profesorado-de-educacion-secundaria-en-informatica-apostoles",
       "location": "apostoles",
       "campus": null,
       "modality": "sin-datos",
-      "offerStatus": "vigente",
-      "admissionStatus": "sin-datos",
+      "offerStatus": "discontinuada",
+      "admissionStatus": "sin-convocatoria",
       "admissionYear": null,
       "durationMonths": null,
       "sources": [
@@ -40,8 +40,8 @@
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
-      "statusNote": "Contradicción: figura en SPEPM pero no en la oferta 2026 de OFUNIM Apóstoles",
+      "verifiedAt": "2026-12-18",
+      "statusNote": "No figura en la oferta superior y universitaria 2027 de OFUNIM Apóstoles",
       "notes": null
     }
   ]
