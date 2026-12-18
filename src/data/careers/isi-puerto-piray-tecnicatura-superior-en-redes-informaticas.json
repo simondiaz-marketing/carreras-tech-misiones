@@ -7,7 +7,7 @@
   "formationType": "tecnicatura-superior",
   "area": "redes",
   "tags": [],
-  "durationMonths": null,
+  "durationMonths": 36,
   "intermediateTitles": [],
   "admissionRequirements": null,
   "curriculumUrl": null,
@@ -17,9 +17,15 @@
       "label": "Catálogo INET",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://www.isipp.com.ar/redes",
+      "label": "ISI Puerto Piray",
+      "type": "oficial",
+      "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "parcial",
   "notes": "CUE 540088500 (act. nov. 2026)",
   "offerings": [
@@ -38,9 +44,15 @@
           "label": "Catálogo INET",
           "type": "catalogo-oficial",
           "scope": "catalogo"
+        },
+        {
+          "url": "https://www.isipp.com.ar/redes",
+          "label": "ISI Puerto Piray",
+          "type": "oficial",
+          "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente",
       "notes": null
     }

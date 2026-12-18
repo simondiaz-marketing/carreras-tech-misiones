@@ -1,0 +1,48 @@
+{
+  "institution": "andres-guacurari",
+  "unit": null,
+  "name": "Tecnicatura Superior en Automatización y Robótica",
+  "title": "Técnico/a Superior en Automatización y Robótica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://andresguacurari.edu.ar/tecnico-superior-en-automatizacion-y-robotica/",
+      "label": "Instituto Andrés Guacurarí",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Oferta 2026 y preinscripción 2027 en el sitio oficial (plan de 36 unidades curriculares).",
+  "offerings": [
+    {
+      "id": "andres-guacurari-tecnicatura-superior-en-automatizacion-y-robotica-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://andresguacurari.edu.ar/tecnico-superior-en-automatizacion-y-robotica/",
+          "label": "Instituto Andrés Guacurarí",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

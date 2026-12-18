@@ -1,0 +1,48 @@
+{
+  "institution": "san-jorge",
+  "unit": null,
+  "name": "Tecnicatura Superior en Análisis de Sistemas",
+  "title": "Técnico/a Superior en Análisis de Sistemas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://ceisanjorge.com.ar/carreras/analisis-sistemas.html",
+      "label": "CEI San Jorge",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "CUE 540062700 (act. nov. 2026)",
+  "offerings": [
+    {
+      "id": "san-jorge-tecnicatura-superior-en-analisis-de-sistemas-posadas",
+      "location": "posadas",
+      "campus": "Barrio Sesquicentenario, Calle 166 casi Ruta 12",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ceisanjorge.com.ar/carreras/analisis-sistemas.html",
+          "label": "CEI San Jorge",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

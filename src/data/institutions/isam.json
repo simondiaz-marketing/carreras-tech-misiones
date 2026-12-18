@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Adventista de Misiones",
+  "shortName": "ISAM",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://isam.educacionadventista.com/",
+  "locations": [
+    "leandro-n-alem"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://isam.educacionadventista.com/about",
+      "label": "ISAM",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": null
+}

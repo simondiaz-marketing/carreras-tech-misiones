@@ -3,7 +3,7 @@
   "shortName": "CENS Nº 176",
   "type": "instituto-superior",
   "management": "publica",
-  "website": "https://des-mis.infd.edu.ar/sitio/cens-no-176/",
+  "website": "https://cens176-misiones.edu.ar/",
   "locations": [
     "posadas"
   ],
@@ -14,8 +14,14 @@
       "label": "DES Misiones",
       "type": "catalogo-oficial",
       "scope": "institucion"
+    },
+    {
+      "url": "https://cens176-misiones.edu.ar/",
+      "label": "CENS Nº 176",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

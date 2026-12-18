@@ -12,7 +12,7 @@
     {
       "id": "fio",
       "name": "Facultad de Ingeniería",
-      "website": "https://www.fio.unam.edu.ar/"
+      "website": "https://fio.unam.edu.ar/"
     },
     {
       "id": "fceqyn",
@@ -23,11 +23,16 @@
       "id": "fayd",
       "name": "Facultad de Arte y Diseño",
       "website": "https://www.fayd.unam.edu.ar/"
+    },
+    {
+      "id": "fcf",
+      "name": "Facultad de Ciencias Forestales",
+      "website": null
     }
   ],
   "sources": [
     {
-      "url": "https://www.fio.unam.edu.ar/",
+      "url": "https://fio.unam.edu.ar/",
       "label": "FIO UNaM",
       "type": "oficial",
       "scope": "institucion"
@@ -46,5 +51,5 @@
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

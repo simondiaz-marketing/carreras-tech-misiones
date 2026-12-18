@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Centro de Estudios Lacademia",
+  "shortName": "Lacademia",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://lacademiateprepara.com/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://lacademiateprepara.com/carreras",
+      "label": "Lacademia",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": null
+}

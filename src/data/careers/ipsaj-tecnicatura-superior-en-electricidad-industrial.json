@@ -1,0 +1,48 @@
+{
+  "institution": "ipsaj",
+  "unit": null,
+  "name": "Tecnicatura Superior en Electricidad Industrial",
+  "title": "Técnico/a Superior en Electricidad Industrial",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "electronica",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://califcolegios.com.ar/ipsajsup/preinscripcion/",
+      "label": "IPSAJ",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Tercera carrera del Nivel Superior del Janssen (preinscripción 2026); duración según fichas públicas de la carrera.",
+  "offerings": [
+    {
+      "id": "ipsaj-tecnicatura-superior-en-electricidad-industrial-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://califcolegios.com.ar/ipsajsup/preinscripcion/",
+          "label": "IPSAJ",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

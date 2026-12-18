@@ -12,6 +12,12 @@
     "province": "Misiones"
   },
   {
+    "id": "eldorado",
+    "name": "Eldorado",
+    "department": "Eldorado",
+    "province": "Misiones"
+  },
+  {
     "id": "garupa",
     "name": "Garupá",
     "department": "Capital",
@@ -21,6 +27,12 @@
     "id": "jardin-america",
     "name": "Jardín América",
     "department": "San Ignacio",
+    "province": "Misiones"
+  },
+  {
+    "id": "leandro-n-alem",
+    "name": "Leandro N. Alem",
+    "department": "Leandro N. Alem",
     "province": "Misiones"
   },
   {
@@ -42,9 +54,27 @@
     "province": "Misiones"
   },
   {
+    "id": "puerto-iguazu",
+    "name": "Puerto Iguazú",
+    "department": "Iguazú",
+    "province": "Misiones"
+  },
+  {
     "id": "puerto-piray",
     "name": "Puerto Piray",
     "department": "Montecarlo",
+    "province": "Misiones"
+  },
+  {
+    "id": "puerto-rico",
+    "name": "Puerto Rico",
+    "department": "Libertador General San Martín",
+    "province": "Misiones"
+  },
+  {
+    "id": "san-vicente",
+    "name": "San Vicente",
+    "department": "San Vicente",
     "province": "Misiones"
   },
   {

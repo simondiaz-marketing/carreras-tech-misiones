@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Argentino de Estudios Superiores",
+  "shortName": "IAES Puerto Iguazú",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "http://www.argentinoamericano.com/iaes",
+  "locations": [
+    "puerto-iguazu"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "http://www.argentinoamericano.com/iaes",
+      "label": "IAES Puerto Iguazú",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": "Sede Puerto Iguazú (Av. Guaraní 138). Instituto distinto del IAES de Puerto Rico."
+}

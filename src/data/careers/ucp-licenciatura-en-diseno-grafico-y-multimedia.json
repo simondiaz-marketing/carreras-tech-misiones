@@ -1,0 +1,53 @@
+{
+  "institution": "ucp",
+  "unit": null,
+  "name": "Licenciatura en Diseño Gráfico y Multimedia",
+  "title": "Licenciado/a en Diseño Gráfico y Multimedia",
+  "level": "universitario",
+  "formationType": "licenciatura",
+  "area": "diseno-digital",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [
+    {
+      "name": "Técnico/a Universitario/a en Diseño y Animación Digital",
+      "durationMonths": null
+    }
+  ],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://portal.ucp.edu.ar/carreras/licenciatura-en-diseno-grafico-y-multimedia",
+      "label": "UCP",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Grado de 4 años; título intermedio en Diseño y Animación Digital. Plan de estudios no publicado en línea al 17/12/2026.",
+  "offerings": [
+    {
+      "id": "ucp-licenciatura-en-diseno-grafico-y-multimedia-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://portal.ucp.edu.ar/carreras/licenciatura-en-diseno-grafico-y-multimedia",
+          "label": "UCP",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

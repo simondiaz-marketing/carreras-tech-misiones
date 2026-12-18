@@ -1,0 +1,48 @@
+{
+  "institution": "roque-gonzalez",
+  "unit": null,
+  "name": "Tecnicatura Superior en Desarrollo de Software",
+  "title": "Técnico/a Superior en Desarrollo de Software",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "programacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://roquegonzalez.com.ar/nivel-superior/tecnicatura-superior-desarrollo-software",
+      "label": "Instituto Roque González",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Inició en 2021; cohorte en curso al 2026 (Res. SPEPM 371/20).",
+  "offerings": [
+    {
+      "id": "roque-gonzalez-tecnicatura-superior-en-desarrollo-de-software-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://roquegonzalez.com.ar/nivel-superior/tecnicatura-superior-desarrollo-software",
+          "label": "Instituto Roque González",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

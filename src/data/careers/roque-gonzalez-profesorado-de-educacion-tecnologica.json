@@ -1,0 +1,48 @@
+{
+  "institution": "roque-gonzalez",
+  "unit": null,
+  "name": "Profesorado de Educación Tecnológica",
+  "title": "Profesor/a de Educación Tecnológica",
+  "level": "superior-no-universitario",
+  "formationType": "profesorado",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://roquegonzalez.com.ar/nivel-superior/profesorado-educacion-tecnologica",
+      "label": "Instituto Roque González",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Cohorte desde 2023 (Res. MECyT 465/22); cursillo nivelatorio 2026.",
+  "offerings": [
+    {
+      "id": "roque-gonzalez-profesorado-de-educacion-tecnologica-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://roquegonzalez.com.ar/nivel-superior/profesorado-educacion-tecnologica",
+          "label": "Instituto Roque González",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

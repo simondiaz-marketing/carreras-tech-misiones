@@ -1,0 +1,60 @@
+{
+  "institution": "escuela-robotica-e-ingles",
+  "unit": null,
+  "name": "Tecnicatura Superior en Automatización y Robótica",
+  "title": "Técnico/a Superior en Automatización y Robótica",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "robotica-automatizacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://escuelaroboticaeingles.edu.ar/",
+      "label": "Escuela de Robótica e Inglés",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
+      "url": "https://www.canal12misiones.com/economia-del-conocimiento/escuela-de-robotica-e-ingles-desarrollo-tecnologico-fiesta-nacional-de-la-madera",
+      "label": "Canal 12 Misiones",
+      "type": "tercero",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Carrera de 3 años con título de validez nacional según la rectora (Canal 12, nov-2025); no confundir con los trayectos infantiles de la misma institución.",
+  "offerings": [
+    {
+      "id": "escuela-robotica-e-ingles-tecnicatura-superior-en-automatizacion-y-robotica-san-vicente",
+      "location": "san-vicente",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://escuelaroboticaeingles.edu.ar/",
+          "label": "Escuela de Robótica e Inglés",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
+          "url": "https://www.canal12misiones.com/economia-del-conocimiento/escuela-de-robotica-e-ingles-desarrollo-tecnologico-fiesta-nacional-de-la-madera",
+          "label": "Canal 12 Misiones",
+          "type": "tercero",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

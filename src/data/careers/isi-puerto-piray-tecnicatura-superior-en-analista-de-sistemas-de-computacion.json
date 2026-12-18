@@ -1,0 +1,48 @@
+{
+  "institution": "isi-puerto-piray",
+  "unit": null,
+  "name": "Tecnicatura Superior en Analista de Sistemas de Computación",
+  "title": "Técnico/a Superior en Analista de Sistemas de Computación",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://www.isipp.com.ar/sistemas",
+      "label": "ISIPP 1206",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "Presencial en Puerto Piray; el sitio oficial la lista junto a Redes Informáticas.",
+  "offerings": [
+    {
+      "id": "isi-puerto-piray-tecnicatura-superior-en-analista-de-sistemas-de-computacion-puerto-piray",
+      "location": "puerto-piray",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.isipp.com.ar/sistemas",
+          "label": "ISIPP 1206",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

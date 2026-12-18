@@ -13,13 +13,19 @@
   "curriculumUrl": null,
   "sources": [
     {
+      "url": "https://www.ucsf.edu.ar/carreras/licenciatura-en-diseno-de-videojuegos-y-tecnologias-creativas/",
+      "label": "UCSF",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
       "url": "https://www.ucsf.edu.ar/misiones-tiene-los-primeros-graduados-en-diseno-de-videojuegos-y-tecnologias-creativas-de-la-ucsf/",
       "label": "UCSF",
       "type": "oficial",
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "verificado",
   "notes": "Primera promoción graduada en nov. 2026",
   "offerings": [
@@ -34,13 +40,19 @@
       "durationMonths": null,
       "sources": [
         {
+          "url": "https://www.ucsf.edu.ar/carreras/licenciatura-en-diseno-de-videojuegos-y-tecnologias-creativas/",
+          "label": "UCSF",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
           "url": "https://www.ucsf.edu.ar/misiones-tiene-los-primeros-graduados-en-diseno-de-videojuegos-y-tecnologias-creativas-de-la-ucsf/",
           "label": "UCSF",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente",
       "notes": null
     }

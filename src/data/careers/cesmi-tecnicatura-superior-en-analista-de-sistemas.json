@@ -1,0 +1,48 @@
+{
+  "institution": "cesmi",
+  "unit": null,
+  "name": "Tecnicatura Superior en Analista de Sistemas",
+  "title": "Técnico/a Superior en Analista de Sistemas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://cesmiedu.ar/analista-sistemas.php",
+      "label": "CESMI",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Formación presencial en Eldorado (Av. San Martín 683).",
+  "offerings": [
+    {
+      "id": "cesmi-tecnicatura-superior-en-analista-de-sistemas-eldorado",
+      "location": "eldorado",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://cesmiedu.ar/analista-sistemas.php",
+          "label": "CESMI",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

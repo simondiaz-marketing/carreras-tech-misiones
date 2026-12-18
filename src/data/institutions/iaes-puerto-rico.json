@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Argentino de Estudios Superiores",
+  "shortName": "IAES Puerto Rico",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://iaes.edu.ar/",
+  "locations": [
+    "puerto-rico"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://iaes.edu.ar/",
+      "label": "IAES Puerto Rico",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": "Sede Puerto Rico (código SPEPM 1114). Instituto distinto del IAES de Puerto Iguazú."
+}

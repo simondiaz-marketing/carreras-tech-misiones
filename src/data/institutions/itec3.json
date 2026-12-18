@@ -3,7 +3,7 @@
   "shortName": "ITEC Nº 3",
   "type": "instituto-superior",
   "management": "publica",
-  "website": "https://des-mis.infd.edu.ar/sitio/itec-no-3/",
+  "website": "https://itec3misiones.edu.ar/",
   "locations": [
     "garupa"
   ],
@@ -14,8 +14,14 @@
       "label": "DES Misiones",
       "type": "catalogo-oficial",
       "scope": "institucion"
+    },
+    {
+      "url": "https://itec3misiones.edu.ar/",
+      "label": "ITEC Nº 3",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

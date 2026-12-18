@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Escuela de Robótica e Inglés",
+  "shortName": "Escuela de Robótica e Inglés",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://escuelaroboticaeingles.edu.ar/",
+  "locations": [
+    "san-vicente"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://escuelaroboticaeingles.edu.ar/",
+      "label": "Escuela de Robótica e Inglés",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": "Instituto superior de gestión privada en San Vicente. No confundir con la Escuela de Robótica provincial (trayectos para todas las edades)."
+}

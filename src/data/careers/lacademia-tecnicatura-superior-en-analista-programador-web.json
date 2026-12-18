@@ -1,0 +1,48 @@
+{
+  "institution": "lacademia",
+  "unit": null,
+  "name": "Tecnicatura Superior en Analista Programador Web",
+  "title": "Técnico/a Superior en Analista Programador Web",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "programacion",
+  "tags": [],
+  "durationMonths": 24,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://lacademiateprepara.com/carreras",
+      "label": "Lacademia",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Presencial en Posadas (San Luis 1646), lunes a viernes por la tarde. Duración 2 años según sitio oficial.",
+  "offerings": [
+    {
+      "id": "lacademia-tecnicatura-superior-en-analista-programador-web-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://lacademiateprepara.com/carreras",
+          "label": "Lacademia",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

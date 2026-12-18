@@ -3,7 +3,7 @@
   "shortName": "Jesús de Nazareth",
   "type": "instituto-superior",
   "management": "privada",
-  "website": null,
+  "website": "https://isjn.com.ar/",
   "locations": [
     "posadas"
   ],
@@ -14,8 +14,14 @@
       "label": "Catálogo INET",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://isjn.com.ar/",
+      "label": "Jesús de Nazareth",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

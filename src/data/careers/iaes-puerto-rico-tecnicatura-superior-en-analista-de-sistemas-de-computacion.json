@@ -1,0 +1,48 @@
+{
+  "institution": "iaes-puerto-rico",
+  "unit": null,
+  "name": "Tecnicatura Superior en Analista de Sistemas de Computación",
+  "title": "Técnico/a Superior en Analista de Sistemas de Computación",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://iaes.edu.ar/",
+      "label": "IAES Puerto Rico",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Res. SPEPM 207/09. Presencial, 3 años (sitio oficial).",
+  "offerings": [
+    {
+      "id": "iaes-puerto-rico-tecnicatura-superior-en-analista-de-sistemas-de-computacion-puerto-rico",
+      "location": "puerto-rico",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://iaes.edu.ar/",
+          "label": "IAES Puerto Rico",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

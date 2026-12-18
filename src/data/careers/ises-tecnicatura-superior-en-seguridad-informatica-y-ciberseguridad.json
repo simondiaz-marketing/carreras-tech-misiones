@@ -13,13 +13,19 @@
   "curriculumUrl": null,
   "sources": [
     {
+      "url": "https://itesposadas.edu.ar/tecnicatura-superior-en-seguridad-informatica-y-ciberseguridad/",
+      "label": "ISES",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
       "url": "https://itesposadas.edu.ar/el-ises-abrio-las-inscripciones-2027-para-la-tecnicatura-en-seguridad-informatica-y-ciberseguridad-en-posadas-y-apostoles/",
       "label": "ISES",
       "type": "oficial",
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "verificado",
   "notes": null,
   "offerings": [
@@ -34,13 +40,19 @@
       "durationMonths": null,
       "sources": [
         {
+          "url": "https://itesposadas.edu.ar/tecnicatura-superior-en-seguridad-informatica-y-ciberseguridad/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
           "url": "https://itesposadas.edu.ar/el-ises-abrio-las-inscripciones-2027-para-la-tecnicatura-en-seguridad-informatica-y-ciberseguridad-en-posadas-y-apostoles/",
           "label": "ISES",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Inicio marzo 2027)",
       "notes": "Sede Posadas"
     },
@@ -55,13 +67,19 @@
       "durationMonths": null,
       "sources": [
         {
+          "url": "https://itesposadas.edu.ar/tecnicatura-superior-en-seguridad-informatica-y-ciberseguridad/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
           "url": "https://itesposadas.edu.ar/el-ises-abrio-las-inscripciones-2027-para-la-tecnicatura-en-seguridad-informatica-y-ciberseguridad-en-posadas-y-apostoles/",
           "label": "ISES",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Inicio marzo 2027)",
       "notes": "Sede Apóstoles"
     }

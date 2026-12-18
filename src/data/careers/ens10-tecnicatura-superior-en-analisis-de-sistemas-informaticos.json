@@ -17,9 +17,15 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/escuela-normal-superior-no-10/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "parcial",
   "notes": "Incorporación/actualización 2027",
   "offerings": [
@@ -38,9 +44,15 @@
           "label": "SIGI-DES",
           "type": "catalogo-oficial",
           "scope": "catalogo"
+        },
+        {
+          "url": "https://des-mis.infd.edu.ar/sitio/escuela-normal-superior-no-10/",
+          "label": "DES Misiones",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Oferta 2027)",
       "notes": null
     }

@@ -3,7 +3,7 @@
   "shortName": "EPET Nº 7",
   "type": "instituto-superior",
   "management": "publica",
-  "website": null,
+  "website": "https://des-mis.infd.edu.ar/sitio/epet-no-7/",
   "locations": [
     "jardin-america"
   ],
@@ -14,8 +14,14 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/epet-no-7/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

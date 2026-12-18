@@ -1,0 +1,49 @@
+{
+  "institution": "unam",
+  "unit": "fayd",
+  "name": "Licenciatura en Tecnología Educativa y Mediación Digital",
+  "title": "Licenciado/a en Tecnología Educativa y Mediación Digital",
+  "level": "universitario",
+  "formationType": "ciclo-complementacion",
+  "area": "tecnologia-educativa",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": "Requiere título docente",
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://www.fayd.unam.edu.ar/novedades/abierta-las-preinscripciones-la-licenciatura-en-tecnolog%C3%ADa-educativa-y-mediaci%C3%B3n-digital",
+      "label": "FAyD UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Ciclo de complementación curricular 100% a distancia (FAyD, Oberá). Duración no publicada en la convocatoria.",
+  "offerings": [
+    {
+      "id": "unam-fayd-licenciatura-en-tecnologia-educativa-y-mediacion-digital-obera",
+      "location": "obera",
+      "campus": "Carhué 832",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "abierta",
+      "admissionYear": 2027,
+      "admissionClosesAt": "2027-02-12",
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.fayd.unam.edu.ar/novedades/abierta-las-preinscripciones-la-licenciatura-en-tecnolog%C3%ADa-educativa-y-mediaci%C3%B3n-digital",
+          "label": "FAyD UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Preinscripción abierta hasta el 12/02/2027",
+      "notes": null
+    }
+  ]
+}

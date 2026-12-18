@@ -1,0 +1,48 @@
+{
+  "institution": "san-jorge",
+  "unit": null,
+  "name": "Tecnicatura Superior en Diseño Gráfico",
+  "title": "Técnico/a Superior en Diseño Gráfico",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "diseno-digital",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://ceisanjorge.com.ar/carreras/diseno-grafico.html",
+      "label": "CEI San Jorge",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": null,
+  "offerings": [
+    {
+      "id": "san-jorge-tecnicatura-superior-en-diseno-grafico-digital-posadas",
+      "location": "posadas",
+      "campus": "Barrio Sesquicentenario, Calle 166 casi Ruta 12",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "abierta",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ceisanjorge.com.ar/carreras/diseno-grafico.html",
+          "label": "CEI San Jorge",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (inscripciones abiertas)",
+      "notes": null
+    }
+  ]
+}

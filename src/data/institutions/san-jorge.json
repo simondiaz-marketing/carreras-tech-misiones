@@ -3,7 +3,7 @@
   "shortName": "CEI San Jorge",
   "type": "instituto-superior",
   "management": "privada",
-  "website": null,
+  "website": "https://ceisanjorge.com.ar/",
   "locations": [
     "posadas"
   ],
@@ -14,8 +14,14 @@
       "label": "Catálogo INET",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://ceisanjorge.com.ar/",
+      "label": "CEI San Jorge",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

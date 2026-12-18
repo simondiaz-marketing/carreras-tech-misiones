@@ -13,13 +13,19 @@
   "curriculumUrl": "https://www.fceqyn.unam.edu.ar/ingreso/",
   "sources": [
     {
+      "url": "https://www.fceqyn.unam.edu.ar/carreras/analista-universitario-en-sistemas-de-computacion/",
+      "label": "FCEQyN UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
       "url": "https://www.fceqyn.unam.edu.ar/ingreso/",
       "label": "FCEQyN UNaM",
       "type": "oficial",
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "verificado",
   "notes": "Se cursa en el Módulo Informática",
   "offerings": [
@@ -34,13 +40,19 @@
       "durationMonths": null,
       "sources": [
         {
+          "url": "https://www.fceqyn.unam.edu.ar/carreras/analista-universitario-en-sistemas-de-computacion/",
+          "label": "FCEQyN UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
           "url": "https://www.fceqyn.unam.edu.ar/ingreso/",
           "label": "FCEQyN UNaM",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Ingreso 2027)",
       "notes": null
     }

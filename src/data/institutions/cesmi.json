@@ -1,0 +1,21 @@
+{
+  "name": "Centro de Estudios Superiores de Misiones",
+  "shortName": "CESMI",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://cesmiedu.ar/",
+  "locations": [
+    "eldorado"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://cesmiedu.ar/",
+      "label": "CESMI",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": null
+}

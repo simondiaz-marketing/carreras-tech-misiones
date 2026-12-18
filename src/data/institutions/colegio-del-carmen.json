@@ -1,0 +1,27 @@
+{
+  "name": "Instituto Superior Colegio del Carmen",
+  "shortName": "Colegio del Carmen",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": null,
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://spepm.misiones.gob.ar/index.php/tecnicaturas-superiores",
+      "label": "SPEPM",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://www.primeraedicion.com.ar/nota/101051318/tecnicatura-ciencia-datos-inteligencia-artificial-inscripciones/",
+      "label": "Primera Edición",
+      "type": "tercero",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": "Sin sitio web oficial propio localizable al 17/12/2026."
+}

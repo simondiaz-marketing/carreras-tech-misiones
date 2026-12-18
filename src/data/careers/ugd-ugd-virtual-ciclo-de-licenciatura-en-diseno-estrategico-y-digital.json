@@ -1,0 +1,48 @@
+{
+  "institution": "ugd",
+  "unit": "ugd-virtual",
+  "name": "Ciclo de Licenciatura en Diseño Estratégico y Digital",
+  "title": "Licenciado/a en Diseño Estratégico y Digital",
+  "level": "universitario",
+  "formationType": "ciclo-complementacion",
+  "area": "diseno-digital",
+  "tags": [],
+  "durationMonths": 18,
+  "intermediateTitles": [],
+  "admissionRequirements": "Requiere formación previa en diseño (carrera de base de 3 años o más y 1.600 h reloj mínimo)",
+  "curriculumUrl": "https://virtual.ugd.edu.ar/ar/courses/ciclo-lic-diseno-estrategico",
+  "sources": [
+    {
+      "url": "https://virtual.ugd.edu.ar/ar/courses/ciclo-lic-diseno-estrategico",
+      "label": "UGD Virtual",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "100% virtual, sin instancias presenciales (Res. Rectoral 119/A/2026). Inscripciones abiertas para marzo 2027.",
+  "offerings": [
+    {
+      "id": "ugd-ugd-virtual-ciclo-de-licenciatura-en-diseno-estrategico-y-digital-posadas",
+      "location": "posadas",
+      "campus": "Salta esq. Colón",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://virtual.ugd.edu.ar/ar/courses/ciclo-lic-diseno-estrategico",
+          "label": "UGD Virtual",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (Inscripciones marzo 2027)",
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "institution": "iaes-puerto-iguazu",
+  "unit": null,
+  "name": "Tecnicatura Superior en Analista de Sistemas de Computación",
+  "title": "Técnico/a Superior en Analista de Sistemas de Computación",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "http://www.argentinoamericano.com/iaes",
+      "label": "IAES Puerto Iguazú",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Cursado presencial lunes a viernes 18 a 22 h en Puerto Iguazú (Av. Guaraní 138).",
+  "offerings": [
+    {
+      "id": "iaes-puerto-iguazu-tecnicatura-superior-en-analista-de-sistemas-de-computacion-puerto-iguazu",
+      "location": "puerto-iguazu",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "http://www.argentinoamericano.com/iaes",
+          "label": "IAES Puerto Iguazú",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

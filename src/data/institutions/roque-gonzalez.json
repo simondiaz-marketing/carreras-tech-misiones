@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Roque González",
+  "shortName": "Roque González",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://roquegonzalez.com.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://roquegonzalez.com.ar/nivel-superior",
+      "label": "Instituto Roque González",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": "Nivel Superior incorporado en 2020 (Colón 2028, Posadas)."
+}

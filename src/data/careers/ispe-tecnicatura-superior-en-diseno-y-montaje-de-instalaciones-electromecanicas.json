@@ -1,0 +1,48 @@
+{
+  "institution": "ispe",
+  "unit": null,
+  "name": "Tecnicatura Superior en Diseño y Montaje de Instalaciones Electromecánicas",
+  "title": "Técnico/a Superior en Diseño y Montaje de Instalaciones Electromecánicas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "electromecanica",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Oferta activa en SIGI-DES 2027 (Instituto Superior Puerto Esperanza). Duración no publicada en el portal.",
+  "offerings": [
+    {
+      "id": "ispe-tecnicatura-superior-en-diseno-y-montaje-de-instalaciones-electromecanicas-puerto-esperanza",
+      "location": "puerto-esperanza",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (Inscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

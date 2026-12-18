@@ -3,7 +3,7 @@
   "shortName": "ISI Puerto Piray",
   "type": "instituto-superior",
   "management": "privada",
-  "website": null,
+  "website": "https://www.isipp.com.ar/",
   "locations": [
     "puerto-piray"
   ],
@@ -14,8 +14,14 @@
       "label": "Catálogo INET",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://www.isipp.com.ar/",
+      "label": "ISI Puerto Piray",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": "CUE 540088500.",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

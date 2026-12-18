@@ -13,13 +13,13 @@
   "curriculumUrl": null,
   "sources": [
     {
-      "url": "https://incade.edu.ar/",
+      "url": "https://incade.edu.ar/disenograficodigital/",
       "label": "INCADE",
       "type": "oficial",
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "verificado",
   "notes": "Nueva oferta ciclo 2027",
   "offerings": [
@@ -34,13 +34,13 @@
       "durationMonths": null,
       "sources": [
         {
-          "url": "https://incade.edu.ar/",
+          "url": "https://incade.edu.ar/disenograficodigital/",
           "label": "INCADE",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Nueva 2027)",
       "notes": null
     }

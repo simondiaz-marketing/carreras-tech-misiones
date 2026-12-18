@@ -1,0 +1,69 @@
+{
+  "institution": "ises",
+  "unit": null,
+  "name": "Tecnicatura Superior en Desarrollo de Aplicaciones (Apps) y Páginas Webs",
+  "title": "Técnico/a Superior en Desarrollo de Aplicaciones (Apps) y Páginas Webs",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "programacion",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://itesposadas.edu.ar/tecnicatura-superior-en-desarrollo-de-aplicacionesapp-y-paginas-webs/",
+      "label": "ISES",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Inició en 2021 (primera oferta de nivel superior del ISES). Certificación intermedia de Programador al primer año. También se dicta en Apóstoles.",
+  "offerings": [
+    {
+      "id": "ises-tecnicatura-superior-en-desarrollo-de-aplicaciones-y-paginas-webs-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "hibrida",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itesposadas.edu.ar/tecnicatura-superior-en-desarrollo-de-aplicacionesapp-y-paginas-webs/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": "Sede Posadas"
+    },
+    {
+      "id": "ises-tecnicatura-superior-en-desarrollo-de-aplicaciones-y-paginas-webs-apostoles",
+      "location": "apostoles",
+      "campus": null,
+      "modality": "hibrida",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itesposadas.edu.ar/tecnicatura-superior-en-desarrollo-de-aplicacionesapp-y-paginas-webs/",
+          "label": "ISES",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": "Sede Apóstoles (Parroquia San Pedro y San Pablo); OFUNIM 2026"
+    }
+  ]
+}

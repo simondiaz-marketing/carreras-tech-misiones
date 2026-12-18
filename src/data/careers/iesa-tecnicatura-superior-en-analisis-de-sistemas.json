@@ -1,0 +1,48 @@
+{
+  "institution": "iesa",
+  "unit": null,
+  "name": "Tecnicatura Superior en Análisis de Sistemas",
+  "title": "Técnico/a Superior en Análisis de Sistemas",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "sistemas",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://iesaeducativo.com/carreras/tecnicaturas",
+      "label": "IESA",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Listada en el sitio oficial; duración no publicada en la página de tecnicaturas.",
+  "offerings": [
+    {
+      "id": "iesa-tecnicatura-superior-en-analisis-de-sistemas-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://iesaeducativo.com/carreras/tecnicaturas",
+          "label": "IESA",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (oferta oficial publicada; inscripción sin datos)",
+      "notes": null
+    }
+  ]
+}

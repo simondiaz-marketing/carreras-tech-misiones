@@ -1,0 +1,21 @@
+{
+  "name": "Instituto de Estudios Superiores Argentino",
+  "shortName": "IESA",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://iesaeducativo.com/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://iesaeducativo.com/carreras/tecnicaturas",
+      "label": "IESA",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": "Mitre 2070, Posadas (Catálogo INET al 04/12/2026)."
+}

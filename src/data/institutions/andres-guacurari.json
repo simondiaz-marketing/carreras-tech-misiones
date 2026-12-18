@@ -1,0 +1,21 @@
+{
+  "name": "Instituto Superior Andrés Guacurarí",
+  "shortName": "Andrés Guacurarí",
+  "type": "instituto-superior",
+  "management": "privada",
+  "website": "https://andresguacurari.edu.ar/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://andresguacurari.edu.ar/",
+      "label": "Instituto Andrés Guacurarí",
+      "type": "oficial",
+      "scope": "institucion"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "notes": null
+}

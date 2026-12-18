@@ -1,0 +1,48 @@
+{
+  "institution": "unam",
+  "unit": "fcf",
+  "name": "Tecnicatura Universitaria en Sistemas de Información Geográfica y Teledetección",
+  "title": "Técnico/a Universitario/a en Sistemas de Información Geográfica y Teledetección",
+  "level": "universitario",
+  "formationType": "tecnicatura-universitaria",
+  "area": "datos-ia",
+  "tags": [],
+  "durationMonths": 24,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": "https://www.fcf.unam.edu.ar/carreras/tec-univ-sist-infor-geo-tele/",
+  "sources": [
+    {
+      "url": "https://www.fcf.unam.edu.ar/carreras/tec-univ-sist-infor-geo-tele/",
+      "label": "FCF UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "verificado",
+  "notes": "Pre-grado a distancia desde 2026 (Disp. DI-2025-1115-APN-SSPU#MCH). Sede FCF Eldorado; preinscripción 2027.",
+  "offerings": [
+    {
+      "id": "unam-fcf-tecnicatura-universitaria-en-sistemas-de-informacion-geografica-y-teledeteccion-eldorado",
+      "location": "eldorado",
+      "campus": "Bertoni 124 km 3, Eldorado",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.fcf.unam.edu.ar/carreras/tec-univ-sist-infor-geo-tele/",
+          "label": "FCF UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

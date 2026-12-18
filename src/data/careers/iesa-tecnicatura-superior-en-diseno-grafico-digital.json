@@ -1,0 +1,48 @@
+{
+  "institution": "iesa",
+  "unit": null,
+  "name": "Tecnicatura Superior en Diseño Gráfico Digital",
+  "title": "Técnico/a Superior en Diseño Gráfico Digital",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "diseno-digital",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://iesaeducativo.com/carreras/tecnicaturas",
+      "label": "IESA",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Listada en el sitio oficial como Diseño Gráfico Digital; el Catálogo INET (04/12/2026) la registra como Técnico Superior en Diseño Gráfico.",
+  "offerings": [
+    {
+      "id": "iesa-tecnicatura-superior-en-diseno-grafico-digital-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://iesaeducativo.com/carreras/tecnicaturas",
+          "label": "IESA",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (oferta oficial publicada; inscripción sin datos)",
+      "notes": null
+    }
+  ]
+}

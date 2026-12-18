@@ -3,7 +3,7 @@
   "shortName": "EPET Nº 5",
   "type": "instituto-superior",
   "management": "publica",
-  "website": null,
+  "website": "http://epet5misiones.edu.ar/",
   "locations": [
     "apostoles"
   ],
@@ -14,8 +14,14 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "http://epet5misiones.edu.ar/",
+      "label": "EPET Nº 5",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

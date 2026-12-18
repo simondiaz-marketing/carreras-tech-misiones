@@ -1,0 +1,60 @@
+{
+  "institution": "colegio-del-carmen",
+  "unit": null,
+  "name": "Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial",
+  "title": "Técnico/a Superior en Ciencia de Datos e Inteligencia Artificial",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "datos-ia",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://spepm.misiones.gob.ar/index.php/tecnicaturas-superiores",
+      "label": "SPEPM",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    },
+    {
+      "url": "https://www.primeraedicion.com.ar/nota/101051318/tecnicatura-ciencia-datos-inteligencia-artificial-inscripciones/",
+      "label": "Primera Edición",
+      "type": "tercero",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-17",
+  "verificationStatus": "parcial",
+  "notes": "Inició en 2025 (Res. 022/22 como Ciencia de Datos; presentado como Ciencia de Datos e IA en 2025/26). Sin sitio web oficial propio localizable.",
+  "offerings": [
+    {
+      "id": "colegio-del-carmen-tecnicatura-superior-en-ciencia-de-datos-e-inteligencia-artificial-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://spepm.misiones.gob.ar/index.php/tecnicaturas-superiores",
+          "label": "SPEPM",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        },
+        {
+          "url": "https://www.primeraedicion.com.ar/nota/101051318/tecnicatura-ciencia-datos-inteligencia-artificial-inscripciones/",
+          "label": "Primera Edición",
+          "type": "tercero",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-17",
+      "statusNote": "Vigente (inscripción 2027 anunciada)",
+      "notes": null
+    }
+  ]
+}

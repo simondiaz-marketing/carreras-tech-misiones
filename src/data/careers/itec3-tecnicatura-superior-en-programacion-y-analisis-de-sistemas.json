@@ -17,9 +17,15 @@
       "label": "DES Misiones",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://itec3misiones.edu.ar/programacion-4/",
+      "label": "ITEC Nº 3",
+      "type": "oficial",
+      "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "parcial",
   "notes": "Res. CGE Nº 3852/07",
   "offerings": [
@@ -38,9 +44,15 @@
           "label": "DES Misiones",
           "type": "catalogo-oficial",
           "scope": "catalogo"
+        },
+        {
+          "url": "https://itec3misiones.edu.ar/programacion-4/",
+          "label": "ITEC Nº 3",
+          "type": "oficial",
+          "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente (Inscripciones 2027)",
       "notes": null
     }

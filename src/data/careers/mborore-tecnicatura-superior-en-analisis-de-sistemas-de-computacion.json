@@ -13,13 +13,19 @@
   "curriculumUrl": "https://www.combatemborore.edu.ar/tecnicaturas.html",
   "sources": [
     {
+      "url": "https://www.combatemborore.edu.ar/p_analista.html",
+      "label": "Combate de Mbororé",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
       "url": "https://www.combatemborore.edu.ar/tecnicaturas.html",
       "label": "Combate de Mbororé",
       "type": "oficial",
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "verificado",
   "notes": "SPEPM",
   "offerings": [
@@ -34,13 +40,19 @@
       "durationMonths": null,
       "sources": [
         {
+          "url": "https://www.combatemborore.edu.ar/p_analista.html",
+          "label": "Combate de Mbororé",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
           "url": "https://www.combatemborore.edu.ar/tecnicaturas.html",
           "label": "Combate de Mbororé",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente",
       "notes": null
     }

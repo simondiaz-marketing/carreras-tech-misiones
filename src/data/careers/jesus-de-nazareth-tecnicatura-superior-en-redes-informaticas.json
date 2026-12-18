@@ -17,9 +17,15 @@
       "label": "Catálogo INET",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://isjn.com.ar/inicio/tecnicatura-superior-en-redes-informaticas-nivel-superior/",
+      "label": "Jesús de Nazareth",
+      "type": "oficial",
+      "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "parcial",
   "notes": "CUE 540112200 (act. nov. 2026)",
   "offerings": [
@@ -38,9 +44,15 @@
           "label": "Catálogo INET",
           "type": "catalogo-oficial",
           "scope": "catalogo"
+        },
+        {
+          "url": "https://isjn.com.ar/inicio/tecnicatura-superior-en-redes-informaticas-nivel-superior/",
+          "label": "Jesús de Nazareth",
+          "type": "oficial",
+          "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente",
       "notes": null
     }

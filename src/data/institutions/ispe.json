@@ -3,7 +3,7 @@
   "shortName": "IS Puerto Esperanza",
   "type": "instituto-superior",
   "management": "publica",
-  "website": null,
+  "website": "https://www.its.edu.ar/",
   "locations": [
     "puerto-esperanza"
   ],
@@ -14,8 +14,14 @@
       "label": "SIGI-DES",
       "type": "catalogo-oficial",
       "scope": "catalogo"
+    },
+    {
+      "url": "https://www.its.edu.ar/",
+      "label": "IS Puerto Esperanza",
+      "type": "oficial",
+      "scope": "institucion"
     }
   ],
   "notes": null,
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
 }

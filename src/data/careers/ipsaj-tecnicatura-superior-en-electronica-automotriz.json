@@ -13,13 +13,19 @@
   "curriculumUrl": "https://ipsaj.edu.ar/",
   "sources": [
     {
+      "url": "https://www.ipsaj.edu.ar/archivos/electronicaautomotriz2.pdf",
+      "label": "IPSAJ",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
       "url": "https://ipsaj.edu.ar/",
       "label": "IPSAJ",
       "type": "oficial",
       "scope": "carrera"
     }
   ],
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-18",
   "verificationStatus": "verificado",
   "notes": "Enfoque en electrónica aplicada",
   "offerings": [
@@ -34,13 +40,19 @@
       "durationMonths": null,
       "sources": [
         {
+          "url": "https://www.ipsaj.edu.ar/archivos/electronicaautomotriz2.pdf",
+          "label": "IPSAJ",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
           "url": "https://ipsaj.edu.ar/",
           "label": "IPSAJ",
           "type": "oficial",
           "scope": "carrera"
         }
       ],
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "statusNote": "Vigente",
       "notes": null
     }
