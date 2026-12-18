@@ -1,0 +1,27 @@
+{
+  "name": "Escuela Superior de Comercio Nº 3",
+  "shortName": "Comercio Nº 3",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": null,
+  "locations": [
+    "apostoles"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://apostoles.gob.ar/ofunim/",
+      "label": "OFUNIM Apóstoles",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-18"
+}

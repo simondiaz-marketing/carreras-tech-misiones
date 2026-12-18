@@ -6,7 +6,9 @@
   "level": "superior-no-universitario",
   "formationType": "tecnicatura-superior",
   "area": "diseno-digital",
-  "tags": [],
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
   "durationMonths": 36,
   "intermediateTitles": [],
   "admissionRequirements": null,

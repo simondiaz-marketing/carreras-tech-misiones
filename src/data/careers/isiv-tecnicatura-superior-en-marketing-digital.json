@@ -1,0 +1,48 @@
+{
+  "institution": "isiv",
+  "unit": null,
+  "name": "Tecnicatura Superior en Marketing Digital",
+  "title": "Técnico/a Superior en Marketing Digital",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://www.isiv.edu.ar/marketingdigital",
+      "label": "ISIV",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "Res. SPEPM - MECyT Nº 351/2022, según la página oficial.",
+  "offerings": [
+    {
+      "id": "isiv-tecnicatura-superior-en-marketing-digital-posadas",
+      "location": "posadas",
+      "campus": "Ayacucho 1903, piso 5º",
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.isiv.edu.ar/marketingdigital",
+          "label": "ISIV",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (inicio marzo 2027)",
+      "notes": null
+    }
+  ]
+}

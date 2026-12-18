@@ -1,0 +1,48 @@
+{
+  "institution": "itec3",
+  "unit": null,
+  "name": "Tecnicatura Superior en Comercialización y Marketing",
+  "title": "Técnico/a Superior en Comercialización y Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://itec3misiones.edu.ar/pymes-marketing/",
+      "label": "ITEC Nº 3",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "Orientación Comercialización y Marketing dentro de las Tecnicaturas Superiores en Administración de PyMES y Marketing; doble titulación según la página oficial.",
+  "offerings": [
+    {
+      "id": "itec3-tecnicatura-superior-en-comercializacion-y-marketing-garupa",
+      "location": "garupa",
+      "campus": "Av. Juan Pablo II s/n, Bº Virgen de Fátima",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itec3misiones.edu.ar/pymes-marketing/",
+          "label": "ITEC Nº 3",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (preinscripciones 2027)",
+      "notes": null
+    }
+  ]
+}

@@ -23,6 +23,7 @@ export const AREAS = {
   'diseno-digital': 'Diseño digital',
   'tecnologia-educativa': 'Tecnología educativa',
   'gestion-tecnologia': 'Gestión tecnológica',
+  'marketing-y-publicidad': 'Marketing y Publicidad',
   otro: 'Otra área tecnológica',
 };
 

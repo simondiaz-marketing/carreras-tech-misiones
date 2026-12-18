@@ -1,0 +1,60 @@
+{
+  "institution": "colegio-moussy",
+  "unit": null,
+  "name": "Tecnicatura Superior en Comercialización y Marketing",
+  "title": "Técnico/a Superior en Comercialización y Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    },
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/colegio-provincial-no-1-martin-de-moussy/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "pendiente",
+  "notes": "Pendiente: la ficha DES es institucional y no lista la carrera; solo consta en SIGI-DES.",
+  "offerings": [
+    {
+      "id": "colegio-moussy-tecnicatura-superior-en-comercializacion-y-marketing-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        },
+        {
+          "url": "https://des-mis.infd.edu.ar/sitio/colegio-provincial-no-1-martin-de-moussy/",
+          "label": "DES Misiones",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Pendiente confirmar apertura de cohorte 2027",
+      "notes": "Pendiente: la ficha DES es institucional y no lista la carrera; solo consta en SIGI-DES."
+    }
+  ]
+}

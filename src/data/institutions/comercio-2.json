@@ -1,0 +1,21 @@
+{
+  "name": "Comercio Nº 2",
+  "shortName": "Comercio Nº 2",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": null,
+  "locations": [
+    "jardin-america"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-18"
+}

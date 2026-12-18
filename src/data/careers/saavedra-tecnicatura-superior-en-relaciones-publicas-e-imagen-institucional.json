@@ -1,0 +1,50 @@
+{
+  "institution": "saavedra",
+  "unit": null,
+  "name": "Tecnicatura Superior en Relaciones Públicas e Imagen Institucional",
+  "title": "Técnico/a Superior en Relaciones Públicas e Imagen Institucional",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://ariasdesaavedra.edu.ar/carreras/tecnicaturas/ciencias-sociales/relaciones-publicas-e-imagen-institucional/",
+      "label": "Instituto Saavedra",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "Modalidad y sedes 2027 a confirmar en la ficha; no se asumen las sedes del menú general del sitio.",
+  "offerings": [
+    {
+      "id": "saavedra-tecnicatura-superior-en-relaciones-publicas-e-imagen-institucional-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ariasdesaavedra.edu.ar/carreras/tecnicaturas/ciencias-sociales/relaciones-publicas-e-imagen-institucional/",
+          "label": "Instituto Saavedra",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

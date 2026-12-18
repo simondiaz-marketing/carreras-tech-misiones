@@ -1,0 +1,50 @@
+{
+  "institution": "ipesmi",
+  "unit": null,
+  "name": "Tecnicatura Superior en Diseño Gráfico",
+  "title": "Técnico/a Superior en Diseño Gráfico",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "diseno-digital",
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://ipesmi.edu.ar/carreras/tecnicatura/tecnico-superior-en-diseno-grafico/",
+      "label": "IPESMI",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": null,
+  "offerings": [
+    {
+      "id": "ipesmi-tecnicatura-superior-en-diseno-grafico-posadas",
+      "location": "posadas",
+      "campus": "Salta 1968",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ipesmi.edu.ar/carreras/tecnicatura/tecnico-superior-en-diseno-grafico/",
+          "label": "IPESMI",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

@@ -72,6 +72,12 @@
     "province": "Misiones"
   },
   {
+    "id": "san-javier",
+    "name": "San Javier",
+    "department": "San Javier",
+    "province": "Misiones"
+  },
+  {
     "id": "san-vicente",
     "name": "San Vicente",
     "department": "San Vicente",

@@ -1,0 +1,75 @@
+{
+  "institution": "incade",
+  "unit": null,
+  "name": "Tecnicatura Superior en Marketing y Publicidad Digital",
+  "title": "Técnico/a Superior en Marketing y Publicidad Digital",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://incade.edu.ar/marketing-digital/",
+      "label": "INCADE",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": null,
+  "offerings": [
+    {
+      "id": "incade-tecnicatura-superior-en-marketing-y-publicidad-digital-posadas",
+      "location": "posadas",
+      "campus": "La Rioja 1795",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "abierta",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://incade.edu.ar/marketing-digital/",
+          "label": "INCADE",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (inscripciones 2027 abiertas)",
+      "notes": null
+    },
+    {
+      "id": "incade-tecnicatura-superior-en-marketing-y-publicidad-digital-apostoles",
+      "location": "apostoles",
+      "campus": "Belgrano 1234",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://incade.edu.ar/incadeenapostoles/",
+          "label": "INCADE",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
+          "url": "https://apostoles.gob.ar/ofunim/",
+          "label": "OFUNIM Apóstoles",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (sede Apóstoles inaugurada en 2026)",
+      "notes": null
+    }
+  ]
+}

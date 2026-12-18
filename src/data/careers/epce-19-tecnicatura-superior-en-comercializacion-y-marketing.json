@@ -1,0 +1,69 @@
+{
+  "institution": "epce-19",
+  "unit": null,
+  "name": "Tecnicatura Superior en Comercialización y Marketing",
+  "title": "Técnico/a Superior en Comercialización y Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [
+    {
+      "name": "Operador en informática para oficina",
+      "durationMonths": null
+    },
+    {
+      "name": "Auxiliar contable impositivo",
+      "durationMonths": null
+    }
+  ],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://epce19.edu.ar/tecnicaturas-superiores",
+      "label": "EPCE Nº 19",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "Modalidad a confirmar; la página no la declara.",
+  "offerings": [
+    {
+      "id": "epce-19-tecnicatura-superior-en-comercializacion-y-marketing-eldorado",
+      "location": "eldorado",
+      "campus": "San Luis 297",
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://epce19.edu.ar/tecnicaturas-superiores",
+          "label": "EPCE Nº 19",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Colegio Provincial Nº 1 Martín de Moussy",
+  "shortName": "Colegio Provincial Nº 1",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": "https://des-mis.infd.edu.ar/sitio/colegio-provincial-no-1-martin-de-moussy/",
+  "locations": [
+    "posadas"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://des-mis.infd.edu.ar/sitio/colegio-provincial-no-1-martin-de-moussy/",
+      "label": "DES Misiones",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-18"
+}

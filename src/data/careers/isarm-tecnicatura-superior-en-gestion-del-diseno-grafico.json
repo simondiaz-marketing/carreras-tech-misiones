@@ -1,0 +1,50 @@
+{
+  "institution": "isarm",
+  "unit": null,
+  "name": "Tecnicatura Superior en Gestión del Diseño Gráfico",
+  "title": "Técnico/a Superior en Gestión del Diseño Gráfico",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "diseno-digital",
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
+  "durationMonths": 30,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://www.isparm.edu.ar/oferta/carreras-tecnicas/gestion-diseno-grafico",
+      "label": "ISARM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "Res. SPEPM Nº 230/24, según la página oficial.",
+  "offerings": [
+    {
+      "id": "isarm-tecnicatura-superior-en-gestion-del-diseno-grafico-posadas",
+      "location": "posadas",
+      "campus": "Ayacucho 1962",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.isparm.edu.ar/oferta/carreras-tecnicas/gestion-diseno-grafico",
+          "label": "ISARM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

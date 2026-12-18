@@ -1,0 +1,50 @@
+{
+  "institution": "itec3",
+  "unit": null,
+  "name": "Tecnicatura Superior en Relaciones Públicas y Comunicación Institucional",
+  "title": "Técnico/a Superior en Relaciones Públicas y Comunicación Institucional",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
+  "durationMonths": 30,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://itec3misiones.edu.ar/comunicacion-institucional/",
+      "label": "ITEC Nº 3",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "Presencial con mediación virtual complementaria; 2 años y medio, 24 materias, según la página oficial.",
+  "offerings": [
+    {
+      "id": "itec3-tecnicatura-superior-en-relaciones-publicas-y-comunicacion-institucional-garupa",
+      "location": "garupa",
+      "campus": "Av. Juan Pablo II s/n, Bº Virgen de Fátima",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://itec3misiones.edu.ar/comunicacion-institucional/",
+          "label": "ITEC Nº 3",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

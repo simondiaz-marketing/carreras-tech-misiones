@@ -37,6 +37,7 @@ const SEARCH_SYNONYMS = {
   'diseno-digital': 'diseno grafico videojuegos creatividad digital',
   'tecnologia-educativa': 'profesorado docencia ensenanza educacion tecnologia',
   'gestion-tecnologia': 'gestion recursos tecnologicos administracion tecnologia',
+  'marketing-y-publicidad': 'marketing publicidad comercializacion ventas branding comunicacion institucional relaciones publicas periodismo',
 };
 
 let catalogPromise;

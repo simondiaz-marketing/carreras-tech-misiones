@@ -1,0 +1,60 @@
+{
+  "institution": "ispm1",
+  "unit": null,
+  "name": "Tecnicatura Superior en Comercialización y Marketing",
+  "title": "Técnico/a Superior en Comercialización y Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-comercializacion-y-marketing",
+      "label": "ISPM Nº 1",
+      "type": "oficial",
+      "scope": "carrera"
+    },
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/preinscripcion/90/56",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "Presencial con apoyo virtual; validez nacional; 23 módulos, según la ficha oficial.",
+  "offerings": [
+    {
+      "id": "ispm1-tecnicatura-superior-en-comercializacion-y-marketing-posadas",
+      "location": "posadas",
+      "campus": "Los Cardenales 6992, Bº Itaembé Guazú",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "anunciada",
+      "admissionYear": 2027,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://politecnicomisiones.edu.ar/propuesta.php?slug=tecnico-superior-en-comercializacion-y-marketing",
+          "label": "ISPM Nº 1",
+          "type": "oficial",
+          "scope": "carrera"
+        },
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/preinscripcion/90/56",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

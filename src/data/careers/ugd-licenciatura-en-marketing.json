@@ -1,0 +1,74 @@
+{
+  "institution": "ugd",
+  "unit": null,
+  "name": "Licenciatura en Marketing",
+  "title": "Licenciado/a en Marketing",
+  "level": "universitario",
+  "formationType": "licenciatura",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [
+    {
+      "name": "Técnico/a Universitario/a en Marketing",
+      "durationMonths": 36
+    }
+  ],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://virtual.ugd.edu.ar/pdfs/brochures/Licenciatura%20en%20Marketing.pdf",
+      "label": "UGD",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": null,
+  "offerings": [
+    {
+      "id": "ugd-licenciatura-en-marketing-posadas",
+      "location": "posadas",
+      "campus": null,
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://virtual.ugd.edu.ar/pdfs/brochures/Licenciatura%20en%20Marketing.pdf",
+          "label": "UGD",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    },
+    {
+      "id": "ugd-licenciatura-en-marketing-posadas-virtual",
+      "location": "posadas",
+      "campus": null,
+      "modality": "virtual",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://virtual.ugd.edu.ar/pdfs/brochures/Licenciatura%20en%20Marketing.pdf",
+          "label": "UGD",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (modalidad a distancia)",
+      "notes": null
+    }
+  ]
+}

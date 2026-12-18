@@ -19,6 +19,7 @@ export const AREA_THEMES = {
   'diseno-digital': { accent: '#e6a6c4', soft: 'rgba(230, 166, 196, 0.16)' },
   'tecnologia-educativa': { accent: '#c2d69a', soft: 'rgba(194, 214, 154, 0.16)' },
   'gestion-tecnologia': { accent: '#d6b98f', soft: 'rgba(214, 185, 143, 0.16)' },
+  'marketing-y-publicidad': { accent: '#f2c879', soft: 'rgba(242, 200, 121, 0.16)' },
   otro: { accent: '#cfc6b4', soft: 'rgba(207, 198, 180, 0.16)' },
 };
 

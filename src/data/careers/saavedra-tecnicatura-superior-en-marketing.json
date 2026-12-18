@@ -1,0 +1,48 @@
+{
+  "institution": "saavedra",
+  "unit": null,
+  "name": "Tecnicatura Superior en Marketing",
+  "title": "Técnico/a Superior en Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://ariasdesaavedra.edu.ar/carreras/tecnicaturas/ciencias-empresariales/tecnicatura-superior-en-marketing/",
+      "label": "Instituto Saavedra",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "Disp. Nº 052 S.P.E.P.M. según la ficha oficial. No se asumen sedes del menú general del sitio ni modalidad a distancia para esta carrera; confirmar dictado 2027 por sede.",
+  "offerings": [
+    {
+      "id": "saavedra-tecnicatura-superior-en-marketing-posadas",
+      "location": "posadas",
+      "campus": "Félix de Azara y Belgrano",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://ariasdesaavedra.edu.ar/carreras/tecnicaturas/ciencias-empresariales/tecnicatura-superior-en-marketing/",
+          "label": "Instituto Saavedra",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

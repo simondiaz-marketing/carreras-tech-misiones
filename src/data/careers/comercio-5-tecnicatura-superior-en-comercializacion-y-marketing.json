@@ -1,0 +1,48 @@
+{
+  "institution": "comercio-5",
+  "unit": null,
+  "name": "Tecnicatura Superior en Comercialización y Marketing",
+  "title": "Técnico/a Superior en Comercialización y Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "pendiente",
+  "notes": "Pendiente: solo consta en SIGI-DES; sin ficha web propia con duración, modalidad y sede confirmadas.",
+  "offerings": [
+    {
+      "id": "comercio-5-tecnicatura-superior-en-comercializacion-y-marketing-san-javier",
+      "location": "san-javier",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Pendiente confirmar apertura de cohorte 2027",
+      "notes": "Pendiente: solo consta en SIGI-DES; sin ficha web propia con duración, modalidad y sede confirmadas."
+    }
+  ]
+}

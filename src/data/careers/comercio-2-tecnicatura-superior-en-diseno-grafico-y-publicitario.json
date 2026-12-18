@@ -1,0 +1,50 @@
+{
+  "institution": "comercio-2",
+  "unit": null,
+  "name": "Tecnicatura Superior en Diseño Gráfico y Publicitario",
+  "title": "Técnico/a Superior en Diseño Gráfico y Publicitario",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
+  "durationMonths": null,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "pendiente",
+  "notes": "Pendiente: solo consta en SIGI-DES; sin ficha web propia con datos confirmados.",
+  "offerings": [
+    {
+      "id": "comercio-2-tecnicatura-superior-en-diseno-grafico-y-publicitario-jardin-america",
+      "location": "jardin-america",
+      "campus": null,
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Pendiente confirmar apertura de cohorte 2027",
+      "notes": "Pendiente: solo consta en SIGI-DES; sin ficha web propia con datos confirmados."
+    }
+  ]
+}

@@ -28,6 +28,11 @@
       "id": "fcf",
       "name": "Facultad de Ciencias Forestales",
       "website": null
+    },
+    {
+      "id": "fce",
+      "name": "Facultad de Ciencias Económicas",
+      "website": "https://www.fce.unam.edu.ar/"
     }
   ],
   "sources": [
@@ -46,6 +51,12 @@
     {
       "url": "https://www.fayd.unam.edu.ar/",
       "label": "FAyD UNaM",
+      "type": "oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://www.fce.unam.edu.ar/",
+      "label": "FCE UNaM",
       "type": "oficial",
       "scope": "institucion"
     }

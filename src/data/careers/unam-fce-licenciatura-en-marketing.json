@@ -1,0 +1,53 @@
+{
+  "institution": "unam",
+  "unit": "fce",
+  "name": "Licenciatura en Marketing",
+  "title": "Licenciado/a en Marketing",
+  "level": "universitario",
+  "formationType": "licenciatura",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 48,
+  "intermediateTitles": [
+    {
+      "name": "Técnico/a Universitario/a en Marketing",
+      "durationMonths": 36
+    }
+  ],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://www.fce.unam.edu.ar/carrera/licenciatura-en-marketing/",
+      "label": "FCE UNaM",
+      "type": "oficial",
+      "scope": "carrera"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "verificado",
+  "notes": "Carrera lanzada en febrero de 2025 y única oferta universitaria pública de Marketing en Misiones. El título intermedio se obtiene dentro de la licenciatura, no por inscripción separada.",
+  "offerings": [
+    {
+      "id": "unam-fce-licenciatura-en-marketing-posadas",
+      "location": "posadas",
+      "campus": "Campus UNaM",
+      "modality": "presencial",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://www.fce.unam.edu.ar/carrera/licenciatura-en-marketing/",
+          "label": "FCE UNaM",
+          "type": "oficial",
+          "scope": "carrera"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente",
+      "notes": null
+    }
+  ]
+}

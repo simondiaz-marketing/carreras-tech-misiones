@@ -1,0 +1,27 @@
+{
+  "name": "Escuela Provincial de Comercio Nº 19",
+  "shortName": "EPCE Nº 19",
+  "type": "instituto-superior",
+  "management": "publica",
+  "website": "https://epce19.edu.ar/",
+  "locations": [
+    "eldorado"
+  ],
+  "units": [],
+  "sources": [
+    {
+      "url": "https://epce19.edu.ar/",
+      "label": "EPCE Nº 19",
+      "type": "oficial",
+      "scope": "institucion"
+    },
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "institucion"
+    }
+  ],
+  "notes": null,
+  "verifiedAt": "2026-12-18"
+}

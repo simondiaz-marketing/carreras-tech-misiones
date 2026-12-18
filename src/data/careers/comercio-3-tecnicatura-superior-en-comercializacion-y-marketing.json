@@ -1,0 +1,60 @@
+{
+  "institution": "comercio-3",
+  "unit": null,
+  "name": "Tecnicatura Superior en Comercialización y Marketing",
+  "title": "Técnico/a Superior en Comercialización y Marketing",
+  "level": "superior-no-universitario",
+  "formationType": "tecnicatura-superior",
+  "area": "marketing-y-publicidad",
+  "tags": [],
+  "durationMonths": 36,
+  "intermediateTitles": [],
+  "admissionRequirements": null,
+  "curriculumUrl": null,
+  "sources": [
+    {
+      "url": "https://apostoles.gob.ar/ofunim/",
+      "label": "OFUNIM Apóstoles",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    },
+    {
+      "url": "https://inscripciones.sigi-des.com.ar/",
+      "label": "SIGI-DES",
+      "type": "catalogo-oficial",
+      "scope": "catalogo"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verificationStatus": "parcial",
+  "notes": "Listada en la oferta 2027 de OFUNIM Apóstoles; modalidad sin confirmar en fuente oficial.",
+  "offerings": [
+    {
+      "id": "comercio-3-tecnicatura-superior-en-comercializacion-y-marketing-apostoles",
+      "location": "apostoles",
+      "campus": "Juan José Lanusse 469",
+      "modality": "sin-datos",
+      "offerStatus": "vigente",
+      "admissionStatus": "sin-datos",
+      "admissionYear": null,
+      "durationMonths": null,
+      "sources": [
+        {
+          "url": "https://apostoles.gob.ar/ofunim/",
+          "label": "OFUNIM Apóstoles",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        },
+        {
+          "url": "https://inscripciones.sigi-des.com.ar/",
+          "label": "SIGI-DES",
+          "type": "catalogo-oficial",
+          "scope": "catalogo"
+        }
+      ],
+      "verifiedAt": "2026-12-18",
+      "statusNote": "Vigente (oferta 2027 OFUNIM)",
+      "notes": "Modalidad a confirmar en ficha institucional."
+    }
+  ]
+}

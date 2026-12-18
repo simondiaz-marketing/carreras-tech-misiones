@@ -6,7 +6,9 @@
   "level": "universitario",
   "formationType": "licenciatura",
   "area": "diseno-digital",
-  "tags": [],
+  "tags": [
+    "Afín a Marketing y Publicidad"
+  ],
   "durationMonths": 48,
   "intermediateTitles": [
     {
